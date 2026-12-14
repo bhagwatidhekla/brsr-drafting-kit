@@ -1,0 +1,45 @@
+row,section,principle,indicator_type,topic,brsr_core_ref,owner,evidence_requested,doc_id
+1,A,General,Disclosure,"I. Listed entity details: CIN, address, boundary, assurance provider",,Secretarial,"MCA master data, board-approved boundary note, assurance engagement letter",DRL-SECR-01
+2,A,General,Disclosure,II. Products and services: activities and turnover split by NIC code,,Finance,Segment revenue schedule,DRL-FINA-01
+3,A,General,Disclosure,"III. Operations: plants and offices, markets served, export share",,Operations,"Site list, export sales report",DRL-OPER-01
+4,A,General,Disclosure,"IV. Employees: headcount by gender and type, differently abled, women in Board and KMP, turnover rate",,HR,"HRMS headcount extract at 31 March, attrition report",DRL-HR-01
+5,A,General,Disclosure,"V. Holding, subsidiary and associate companies, BRSR participation",,Secretarial,List of group entities,DRL-SECR-02
+6,A,General,Disclosure,"VI. CSR applicability, turnover and net worth",,Finance / CSR,"CSR committee minutes, audited financials",DRL-FINA-02
+7,A,General,Disclosure,"VII. Transparency: complaints by stakeholder group, material issues with risk or opportunity",,Legal / Sustainability,"Grievance registers, materiality assessment",DRL-LEGA-01
+8,B,General,Disclosure,"Policy and management processes for P1 to P9, commitments, certifications, goals",,Sustainability,"Board-approved policies, certificates, target register",DRL-SUST-01
+9,B,General,Disclosure,"Governance: director statement, highest authority, board review, independent assessment",,Secretarial,Board and committee minutes,DRL-SECR-03
+10,C,P1 Ethics,Essential,"Training on P1 to P9, fines and penalties, anti-corruption, conflicts of interest",,Legal / HR,"Training log, legal case register",DRL-LEGA-02
+11,C,P1 Ethics,Essential,Days of accounts payable (Q8),P1 EI Q8,Finance,"Trade payables schedule, purchases ledger",DRL-FINA-03
+12,C,P1 Ethics,Essential,"Openness of business: trading houses, dealers, related parties (Q9)",P1 EI Q9,Finance / Secretarial,"Vendor master with trading-house flag, dealer sales ledger, RPT register",DRL-FINA-04
+13,C,P1 Ethics,Leadership,"Value chain partner awareness programmes, conflict of interest process",,Procurement,Supplier training records,DRL-PROC-01
+14,C,P2 Products,Essential,"R&D and capex on sustainable products, sustainable sourcing, EPR, reclaim process",,R&D / Finance,"Capex register, EPR registration, take-back records",DRL-RND-01
+15,C,P2 Products,Leadership,"Life cycle assessments, recycled input share, products reclaimed",,R&D,"LCA reports, recycled input logs",DRL-RND-02
+16,C,P3 Wellbeing,Essential,Wellbeing measures coverage and spend as % of revenue (Q1c),P3 EI Q1(c),HR / Finance,"Insurance policies, maternity and day-care costs, H&S spend ledger",DRL-HR-02
+17,C,P3 Wellbeing,Essential,"Retirement benefits, accessibility, parental leave, grievance, unions, training",,HR,"PF/gratuity records, policy documents",DRL-HR-03
+18,C,P3 Wellbeing,Essential,"Safety incidents: LTIFR, recordable injuries, fatalities, high-consequence injuries (Q11)",P3 EI Q11,EHS,"Incident register, man-hours by site, Form 18 or factory inspector reports",DRL-EHS-01
+19,C,P3 Wellbeing,Leadership,"Life insurance, statutory dues by value chain partners, rehabilitation, transition support",,HR / Procurement,"Policy records, partner assessment results",DRL-HR-04
+20,C,P4 Stakeholders,Essential,Stakeholder identification and engagement,,Sustainability,"Stakeholder map, engagement log",DRL-SUST-02
+21,C,P4 Stakeholders,Leadership,"Board consultation on ESG topics, vulnerable groups",,Sustainability,"Board minutes, community records",DRL-SUST-03
+22,C,P5 Human rights,Essential,"Human rights training, minimum and fair wages, median pay",,HR,"Wage register, training log",DRL-HR-05
+23,C,P5 Human rights,Essential,Gross wages paid to females as % of total wages (Q3b),P5 EI Q3(b),HR / Payroll,"Payroll extract by gender, including contract workers where paid",DRL-HR-06
+24,C,P5 Human rights,Essential,"Complaints: sexual harassment, discrimination, child and forced labour (POSH under Q7)",P5 EI Q7,HR / ICC,"Internal Committee annual report, complaint register",DRL-HR-07
+25,C,P5 Human rights,Leadership,"Human rights due diligence, accessibility, value chain assessments",,Procurement,Due diligence reports,DRL-PROC-02
+26,C,P6 Environment,Essential,Energy consumption by source and intensity (Q1),P6 EI Q1,Energy / Utilities,"Electricity bills, fuel purchase and consumption logs, calorific values, RE certificates",DRL-ENER-01
+27,C,P6 Environment,Essential,PAT scheme designated consumer status,,Energy,BEE PAT documents,DRL-ENER-02
+28,C,P6 Environment,Essential,"Water withdrawal, consumption and intensity (Q3)",P6 EI Q3,EHS / Utilities,"Flow meter logs, water bills, rainwater harvesting records",DRL-EHS-02
+29,C,P6 Environment,Essential,Water discharge by destination and treatment level (Q4),P6 EI Q4,EHS,"Effluent discharge logs, consent to operate, outlet monitoring",DRL-EHS-03
+30,C,P6 Environment,Essential,"Zero liquid discharge, air emissions other than GHG",,EHS,"Stack monitoring reports, CEMS data",DRL-EHS-04
+31,C,P6 Environment,Essential,Scope 1 and 2 emissions and intensity (Q7),P6 EI Q7,Sustainability,"GHG inventory workbook, emission factors with source (CEA for grid)",DRL-SUST-04
+32,C,P6 Environment,Essential,GHG reduction projects,,Sustainability,Project register with savings,DRL-SUST-05
+33,C,P6 Environment,Essential,"Waste generated, recovered and disposed (Q9)",P6 EI Q9,EHS,"Form 3 or Form 4 hazardous waste returns, CPCB authorisation, recycler certificates",DRL-EHS-05
+34,C,P6 Environment,Essential,"Waste management practices, ecologically sensitive areas, EIA, compliance",,EHS,"EIA reports, compliance notices",DRL-EHS-06
+35,C,P6 Environment,Leadership,"Water stress areas, Scope 3, biodiversity, resilience, green credits",,Sustainability,"WRI Aqueduct screen, Scope 3 workbook, green credit certificates",DRL-SUST-06
+36,C,P7 Policy advocacy,Essential,"Trade association memberships, anti-competitive conduct",,Legal,"Membership list, legal notices",DRL-LEGA-03
+37,C,P8 Inclusive growth,Essential,"SIA, R&R, community grievances",,CSR,"SIA reports, grievance register",DRL-CSR-01
+38,C,P8 Inclusive growth,Essential,Input material from MSMEs and within India (Q4),P8 EI Q4,Procurement,"Vendor master with Udyam number, purchase ledger by vendor state",DRL-PROC-03
+39,C,P8 Inclusive growth,Essential,Wages paid in smaller towns by RBI location class (Q5),P8 EI Q5,HR / Payroll,Payroll by work location mapped to RBI population group,DRL-HR-08
+40,C,P8 Inclusive growth,Leadership,"CSR in aspirational districts, preferential procurement, IP benefits",,CSR / Procurement,"CSR project list, procurement policy",DRL-CSR-02
+41,C,P9 Consumers,Essential,"Consumer complaints, recalls, cyber security policy",,Customer service / IT,"Complaint register, recall log, IT policy",DRL-CUST-01
+42,C,P9 Consumers,Essential,Data breaches and share involving customer personal data (Q7),P9 EI Q7,IT / CISO,"CERT-In incident reports, breach register",DRL-IT-01
+43,C,P9 Consumers,Leadership,"Product information channels, disruption notices, customer satisfaction",,Marketing,Survey results,DRL-MARK-01
+44,VC,Value chain,Core subset,BRSR Core KPIs for partners each above 2% of purchases or sales (para 3.1),Master Circular IV-B 3.1,Procurement / Sales,"Partner list with spend and sales share, partner questionnaires",DRL-PROC-04

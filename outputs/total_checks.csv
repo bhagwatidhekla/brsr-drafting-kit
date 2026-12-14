@@ -1,0 +1,23 @@
+check,name,year,sum_of_parts,reported_total,difference,result
+S1,Scope 1 + Scope 2 = total,FY2025-26,608551.0,608550.0,1.0,Pass
+S1,Scope 1 + Scope 2 = total,FY2024-25,787623.0,787623.0,0.0,Pass
+S2,Renewable parts = renewable total,FY2025-26,215752.0,215752.0,0.0,Pass
+S2,Renewable parts = renewable total,FY2024-25,182172.0,182172.0,0.0,Pass
+S3,Non-renewable parts = non-renewable total,FY2025-26,6726872.0,6726873.0,-1.0,Pass
+S3,Non-renewable parts = non-renewable total,FY2024-25,9234330.0,9234328.0,2.0,Pass
+S4,Renewable + non-renewable = total energy,FY2025-26,6942625.0,6942624.0,1.0,Pass
+S4,Renewable + non-renewable = total energy,FY2024-25,9416500.0,9416501.0,-1.0,Pass
+S5,Withdrawal sources = total withdrawal,FY2025-26,4160688.0,4160688.0,0.0,Pass
+S5,Withdrawal sources = total withdrawal,FY2024-25,4570869.0,4570869.0,0.0,Pass
+S6,Waste categories A to H = total waste,FY2025-26,144490.429,144490.51,-0.081,Pass
+S6,Waste categories A to H = total waste,FY2024-25,203008.948,203008.95,-0.002,Pass
+S7,Recycled + reused + other = total recovered,FY2025-26,125529.65,125529.65,0.0,Pass
+S7,Recycled + reused + other = total recovered,FY2024-25,186146.56,186146.56,0.0,Pass
+S8,Incinerated + landfilled + other = total disposed,FY2025-26,19083.54,19083.54,0.0,Pass
+S8,Incinerated + landfilled + other = total disposed,FY2024-25,16861.93,16861.93,0.0,Pass
+S9,Wages by location add to 100%,FY2025-26,100.0,100.0,0.0,Pass
+S9,Wages by location add to 100%,FY2024-25,100.0,100.0,0.0,Pass
+B1,Withdrawal - discharge = consumption,FY2025-26,771537.0,771537.0,0.0,Pass
+B2,Recovered + disposed <= generated (no stock released),FY2025-26,144613.19,144490.51,122.68,Explain
+B1,Withdrawal - discharge = consumption,FY2024-25,880758.0,880758.0,0.0,Pass
+B2,Recovered + disposed <= generated (no stock released),FY2024-25,203008.49,203008.95,-0.46,Pass

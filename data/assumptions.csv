@@ -1,0 +1,8 @@
+id,assumption,value,unit,basis
+A1,PPP conversion factor applied to both years,20.34,INR per international US$,ASSUMPTION. Implied by Atul's own FY2025-26 ratios (126.34 / 6.21). The ISF note says use the latest IMF rate and disclose it; replace with the IMF value when filing.
+A2,Physical output FY2025-26,539442,MT,ASSUMPTION. Implied from Atul's energy intensity (6942624 GJ / 12.87 GJ per MT). Atul does not state the output figure in the BRSR.
+A3,Physical output FY2024-25,574878,MT,ASSUMPTION. Implied from Atul's energy intensity (9416501 GJ / 16.38 GJ per MT).
+A4,Variance tolerance for recomputed KPIs,2,%,JUDGEMENT. Rounding in a two-decimal disclosure can move a ratio by up to about 1%. Above 2% is treated as a finding.
+A5,Year-on-year swing that needs an explanation note,25,%,JUDGEMENT. Large swings are the first thing an assurance provider will ask about.
+A6,Total purchases for the value chain screen,3086.55,INR cr,ASSUMPTION. Cost of materials consumed plus purchases of stock-in-trade (p179). Services are left out.
+A7,Value chain partner list,illustrative,,ASSUMPTION. Atul does not publish partner-level data. The partner list in value_chain_partners_illustrative.csv is made up to show the method.

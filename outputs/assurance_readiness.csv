@@ -1,0 +1,10 @@
+attribute,intensity_findings,total_check_issues,swings_to_explain,missing_values,score,rating
+1 GHG footprint,3,0,2,0,8,Red
+2 Water footprint,3,0,0,0,6,Red
+3 Energy footprint,1,0,3,0,5,Red
+4 Circularity,1,1,3,0,7,Red
+5 Wellbeing and safety,0,0,1,0,1,Amber
+6 Gender diversity,0,0,0,0,0,Green
+7 Inclusive development,0,0,0,0,0,Green
+8 Fairness with customers and suppliers,0,0,1,1,2,Amber
+9 Openness of business,0,0,2,0,2,Amber

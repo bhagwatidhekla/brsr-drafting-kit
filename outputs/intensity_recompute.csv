@@ -1,0 +1,25 @@
+kpi_id,metric,basis,year,numerator_kpi,numerator,denominator,reported,recomputed,variance_pct,implied_denominator,status,diagnosis
+GHG_INT_REV,GHG,REV,FY2025-26,GHG_S12,608550.0,55635.7,11.99,10.9381,9.6,50754.8,Finding,Reported ratio is divided by the FY2024-25 denominator.
+GHG_INT_REV,GHG,REV,FY2024-25,GHG_S12,787623.0,50746.899999999994,15.52,15.5206,-0.0,50748.9,Matches,Reported figure reproduces within tolerance.
+GHG_INT_PPP,GHG,PPP,FY2025-26,GHG_S12,608550.0,2735.285152409046,0.59,222.4814,-99.7,1031440.7,Finding,"Reported value is the reported per-rupee ratio divided by 20.32. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+GHG_INT_PPP,GHG,PPP,FY2024-25,GHG_S12,787623.0,2494.931170108161,0.75,315.6893,-99.8,1050164.0,Finding,"Reported value is the reported per-rupee ratio divided by 20.69. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+GHG_INT_OUT,GHG,OUT,FY2025-26,GHG_S12,608550.0,539442.0,1.06,1.1281,-6.0,574103.8,Finding,Reported ratio is divided by the FY2024-25 denominator.
+GHG_INT_OUT,GHG,OUT,FY2024-25,GHG_S12,787623.0,574878.0,1.37,1.3701,-0.0,574907.3,Matches,Reported figure reproduces within tolerance.
+WAT_INT_REV,Water,REV,FY2025-26,WAT_CONS,771537.0,55635.7,75.72,13.8677,446.0,10189.3,Finding,"Reported ratio uses total withdrawal, not consumption."
+WAT_INT_REV,Water,REV,FY2024-25,WAT_CONS,880758.0,50746.899999999994,90.05,17.3559,418.8,9780.8,Finding,"Reported ratio uses total withdrawal, not consumption."
+WAT_INT_PPP,Water,PPP,FY2025-26,WAT_CONS,771537.0,2735.285152409046,3.72,282.0682,-98.7,207402.4,Finding,"Reported value is the reported per-rupee ratio divided by 20.35. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+WAT_INT_PPP,Water,PPP,FY2024-25,WAT_CONS,880758.0,2494.931170108161,4.36,353.019,-98.8,202008.7,Finding,"Reported value is the reported per-rupee ratio divided by 20.65. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+WAT_INT_OUT,Water,OUT,FY2025-26,WAT_CONS,771537.0,539442.0,7.71,1.4303,439.1,100069.6,Finding,"Reported ratio uses total withdrawal, not consumption."
+WAT_INT_OUT,Water,OUT,FY2024-25,WAT_CONS,880758.0,574878.0,7.95,1.5321,418.9,110787.2,Finding,"Reported ratio uses total withdrawal, not consumption."
+EN_INT_REV,Energy,REV,FY2025-26,EN_TOT,6942624.0,55635.7,126.34,124.7872,1.2,54951.9,Matches,Reported figure reproduces within tolerance.
+EN_INT_REV,Energy,REV,FY2024-25,EN_TOT,9416501.0,50746.899999999994,185.58,185.5582,0.0,50740.9,Matches,Reported figure reproduces within tolerance.
+EN_INT_PPP,Energy,PPP,FY2025-26,EN_TOT,6942624.0,2735.285152409046,6.21,2538.1719,-99.8,1117974.9,Finding,"Reported value is the reported per-rupee ratio divided by 20.34. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+EN_INT_PPP,Energy,PPP,FY2024-25,EN_TOT,9416501.0,2494.931170108161,8.98,3774.2528,-99.8,1048608.1,Finding,"Reported value is the reported per-rupee ratio divided by 20.67. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+EN_INT_OUT,Energy,OUT,FY2025-26,EN_TOT,6942624.0,539442.0,12.87,12.87,-0.0,539442.4,Matches,Reported figure reproduces within tolerance.
+EN_INT_OUT,Energy,OUT,FY2024-25,EN_TOT,9416501.0,574878.0,16.38,16.38,0.0,574878.0,Matches,Reported figure reproduces within tolerance.
+WST_INT_REV,Waste,REV,FY2025-26,WST_TOT,144490.51,55635.7,2.63,2.5971,1.3,54939.4,Matches,Reported figure reproduces within tolerance.
+WST_INT_REV,Waste,REV,FY2024-25,WST_TOT,203008.95,50746.899999999994,4.0,4.0004,-0.0,50752.2,Matches,Reported figure reproduces within tolerance.
+WST_INT_PPP,Waste,PPP,FY2025-26,WST_TOT,144490.51,2735.285152409046,0.13,52.8247,-99.8,1111465.5,Finding,"Reported value is the reported per-rupee ratio divided by 20.23. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+WST_INT_PPP,Waste,PPP,FY2024-25,WST_TOT,203008.95,2494.931170108161,0.19,81.3686,-99.8,1068468.2,Finding,"Reported value is the reported per-rupee ratio divided by 21.05. Under the ISF method revenue is divided by the PPP factor, so the per-rupee ratio should be multiplied by it."
+WST_INT_OUT,Waste,OUT,FY2025-26,WST_TOT,144490.51,539442.0,0.27,0.2679,0.8,535150.0,Matches,Reported figure reproduces within tolerance.
+WST_INT_OUT,Waste,OUT,FY2024-25,WST_TOT,203008.95,574878.0,0.35,0.3531,-0.9,580025.6,Matches,Reported figure reproduces within tolerance.

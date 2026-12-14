@@ -1,0 +1,76 @@
+kpi_id,attribute,kpi,unit,fy2025_26,fy2024_25,brsr_page,brsr_ref
+GHG_S1,1 GHG footprint,Total Scope 1 emissions,tCO2e,405558,656894,140,P6 EI Q7
+GHG_S2,1 GHG footprint,Total Scope 2 emissions,tCO2e,202993,130729,140,P6 EI Q7
+GHG_S12,1 GHG footprint,Total Scope 1 and 2 emissions,tCO2e,608550,787623,140,P6 EI Q7
+GHG_INT_REV,1 GHG footprint,Scope 1+2 intensity per rupee million of turnover,tCO2e per INR mn,11.99,15.52,140,P6 EI Q7
+GHG_INT_PPP,1 GHG footprint,Scope 1+2 intensity per US$ million of turnover adjusted for PPP,tCO2e per US$ mn PPP,0.59,0.75,140,P6 EI Q7
+GHG_INT_OUT,1 GHG footprint,Scope 1+2 intensity per tonne of output,tCO2e per MT,1.06,1.37,140,P6 EI Q7
+WAT_SURF,2 Water footprint,Water withdrawal: surface water,kL,3011337,3677881,138,P6 EI Q3
+WAT_GND,2 Water footprint,Water withdrawal: groundwater,kL,0,617,138,P6 EI Q3
+WAT_3P,2 Water footprint,Water withdrawal: third-party water,kL,37375,161917,138,P6 EI Q3
+WAT_SEA,2 Water footprint,Water withdrawal: seawater or desalinated,kL,0,0,138,P6 EI Q3
+WAT_OTH,2 Water footprint,Water withdrawal: others (rainwater storage),kL,1111976,730454,139,P6 EI Q3
+WAT_WD,2 Water footprint,Total water withdrawal,kL,4160688,4570869,139,P6 EI Q3
+WAT_CONS,2 Water footprint,Total water consumption,kL,771537,880758,139,P6 EI Q3
+WAT_INT_REV,2 Water footprint,Water intensity per rupee million of turnover,kL per INR mn,75.72,90.05,139,P6 EI Q3
+WAT_INT_PPP,2 Water footprint,Water intensity per US$ million adjusted for PPP,kL per US$ mn PPP,3.72,4.36,139,P6 EI Q3
+WAT_INT_OUT,2 Water footprint,Water intensity per tonne of output,kL per MT,7.71,7.95,139,P6 EI Q3
+WAT_DIS,2 Water footprint,Water discharged to seawater with advanced treatment (total discharge),kL,3389151,3690111,139,P6 EI Q4
+EN_RE_EL,3 Energy footprint,Renewable: electricity (A),GJ,215752,182172,138,P6 EI Q1
+EN_RE_TOT,3 Energy footprint,Renewable total (A+B+C),GJ,215752,182172,138,P6 EI Q1
+EN_NR_EL,3 Energy footprint,Non-renewable: electricity (D),GJ,666041,281167,138,P6 EI Q1
+EN_NR_FUEL,3 Energy footprint,Non-renewable: fuel (E),GJ,4625464,7345699,138,P6 EI Q1
+EN_NR_OTH,3 Energy footprint,Non-renewable: other sources (F),GJ,1435367,1607464,138,P6 EI Q1
+EN_NR_TOT,3 Energy footprint,Non-renewable total (D+E+F),GJ,6726873,9234328,138,P6 EI Q1
+EN_TOT,3 Energy footprint,Total energy consumed,GJ,6942624,9416501,138,P6 EI Q1
+EN_INT_REV,3 Energy footprint,Energy intensity per rupee million of turnover,GJ per INR mn,126.34,185.58,138,P6 EI Q1
+EN_INT_PPP,3 Energy footprint,Energy intensity per US$ million adjusted for PPP,GJ per US$ mn PPP,6.21,8.98,138,P6 EI Q1
+EN_INT_OUT,3 Energy footprint,Energy intensity per tonne of output,GJ per MT,12.87,16.38,138,P6 EI Q1
+WST_PL,4 Circularity,Plastic waste (A),MT,2511.17,1792.63,141,P6 EI Q9
+WST_E,4 Circularity,E-waste (B),MT,1.86,1.12,141,P6 EI Q9
+WST_BIO,4 Circularity,Bio-medical waste (C),MT,0.059,0.058,141,P6 EI Q9
+WST_CD,4 Circularity,Construction and demolition waste (D),MT,245.7,0,141,P6 EI Q9
+WST_BAT,4 Circularity,Battery waste (E),MT,19.47,8.39,141,P6 EI Q9
+WST_RAD,4 Circularity,Radioactive waste (F),MT,0,0,141,P6 EI Q9
+WST_HAZ,4 Circularity,Other hazardous waste (G),MT,90004.53,94322.36,141,P6 EI Q9
+WST_NONHAZ,4 Circularity,Other non-hazardous waste (H),MT,51707.64,106884.39,141,P6 EI Q9
+WST_TOT,4 Circularity,Total waste generated (A to H),MT,144490.51,203008.95,141,P6 EI Q9
+WST_INT_REV,4 Circularity,Waste intensity per rupee million of turnover,MT per INR mn,2.63,4.00,141,P6 EI Q9
+WST_INT_PPP,4 Circularity,Waste intensity per US$ million adjusted for PPP,MT per US$ mn PPP,0.13,0.19,141,P6 EI Q9
+WST_INT_OUT,4 Circularity,Waste intensity per tonne of output,MT per MT,0.27,0.35,141,P6 EI Q9
+WST_REC,4 Circularity,Waste recycled,MT,125372.07,186082.93,141,P6 EI Q9
+WST_REU,4 Circularity,Waste reused,MT,157.58,63.63,141,P6 EI Q9
+WST_ORO,4 Circularity,Other recovery operations,MT,0,0,141,P6 EI Q9
+WST_RCV,4 Circularity,Total waste recovered,MT,125529.65,186146.56,141,P6 EI Q9
+WST_INC,4 Circularity,Waste incinerated,MT,1208.43,1073.02,141,P6 EI Q9
+WST_LF,4 Circularity,Waste landfilled,MT,15044.55,14542.06,141,P6 EI Q9
+WST_ODO,4 Circularity,Other disposal operations,MT,2830.56,1246.85,141,P6 EI Q9
+WST_DSP,4 Circularity,Total waste disposed,MT,19083.54,16861.93,141,P6 EI Q9
+WB_SPEND,5 Wellbeing and safety,Spend on wellbeing of employees and workers,% of total revenue,0.05,0.05,130,P3 EI Q1(c)
+WB_LTIFR_E,5 Wellbeing and safety,LTIFR employees (assumed row 1),per mn person-hours,0.13,0.00,133,P3 EI Q11
+WB_LTIFR_W,5 Wellbeing and safety,LTIFR workers (assumed row 2),per mn person-hours,0.14,0.09,133,P3 EI Q11
+WB_INJ_E,5 Wellbeing and safety,Recordable work-related injuries employees,number,5,2,133,P3 EI Q11
+WB_INJ_W,5 Wellbeing and safety,Recordable work-related injuries workers,number,6,12,133,P3 EI Q11
+WB_FAT,5 Wellbeing and safety,Fatalities (employees and workers),number,0,1,133,P3 EI Q11
+WB_HCI,5 Wellbeing and safety,High-consequence injuries excluding fatalities,number,0,0,133,P3 EI Q11
+GD_WAGES,6 Gender diversity,Gross wages paid to females,% of total wages,5.92,5.68,136,P5 EI Q3(b)
+GD_POSH,6 Gender diversity,POSH complaints filed,number,0,0,137,P5 EI Q7
+GD_POSH_UP,6 Gender diversity,POSH complaints upheld,number,0,0,137,P5 EI Q7
+ID_MSME,7 Inclusive development,Input material sourced from MSMEs and small producers,% of total purchases,17,17,145,P8 EI Q4
+ID_INDIA,7 Inclusive development,Input material sourced directly from within India,% of total purchases,82,81,145,P8 EI Q4
+ID_RURAL,7 Inclusive development,Wages: rural,% of total wage cost,74.98,75.76,145,P8 EI Q5
+ID_SEMI,7 Inclusive development,Wages: semi-urban,% of total wage cost,8.90,9.29,145,P8 EI Q5
+ID_URBAN,7 Inclusive development,Wages: urban,% of total wage cost,3.24,3.22,145,P8 EI Q5
+ID_METRO,7 Inclusive development,Wages: metropolitan,% of total wage cost,12.88,11.73,145,P8 EI Q5
+FC_BREACH,8 Fairness with customers and suppliers,Data breaches involving customer personal data,% of all data breaches,0,,148,P9 EI Q7
+FC_DPO,8 Fairness with customers and suppliers,Days of accounts payable,days,68,54,127,P1 EI Q8
+OB_TH_PCT,9 Openness of business,Purchases from trading houses,% of total purchases,9,8,127,P1 EI Q9
+OB_TH_N,9 Openness of business,Number of trading houses,number,361,315,127,P1 EI Q9
+OB_TH_TOP10,9 Openness of business,Purchases from top 10 trading houses,% of purchases from trading houses,5,48,127,P1 EI Q9
+OB_DD_PCT,9 Openness of business,Sales to dealers and distributors,% of total sales,28,26,127,P1 EI Q9
+OB_DD_N,9 Openness of business,Number of dealers and distributors,number,2956,2776,127,P1 EI Q9
+OB_DD_TOP10,9 Openness of business,Sales to top 10 dealers and distributors,% of sales to dealers,57,57,127,P1 EI Q9
+OB_RPT_P,9 Openness of business,Related-party share of purchases,%,10,7,127,P1 EI Q9
+OB_RPT_S,9 Openness of business,Related-party share of sales,%,11,12,127,P1 EI Q9
+OB_RPT_L,9 Openness of business,Related-party share of loans and advances,%,100,100,127,P1 EI Q9
+OB_RPT_I,9 Openness of business,Related-party share of investments,%,35,43,127,P1 EI Q9

@@ -1,0 +1,13 @@
+kpi_id,kpi,unit,FY2024-25,FY2025-26,change_pct
+EN_NR_EL,Non-renewable: electricity (D),GJ,281167.0,666041.0,136.9
+WB_FAT,Fatalities (employees and workers),number,1.0,0.0,-100.0
+GHG_S2,Total Scope 2 emissions,tCO2e,130729.0,202993.0,55.3
+WST_NONHAZ,Other non-hazardous waste (H),MT,106884.39,51707.64,-51.6
+OB_TH_TOP10,Purchases from top 10 trading houses,percentage points,48.0,5.0,-43.0
+GHG_S1,Total Scope 1 emissions,tCO2e,656894.0,405558.0,-38.3
+EN_NR_FUEL,Non-renewable: fuel (E),GJ,7345699.0,4625464.0,-37.0
+WST_RCV,Total waste recovered,MT,186146.56,125529.65,-32.6
+WST_TOT,Total waste generated (A to H),MT,203008.95,144490.51,-28.8
+EN_TOT,Total energy consumed,GJ,9416501.0,6942624.0,-26.3
+FC_DPO,Days of accounts payable,days,54.0,68.0,25.9
+OB_RPT_I,Related-party share of investments,percentage points,43.0,35.0,-8.0
