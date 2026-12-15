@@ -1,0 +1,1278 @@
+question,title,row,column,value,brsr_core_attribute
+A-I,Details of the listed entity,1,Item,Corporate Identity Number (CIN),
+A-I,Details of the listed entity,1,Response,L29301MH2004PLC0XXXXX (fictional placeholder),
+A-I,Details of the listed entity,2,Item,Name of the listed entity,
+A-I,Details of the listed entity,2,Response,Trivenika Auto Components Limited (fictional),
+A-I,Details of the listed entity,3,Item,Year of incorporation,
+A-I,Details of the listed entity,3,Response,2004,
+A-I,Details of the listed entity,4,Item,Registered office address,
+A-I,Details of the listed entity,4,Response,"Plot X, Chakan Industrial Area Phase II, Pune 410501, Maharashtra (fictional)",
+A-I,Details of the listed entity,5,Item,Corporate address,
+A-I,Details of the listed entity,5,Response,"Trivenika House, Pune 411001, Maharashtra (fictional)",
+A-I,Details of the listed entity,6,Item,E-mail,
+A-I,Details of the listed entity,6,Response,investors@example.com,
+A-I,Details of the listed entity,7,Item,Telephone,
+A-I,Details of the listed entity,7,Response,+91 20 0000 0000,
+A-I,Details of the listed entity,8,Item,Website,
+A-I,Details of the listed entity,8,Response,https://www.example.com,
+A-I,Details of the listed entity,9,Item,Financial year for which reporting is being done,
+A-I,Details of the listed entity,9,Response,FY2025-26 (1 April 2025 to 31 March 2026),
+A-I,Details of the listed entity,10,Item,Name of the stock exchange(s) where shares are listed,
+A-I,Details of the listed entity,10,Response,BSE Limited and National Stock Exchange of India Limited (fictional listing),
+A-I,Details of the listed entity,11,Item,Paid-up capital,
+A-I,Details of the listed entity,11,Response,"Rs 62.40 crore (6,24,00,000 equity shares of Rs 10 each)",
+A-I,Details of the listed entity,12,Item,Contact person,
+A-I,Details of the listed entity,12,Response,"Company Secretary and Compliance Officer, investors@example.com, +91 20 0000 0000",
+A-I,Details of the listed entity,13,Item,Reporting boundary,
+A-I,Details of the listed entity,13,Response,Standalone. Covers all five plants and the corporate office. The German subsidiary (a sales office) is not included.,
+A-I,Details of the listed entity,14,Item,Name of assessment or assurance provider,
+A-I,Details of the listed entity,14,Response,Illustrative only: no assessment or assurance has been performed on this fictional report. A real filer in the top 1000 would name its provider here.,
+A-I,Details of the listed entity,15,Item,Type of assessment or assurance obtained,
+A-I,Details of the listed entity,15,Response,"Illustrative only. As a top-500 company in FY2025-26, a real filer would obtain reasonable assurance or assessment of BRSR Core (SEBI LODR Master Circular dated 30 January 2026, Section IV-B, para 2.4.2).",
+A-16,Details of business activities (accounting for 90% of the turnover),1,Description of main activity,Manufacturing,
+A-16,Details of business activities (accounting for 90% of the turnover),1,Description of business activity,"Forged, machined and die-cast components and assemblies for motor vehicles",
+A-16,Details of business activities (accounting for 90% of the turnover),1,% of turnover of the entity,100.0,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),1,Product / service,Transmission and axle assemblies; Steering and suspension components,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),1,NIC code,29301,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),1,% of total turnover contributed,52.4,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),2,Product / service,"Forged and machined powertrain parts (crankshafts, gears, shafts)",
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),2,NIC code,25910,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),2,% of total turnover contributed,36.0,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),3,Product / service,Aluminium die-cast EV motor and battery housings,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),3,NIC code,24320,
+A-17,Products / services sold by the entity (accounting for 90% of the turnover),3,% of total turnover contributed,11.6,
+A-18,Number of locations where plants and / or operations / offices of the entity are situated,National,Number of plants,5,
+A-18,Number of locations where plants and / or operations / offices of the entity are situated,National,Number of offices,1,
+A-18,Number of locations where plants and / or operations / offices of the entity are situated,National,Total,6,
+A-18,Number of locations where plants and / or operations / offices of the entity are situated,International,Number of plants,0,
+A-18,Number of locations where plants and / or operations / offices of the entity are situated,International,Number of offices,0 (the German subsidiary's office is outside the reporting boundary),
+A-18,Number of locations where plants and / or operations / offices of the entity are situated,International,Total,0,
+A-19,Markets served by the entity,a. Number of locations: National (no. of states),Response,16,
+A-19,Markets served by the entity,a. Number of locations: International (no. of countries),Response,19,
+A-19,Markets served by the entity,b. Contribution of exports as a percentage of the total turnover of the entity,Response,21.4%,
+A-19,Markets served by the entity,c. A brief on types of customers,Response,"Passenger vehicle, commercial vehicle, tractor and two-wheeler OEMs in India and abroad; aftermarket distributors; the company's German subsidiary, which resells to European OEMs.",
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Particulars,Permanent (D),
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Total (A),1690,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Male No. (B),1454,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Male % (B / A),86.0,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Female No. (C),236,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Female % (C / A),14.0,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Particulars,Other than permanent (E),
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Total (A),142,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Male No. (B),118,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Male % (B / A),83.1,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Female No. (C),24,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Female % (C / A),16.9,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Particulars,Total employees (D + E),
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Total (A),1832,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Male No. (B),1572,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Male % (B / A),85.8,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Female No. (C),260,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",EMPLOYEES,Female % (C / A),14.2,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Particulars,Permanent (F),
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Total (A),2365,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Male No. (B),2173,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Male % (B / A),91.9,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Female No. (C),192,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Female % (C / A),8.1,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Particulars,Other than permanent (G),
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Total (A),3920,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Male No. (B),3492,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Male % (B / A),89.1,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Female No. (C),428,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Female % (C / A),10.9,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Particulars,Total workers (F + G),
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Total (A),6285,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Male No. (B),5665,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Male % (B / A),90.1,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Female No. (C),620,
+A-20a,"Employees and workers (including differently abled), as at 31 March 2026",WORKERS,Female % (C / A),9.9,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Particulars,Permanent (D),
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Total (A),5,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Male No. (B),4,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Male % (B / A),80.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Female No. (C),1,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Female % (C / A),20.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Particulars,Other than permanent (E),
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Total (A),0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Male No. (B),0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Male % (B / A),0.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Female No. (C),0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Female % (C / A),0.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Particulars,Total employees (D + E),
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Total (A),5,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Male No. (B),4,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Male % (B / A),80.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Female No. (C),1,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",EMPLOYEES,Female % (C / A),20.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Particulars,Permanent (F),
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Total (A),10,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Male No. (B),10,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Male % (B / A),100.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Female No. (C),0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Female % (C / A),0.0,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Particulars,Other than permanent (G),
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Total (A),8,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Male No. (B),7,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Male % (B / A),87.5,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Female No. (C),1,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Female % (C / A),12.5,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Particulars,Total workers (F + G),
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Total (A),18,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Male No. (B),17,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Male % (B / A),94.4,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Female No. (C),1,
+A-20b,"Differently abled employees and workers, as at 31 March 2026",WORKERS,Female % (C / A),5.6,
+A-21,Participation / inclusion / representation of women,Board of Directors,Total (A),9,
+A-21,Participation / inclusion / representation of women,Board of Directors,No. of females (B),2,
+A-21,Participation / inclusion / representation of women,Board of Directors,% (B / A),22.2,
+A-21,Participation / inclusion / representation of women,Key Management Personnel,Total (A),4,
+A-21,Participation / inclusion / representation of women,Key Management Personnel,No. of females (B),1,
+A-21,Participation / inclusion / representation of women,Key Management Personnel,% (B / A),25.0,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2025-26 Male,12.8,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2025-26 Female,13.3,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2025-26 Total,12.9,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2024-25 Male,10.9,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2024-25 Female,15.3,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2024-25 Total,11.5,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2023-24 Male,12.4,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2023-24 Female,15.3,
+A-22,Turnover rate for permanent employees and workers (%),Permanent employees,FY2023-24 Total,12.8,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2025-26 Male,4.9,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2025-26 Female,7.7,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2025-26 Total,5.1,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2024-25 Male,5.0,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2024-25 Female,6.2,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2024-25 Total,5.0,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2023-24 Male,4.5,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2023-24 Female,6.8,
+A-22,Turnover rate for permanent employees and workers (%),Permanent workers,FY2023-24 Total,4.7,
+A-23,Names of holding / subsidiary / associate companies / joint ventures,1,Name,Trivenika Auto Components GmbH (fictional),
+A-23,Names of holding / subsidiary / associate companies / joint ventures,1,Holding / Subsidiary / Associate / Joint Venture,Subsidiary,
+A-23,Names of holding / subsidiary / associate companies / joint ventures,1,% of shares held,100,
+A-23,Names of holding / subsidiary / associate companies / joint ventures,1,Participates in the business responsibility initiatives of the listed entity?,No,
+A-24,CSR details,"(i) Whether CSR is applicable as per section 135 of Companies Act, 2013",Response,Yes,
+A-24,CSR details,(ii) Turnover (Rs crore),Response,"3,246.81",
+A-24,CSR details,(iii) Net worth (Rs crore),Response,"2,318.70",
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Communities,Grievance redressal mechanism in place?,Yes,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Communities,FY2025-26 filed,4,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Communities,FY2025-26 pending at close,1,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Communities,FY2024-25 filed,3,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Communities,FY2024-25 pending at close,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Investors (other than shareholders),Grievance redressal mechanism in place?,Yes,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Investors (other than shareholders),FY2025-26 filed,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Investors (other than shareholders),FY2025-26 pending at close,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Investors (other than shareholders),FY2024-25 filed,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Investors (other than shareholders),FY2024-25 pending at close,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Shareholders,Grievance redressal mechanism in place?,Yes,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Shareholders,FY2025-26 filed,11,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Shareholders,FY2025-26 pending at close,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Shareholders,FY2024-25 filed,14,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Shareholders,FY2024-25 pending at close,0,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Employees and workers,Grievance redressal mechanism in place?,Yes,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Employees and workers,FY2025-26 filed,21,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Employees and workers,FY2025-26 pending at close,2,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Employees and workers,FY2024-25 filed,22,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Employees and workers,FY2024-25 pending at close,1,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Customers,Grievance redressal mechanism in place?,Yes,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Customers,FY2025-26 filed,53,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Customers,FY2025-26 pending at close,4,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Customers,FY2024-25 filed,61,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Customers,FY2024-25 pending at close,3,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Value chain partners,Grievance redressal mechanism in place?,Yes,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Value chain partners,FY2025-26 filed,5,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Value chain partners,FY2025-26 pending at close,1,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Value chain partners,FY2024-25 filed,7,
+A-25,Complaints / grievances on any of the principles under the National Guidelines on Responsible Business Conduct,Value chain partners,FY2024-25 pending at close,0,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Board of Directors,Total number of training and awareness programmes held,4,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Board of Directors,Topics / principles covered under the training and its impact,Climate risk and BRSR Core (P6); human rights due diligence (P5); anti-bribery and conflict of interest (P1); responsible advocacy (P7),
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Board of Directors,% of persons covered,100.0,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Key Managerial Personnel,Total number of training and awareness programmes held,5,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Key Managerial Personnel,Topics / principles covered under the training and its impact,All nine NGRBC principles; ethics and insider trading (P1); data privacy (P9),
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Key Managerial Personnel,% of persons covered,100.0,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Employees other than BoD and KMP,Total number of training and awareness programmes held,186,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Employees other than BoD and KMP,Topics / principles covered under the training and its impact,Code of conduct (P1); safety (P3); POSH and human rights (P5); energy and waste (P6); customer quality (P9),
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Employees other than BoD and KMP,% of persons covered,87.1,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Workers,Total number of training and awareness programmes held,412,
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Workers,Topics / principles covered under the training and its impact,Safety and machine guarding (P3); human rights and grievance channels (P5); waste segregation (P6),
+P1-E1,Percentage coverage by training and awareness programmes on any of the principles during the financial year,Workers,% of persons covered,93.0,
+P1-E8,Number of days of accounts payables ((accounts payable x 365) / cost of goods / services procured),Number of days of accounts payables,FY2025-26,73.8,8
+P1-E8,Number of days of accounts payables ((accounts payable x 365) / cost of goods / services procured),Number of days of accounts payables,FY2024-25,76.1,8
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,Metrics,a. Purchases from trading houses as % of total purchases,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,FY2025-26,9.99,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,FY2024-25,10.14,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,Metrics,b. Number of trading houses where purchases are made from,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,FY2025-26,61.0,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,FY2024-25,61.0,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,Metrics,c. Purchases from top 10 trading houses as % of total purchases from trading houses,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,FY2025-26,72.2,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of purchases,FY2024-25,72.75,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,Metrics,a. Sales to dealers / distributors as % of total sales,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,FY2025-26,3.62,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,FY2024-25,3.68,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,Metrics,b. Number of dealers / distributors to whom sales are made,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,FY2025-26,214.0,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,FY2024-25,214.0,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,Metrics,c. Sales to top 10 dealers / distributors as % of total sales to dealers / distributors,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,FY2025-26,53.96,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Concentration of sales,FY2024-25,54.93,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,Metrics,a. Purchases (purchases with related parties / total purchases),9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2025-26,0.59,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2024-25,0.59,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,Metrics,b. Sales (sales to related parties / total sales),9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2025-26,7.58,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2024-25,6.93,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,Metrics,c. Loans and advances (loans and advances given to related parties / total loans and advances),9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2025-26,32.97,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2024-25,29.36,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,Metrics,d. Investments (investments in related parties / total investments made),9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2025-26,11.47,9
+P1-E9,"Openness of business: concentration of purchases and sales with trading houses, dealers and related parties, with loans and advances and investments with related parties",Share of RPTs in,FY2024-25,13.01,9
+P2-E1,Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes,R&D,FY2025-26 (%),37.4,
+P2-E1,Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes,R&D,FY2024-25 (%),32.5,
+P2-E1,Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes,R&D,Details of improvements in environmental and social impacts,Lightweight forged and die-cast parts for EVs; low-friction gear finishing; coolant-free dry machining trials,
+P2-E1,Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes,Capex,FY2025-26 (%),17.0,
+P2-E1,Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes,Capex,FY2024-25 (%),13.4,
+P2-E1,Percentage of R&D and capital expenditure (capex) investments in specific technologies to improve the environmental and social impacts of product and processes,Capex,Details of improvements in environmental and social impacts,Rooftop solar; furnace oil to natural gas switch at Pithampur; induction billet heaters; ZLD upgrade at Sanand; press guarding,
+P2-L3,Percentage of recycled or reused input material to total material (by value) used in production,"Steel bars, aluminium alloy ingots and packaging (recycled content declared by suppliers)",FY2025-26 (%),16.9,
+P2-L3,Percentage of recycled or reused input material to total material (by value) used in production,"Steel bars, aluminium alloy ingots and packaging (recycled content declared by suppliers)",FY2024-25 (%),16.8,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Group,Employees,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Category,Permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Gender,Male,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Total (A),1454,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Health insurance No.,1454,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Accident insurance No.,1454,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Paternity benefits %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Day care facilities No.,1454,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 1454,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Group,Employees,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Category,Permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Gender,Female,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Total (A),236,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Health insurance No.,236,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Accident insurance No.,236,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Paternity benefits %,N.A.,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Day care facilities No.,236,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 100.0 | N.A.,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Group,Employees,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Category,Permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Gender,Total,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Total (A),1690,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Health insurance No.,1690,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Accident insurance No.,1690,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Paternity benefits %,86.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Day care facilities No.,1690,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",236 | 14.0 | 1454,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Group,Employees,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Category,Other than permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Gender,Male,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Total (A),118,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Health insurance No.,118,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Accident insurance No.,118,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Paternity benefits %,0.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Day care facilities No.,100,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Day care facilities %,84.7,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Group,Employees,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Category,Other than permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Gender,Female,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Total (A),24,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Health insurance No.,24,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Accident insurance No.,24,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Paternity benefits %,N.A.,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Day care facilities No.,21,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 100.0 | N.A.,Day care facilities %,87.5,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Group,Employees,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Category,Other than permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Gender,Total,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Total (A),142,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Health insurance No.,142,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Accident insurance No.,142,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Paternity benefits %,0.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Day care facilities No.,121,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",24 | 16.9 | 0,Day care facilities %,85.2,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Group,Workers,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Category,Permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Gender,Male,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Total (A),2173,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Health insurance No.,2173,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Accident insurance No.,2173,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Paternity benefits %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Day care facilities No.,2173,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 2173,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Group,Workers,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Category,Permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Gender,Female,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Total (A),192,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Health insurance No.,192,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Accident insurance No.,192,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Paternity benefits %,N.A.,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Day care facilities No.,192,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 100.0 | N.A.,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Group,Workers,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Category,Permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Gender,Total,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Total (A),2365,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Health insurance No.,2365,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Health insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Accident insurance No.,2365,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Paternity benefits %,91.9,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Day care facilities No.,2365,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",192 | 8.1 | 2173,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Group,Workers,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Category,Other than permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Gender,Male,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Total (A),3492,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Health insurance No.,2320,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Health insurance %,66.4,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Accident insurance No.,3492,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Paternity benefits %,0.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Day care facilities No.,3492,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",N.A. | N.A. | 0,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Group,Workers,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Category,Other than permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Gender,Female,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Total (A),428,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Health insurance No.,275,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Health insurance %,64.3,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Accident insurance No.,428,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Paternity benefits %,N.A.,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Day care facilities No.,428,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 100.0 | N.A.,Day care facilities %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Group,Workers,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Category,Other than permanent,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Gender,Total,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Total (A),3920,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Health insurance No.,2595,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Health insurance %,66.2,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Accident insurance No.,3920,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Accident insurance %,100.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Paternity benefits %,0.0,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Day care facilities No.,3920,
+P3-E1ab,"Details of measures for the well-being of employees (a) and workers (b), as at 31 March 2026",428 | 10.9 | 0,Day care facilities %,100.0,
+P3-E1c,Spending on measures towards well-being of employees and workers (including permanent and other than permanent),Cost incurred on well-being measures as a % of total revenue of the company,FY2025-26,0.54,5
+P3-E1c,Spending on measures towards well-being of employees and workers (including permanent and other than permanent),Cost incurred on well-being measures as a % of total revenue of the company,FY2024-25,0.54,5
+P3-E2,"Details of retirement benefits, for current and previous financial year",PF,FY2025-26 employees covered (% of total),100.0,
+P3-E2,"Details of retirement benefits, for current and previous financial year",PF,FY2025-26 workers covered (% of total),100.0,
+P3-E2,"Details of retirement benefits, for current and previous financial year",PF,FY2025-26 deducted and deposited with the authority (Y/N/N.A.),Y,
+P3-E2,"Details of retirement benefits, for current and previous financial year",PF,FY2024-25 employees covered (% of total),100.0,
+P3-E2,"Details of retirement benefits, for current and previous financial year",PF,FY2024-25 workers covered (% of total),100.0,
+P3-E2,"Details of retirement benefits, for current and previous financial year",PF,FY2024-25 deducted and deposited with the authority (Y/N/N.A.),Y,
+P3-E2,"Details of retirement benefits, for current and previous financial year",Gratuity,FY2025-26 employees covered (% of total),94.4,
+P3-E2,"Details of retirement benefits, for current and previous financial year",Gratuity,FY2025-26 workers covered (% of total),37.6,
+P3-E2,"Details of retirement benefits, for current and previous financial year",Gratuity,FY2025-26 deducted and deposited with the authority (Y/N/N.A.),Y,
+P3-E2,"Details of retirement benefits, for current and previous financial year",Gratuity,FY2024-25 employees covered (% of total),95.5,
+P3-E2,"Details of retirement benefits, for current and previous financial year",Gratuity,FY2024-25 workers covered (% of total),38.5,
+P3-E2,"Details of retirement benefits, for current and previous financial year",Gratuity,FY2024-25 deducted and deposited with the authority (Y/N/N.A.),Y,
+P3-E2,"Details of retirement benefits, for current and previous financial year",ESI,FY2025-26 employees covered (% of total),0.9,
+P3-E2,"Details of retirement benefits, for current and previous financial year",ESI,FY2025-26 workers covered (% of total),62.0,
+P3-E2,"Details of retirement benefits, for current and previous financial year",ESI,FY2025-26 deducted and deposited with the authority (Y/N/N.A.),Y,
+P3-E2,"Details of retirement benefits, for current and previous financial year",ESI,FY2024-25 employees covered (% of total),1.3,
+P3-E2,"Details of retirement benefits, for current and previous financial year",ESI,FY2024-25 workers covered (% of total),61.5,
+P3-E2,"Details of retirement benefits, for current and previous financial year",ESI,FY2024-25 deducted and deposited with the authority (Y/N/N.A.),Y,
+P3-E2,"Details of retirement benefits, for current and previous financial year","Others (NPS, on request)",FY2025-26 employees covered (% of total),N.A.,
+P3-E2,"Details of retirement benefits, for current and previous financial year","Others (NPS, on request)",FY2025-26 workers covered (% of total),N.A.,
+P3-E2,"Details of retirement benefits, for current and previous financial year","Others (NPS, on request)",FY2025-26 deducted and deposited with the authority (Y/N/N.A.),N.A.,
+P3-E2,"Details of retirement benefits, for current and previous financial year","Others (NPS, on request)",FY2024-25 employees covered (% of total),N.A.,
+P3-E2,"Details of retirement benefits, for current and previous financial year","Others (NPS, on request)",FY2024-25 workers covered (% of total),N.A.,
+P3-E2,"Details of retirement benefits, for current and previous financial year","Others (NPS, on request)",FY2024-25 deducted and deposited with the authority (Y/N/N.A.),N.A.,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Male,Permanent employees: return to work rate (%),96.7,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Male,Permanent employees: retention rate (%),93.1,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Male,Permanent workers: return to work rate (%),96.9,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Male,Permanent workers: retention rate (%),95.2,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Female,Permanent employees: return to work rate (%),90.9,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Female,Permanent employees: retention rate (%),90.0,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Female,Permanent workers: return to work rate (%),90.0,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Female,Permanent workers: retention rate (%),66.7,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Total,Permanent employees: return to work rate (%),95.1,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Total,Permanent employees: retention rate (%),92.3,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Total,Permanent workers: return to work rate (%),95.9,
+P3-E5,Return to work and retention rates of permanent employees and workers that took parental leave,Total,Permanent workers: retention rate (%),91.5,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent employees,FY2025-26 total (A),1690,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent employees,FY2025-26 members (B),0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent employees,FY2025-26 % (B / A),0.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent employees,FY2024-25 total (C),1620,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent employees,FY2024-25 members (D),0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent employees,FY2024-25 % (D / C),0.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2025-26 total (A),1454,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2025-26 members (B),0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2025-26 % (B / A),0.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2024-25 total (C),1406,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2024-25 members (D),0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2024-25 % (D / C),0.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2025-26 total (A),236,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2025-26 members (B),0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2025-26 % (B / A),0.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2024-25 total (C),214,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2024-25 members (D),0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2024-25 % (D / C),0.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent workers,FY2025-26 total (A),2365,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent workers,FY2025-26 members (B),2008,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent workers,FY2025-26 % (B / A),84.9,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent workers,FY2024-25 total (C),2320,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent workers,FY2024-25 members (D),1930,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,Total permanent workers,FY2024-25 % (D / C),83.2,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2025-26 total (A),2173,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2025-26 members (B),1843,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2025-26 % (B / A),84.8,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2024-25 total (C),2150,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2024-25 members (D),1784,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Male,FY2024-25 % (D / C),83.0,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2025-26 total (A),192,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2025-26 members (B),165,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2025-26 % (B / A),85.9,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2024-25 total (C),170,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2024-25 members (D),146,
+P3-E7,Membership of employees and workers in association(s) or unions recognised by the listed entity,  - Female,FY2024-25 % (D / C),85.9,
+P3-E8,Details of training given to employees and workers,Employees,Gender,Male,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 total (A),1572,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 health and safety measures No. (B),1461,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 % (B / A),92.9,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 skill upgradation No. (C),1223,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 % (C / A),77.8,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 total (D),1516,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 health and safety measures No. (E),1379,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 % (E / D),91.0,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 skill upgradation No. (F),1065,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 % (F / D),70.3,
+P3-E8,Details of training given to employees and workers,Employees,Gender,Female,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 total (A),260,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 health and safety measures No. (B),243,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 % (B / A),93.5,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 skill upgradation No. (C),198,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 % (C / A),76.2,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 total (D),234,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 health and safety measures No. (E),207,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 % (E / D),88.5,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 skill upgradation No. (F),167,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 % (F / D),71.4,
+P3-E8,Details of training given to employees and workers,Employees,Gender,Total,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 total (A),1832,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 health and safety measures No. (B),1704,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 % (B / A),93.0,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 skill upgradation No. (C),1421,
+P3-E8,Details of training given to employees and workers,Employees,FY2025-26 % (C / A),77.6,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 total (D),1750,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 health and safety measures No. (E),1586,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 % (E / D),90.6,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 skill upgradation No. (F),1232,
+P3-E8,Details of training given to employees and workers,Employees,FY2024-25 % (F / D),70.4,
+P3-E8,Details of training given to employees and workers,Workers,Gender,Male,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 total (A),5665,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 health and safety measures No. (B),5665,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 % (B / A),100.0,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 skill upgradation No. (C),4017,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 % (C / A),70.9,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 total (D),5460,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 health and safety measures No. (E),5460,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 % (E / D),100.0,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 skill upgradation No. (F),3791,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 % (F / D),69.4,
+P3-E8,Details of training given to employees and workers,Workers,Gender,Female,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 total (A),620,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 health and safety measures No. (B),620,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 % (B / A),100.0,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 skill upgradation No. (C),438,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 % (C / A),70.6,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 total (D),560,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 health and safety measures No. (E),560,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 % (E / D),100.0,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 skill upgradation No. (F),391,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 % (F / D),69.8,
+P3-E8,Details of training given to employees and workers,Workers,Gender,Total,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 total (A),6285,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 health and safety measures No. (B),6285,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 % (B / A),100.0,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 skill upgradation No. (C),4455,
+P3-E8,Details of training given to employees and workers,Workers,FY2025-26 % (C / A),70.9,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 total (D),6020,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 health and safety measures No. (E),6020,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 % (E / D),100.0,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 skill upgradation No. (F),4182,
+P3-E8,Details of training given to employees and workers,Workers,FY2024-25 % (F / D),69.5,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,Gender,Male,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 total (A),1572,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 No. (B),1357,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 % (B / A),86.3,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 total (C),1516,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 No. (D),1313,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 % (D / C),86.6,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,Gender,Female,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 total (A),260,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 No. (B),221,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 % (B / A),85.0,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 total (C),234,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 No. (D),203,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 % (D / C),86.8,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,Gender,Total,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 total (A),1832,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 No. (B),1578,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2025-26 % (B / A),86.1,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 total (C),1750,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 No. (D),1516,
+P3-E9,Details of performance and career development reviews of employees and workers,Employees,FY2024-25 % (D / C),86.6,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,Gender,Male,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 total (A),5665,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 No. (B),1970,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 % (B / A),34.8,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 total (C),5460,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 No. (D),1378,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 % (D / C),25.2,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,Gender,Female,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 total (A),620,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 No. (B),177,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 % (B / A),28.5,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 total (C),560,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 No. (D),105,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 % (D / C),18.8,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,Gender,Total,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 total (A),6285,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 No. (B),2147,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2025-26 % (B / A),34.2,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 total (C),6020,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 No. (D),1483,
+P3-E9,Details of performance and career development reviews of employees and workers,Workers,FY2024-25 % (D / C),24.6,
+P3-E11,Details of safety related incidents,Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked),Category,Employees,5
+P3-E11,Details of safety related incidents,Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked),FY2025-26,0.24,5
+P3-E11,Details of safety related incidents,Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked),FY2024-25,0.5,5
+P3-E11,Details of safety related incidents,Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked),Category,Workers,5
+P3-E11,Details of safety related incidents,Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked),FY2025-26,0.58,5
+P3-E11,Details of safety related incidents,Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked),FY2024-25,0.81,5
+P3-E11,Details of safety related incidents,Total recordable work-related injuries,Category,Employees,5
+P3-E11,Details of safety related incidents,Total recordable work-related injuries,FY2025-26,3.0,5
+P3-E11,Details of safety related incidents,Total recordable work-related injuries,FY2024-25,5.0,5
+P3-E11,Details of safety related incidents,Total recordable work-related injuries,Category,Workers,5
+P3-E11,Details of safety related incidents,Total recordable work-related injuries,FY2025-26,24.0,5
+P3-E11,Details of safety related incidents,Total recordable work-related injuries,FY2024-25,31.0,5
+P3-E11,Details of safety related incidents,No. of fatalities,Category,Employees,5
+P3-E11,Details of safety related incidents,No. of fatalities,FY2025-26,0.0,5
+P3-E11,Details of safety related incidents,No. of fatalities,FY2024-25,0.0,5
+P3-E11,Details of safety related incidents,No. of fatalities,Category,Workers,5
+P3-E11,Details of safety related incidents,No. of fatalities,FY2025-26,1.0,5
+P3-E11,Details of safety related incidents,No. of fatalities,FY2024-25,0.0,5
+P3-E11,Details of safety related incidents,High consequence work-related injury or ill-health (excluding fatalities),Category,Employees,5
+P3-E11,Details of safety related incidents,High consequence work-related injury or ill-health (excluding fatalities),FY2025-26,0.0,5
+P3-E11,Details of safety related incidents,High consequence work-related injury or ill-health (excluding fatalities),FY2024-25,0.0,5
+P3-E11,Details of safety related incidents,High consequence work-related injury or ill-health (excluding fatalities),Category,Workers,5
+P3-E11,Details of safety related incidents,High consequence work-related injury or ill-health (excluding fatalities),FY2025-26,1.0,5
+P3-E11,Details of safety related incidents,High consequence work-related injury or ill-health (excluding fatalities),FY2024-25,2.0,5
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Working conditions,FY2025-26 filed,7,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Working conditions,FY2025-26 pending resolution at end of year,1,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Working conditions,FY2025-26 remarks,Resolved through the plant grievance committee,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Working conditions,FY2024-25 filed,9,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Working conditions,FY2024-25 pending resolution at end of year,1,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Working conditions,FY2024-25 remarks,Resolved through the plant grievance committee,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Health and safety,FY2025-26 filed,7,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Health and safety,FY2025-26 pending resolution at end of year,1,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Health and safety,FY2025-26 remarks,Resolved through the plant grievance committee,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Health and safety,FY2024-25 filed,6,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Health and safety,FY2024-25 pending resolution at end of year,0,
+P3-E13,Number of complaints on working conditions and health and safety made by employees and workers,Health and safety,FY2024-25 remarks,Resolved through the plant grievance committee,
+P3-E14,Assessments for the year,Health and safety practices,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P3-E14,Assessments for the year,Working conditions,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Employees,Total affected FY2025-26,0,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Employees,Total affected FY2024-25,0,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Employees,Rehabilitated or family member placed FY2025-26,0,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Employees,Rehabilitated or family member placed FY2024-25,0,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Workers,Total affected FY2025-26,2,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Workers,Total affected FY2024-25,2,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Workers,Rehabilitated or family member placed FY2025-26,2,
+P3-L3,"Number of employees / workers having suffered high consequence work-related injury / ill-health / fatalities, who have been rehabilitated and placed in suitable employment or whose family members have been placed in suitable employment",Workers,Rehabilitated or family member placed FY2024-25,1,
+P3-L5,Details on assessment of value chain partners,Health and safety practices,% of value chain partners (by value of business done with such partners) that were assessed,74.7,
+P3-L5,Details on assessment of value chain partners,Working conditions,% of value chain partners (by value of business done with such partners) that were assessed,74.7,
+P1-L1,Awareness programmes conducted for value chain partners on any of the principles during the financial year,6,Topics / principles covered under the training,"Code of conduct and anti-bribery (P1); safety and labour standards (P3, P5); energy and waste (P6)",
+P1-L1,Awareness programmes conducted for value chain partners on any of the principles during the financial year,6,% of value chain partners covered (by value of business done with such partners) under the awareness programmes,80.4,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,Category,Permanent,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 total (A),1690,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 No. covered (B),1481,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 % (B / A),87.6,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 total (C),1620,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 No. covered (D),1039,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 % (D / C),64.1,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,Category,Other than permanent,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 total (A),142,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 No. covered (B),110,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 % (B / A),77.5,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 total (C),130,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 No. covered (D),96,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 % (D / C),73.8,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,Category,Total employees,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 total (A),1832,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 No. covered (B),1591,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2025-26 % (B / A),86.8,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 total (C),1750,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 No. covered (D),1135,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Employees,FY2024-25 % (D / C),64.9,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,Category,Permanent,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 total (A),2365,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 No. covered (B),1923,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 % (B / A),81.3,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 total (C),2320,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 No. covered (D),1219,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 % (D / C),52.5,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,Category,Other than permanent,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 total (A),3920,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 No. covered (B),2713,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 % (B / A),69.2,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 total (C),3700,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 No. covered (D),1524,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 % (D / C),41.2,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,Category,Total workers,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 total (A),6285,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 No. covered (B),4636,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2025-26 % (B / A),73.8,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 total (C),6020,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 No. covered (D),2743,
+P5-E1,Employees and workers who have been provided training on human rights issues and policy(ies) of the entity,Workers,FY2024-25 % (D / C),45.6,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Category,Permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Gender,Male,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 total (A),1454,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 equal to minimum wage No. (B),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (B / A),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 more than minimum wage No. (C),1454,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (C / A),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 total (D),1406,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 equal to minimum wage No. (E),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (E / D),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 more than minimum wage No. (F),1406,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (F / D),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Category,Permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Gender,Female,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 total (A),236,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 equal to minimum wage No. (B),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (B / A),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 more than minimum wage No. (C),236,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (C / A),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 total (D),214,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 equal to minimum wage No. (E),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (E / D),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 more than minimum wage No. (F),214,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (F / D),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Category,Other than permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Gender,Male,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 total (A),118,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 equal to minimum wage No. (B),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (B / A),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 more than minimum wage No. (C),118,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (C / A),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 total (D),110,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 equal to minimum wage No. (E),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (E / D),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 more than minimum wage No. (F),110,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (F / D),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Category,Other than permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,Gender,Female,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 total (A),24,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 equal to minimum wage No. (B),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (B / A),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 more than minimum wage No. (C),24,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2025-26 % (C / A),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 total (D),20,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 equal to minimum wage No. (E),0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (E / D),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 more than minimum wage No. (F),20,
+P5-E2,Details of minimum wages paid to employees and workers,Employees,FY2024-25 % (F / D),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Category,Permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Gender,Male,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 total (A),2173,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 equal to minimum wage No. (B),0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (B / A),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 more than minimum wage No. (C),2173,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (C / A),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 total (D),2150,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 equal to minimum wage No. (E),0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (E / D),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 more than minimum wage No. (F),2150,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (F / D),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Category,Permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Gender,Female,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 total (A),192,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 equal to minimum wage No. (B),0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (B / A),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 more than minimum wage No. (C),192,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (C / A),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 total (D),170,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 equal to minimum wage No. (E),0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (E / D),0.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 more than minimum wage No. (F),170,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (F / D),100.0,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Category,Other than permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Gender,Male,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 total (A),3492,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 equal to minimum wage No. (B),1443,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (B / A),41.3,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 more than minimum wage No. (C),2049,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (C / A),58.7,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 total (D),3310,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 equal to minimum wage No. (E),1407,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (E / D),42.5,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 more than minimum wage No. (F),1903,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (F / D),57.5,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Category,Other than permanent,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,Gender,Female,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 total (A),428,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 equal to minimum wage No. (B),188,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (B / A),43.9,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 more than minimum wage No. (C),240,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2025-26 % (C / A),56.1,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 total (D),390,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 equal to minimum wage No. (E),173,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (E / D),44.4,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 more than minimum wage No. (F),217,
+P5-E2,Details of minimum wages paid to employees and workers,Workers,FY2024-25 % (F / D),55.6,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Board of Directors (BoD),Male number,7,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Board of Directors (BoD),Male median remuneration (Rs),3400000.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Board of Directors (BoD),Female number,2,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Board of Directors (BoD),Female median remuneration (Rs),3550000.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Key Managerial Personnel,Male number,3,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Key Managerial Personnel,Male median remuneration (Rs),19042200.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Key Managerial Personnel,Female number,1,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Key Managerial Personnel,Female median remuneration (Rs),5130200.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Employees other than BoD and KMP,Male number,1451,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Employees other than BoD and KMP,Male median remuneration (Rs),1034600.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Employees other than BoD and KMP,Female number,235,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Employees other than BoD and KMP,Female median remuneration (Rs),956000.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Workers,Male number,2173,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Workers,Male median remuneration (Rs),470400.0,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Workers,Female number,192,
+P5-E3a,"Median remuneration / salary / wages (Rs, FY2025-26)",Workers,Female median remuneration (Rs),430600.0,
+P5-E3b,Gross wages paid to females as % of total wages paid by the entity,Gross wages paid to females as % of total wages,FY2025-26,11.3,6
+P5-E3b,Gross wages paid to females as % of total wages paid by the entity,Gross wages paid to females as % of total wages,FY2024-25,10.3,6
+P5-E6,Number of complaints made by employees and workers,Sexual harassment,FY2025-26 filed,3,
+P5-E6,Number of complaints made by employees and workers,Sexual harassment,FY2025-26 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Sexual harassment,FY2025-26 remarks,Resolved through the plant grievance committee,
+P5-E6,Number of complaints made by employees and workers,Sexual harassment,FY2024-25 filed,2,
+P5-E6,Number of complaints made by employees and workers,Sexual harassment,FY2024-25 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Sexual harassment,FY2024-25 remarks,Resolved through the plant grievance committee,
+P5-E6,Number of complaints made by employees and workers,Discrimination at workplace,FY2025-26 filed,1,
+P5-E6,Number of complaints made by employees and workers,Discrimination at workplace,FY2025-26 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Discrimination at workplace,FY2025-26 remarks,Resolved through the plant grievance committee,
+P5-E6,Number of complaints made by employees and workers,Discrimination at workplace,FY2024-25 filed,1,
+P5-E6,Number of complaints made by employees and workers,Discrimination at workplace,FY2024-25 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Discrimination at workplace,FY2024-25 remarks,Resolved through the plant grievance committee,
+P5-E6,Number of complaints made by employees and workers,Child labour,FY2025-26 filed,0,
+P5-E6,Number of complaints made by employees and workers,Child labour,FY2025-26 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Child labour,FY2025-26 remarks,Nil,
+P5-E6,Number of complaints made by employees and workers,Child labour,FY2024-25 filed,0,
+P5-E6,Number of complaints made by employees and workers,Child labour,FY2024-25 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Child labour,FY2024-25 remarks,Nil,
+P5-E6,Number of complaints made by employees and workers,Forced labour / involuntary labour,FY2025-26 filed,0,
+P5-E6,Number of complaints made by employees and workers,Forced labour / involuntary labour,FY2025-26 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Forced labour / involuntary labour,FY2025-26 remarks,Nil,
+P5-E6,Number of complaints made by employees and workers,Forced labour / involuntary labour,FY2024-25 filed,0,
+P5-E6,Number of complaints made by employees and workers,Forced labour / involuntary labour,FY2024-25 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Forced labour / involuntary labour,FY2024-25 remarks,Nil,
+P5-E6,Number of complaints made by employees and workers,Wages,FY2025-26 filed,3,
+P5-E6,Number of complaints made by employees and workers,Wages,FY2025-26 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Wages,FY2025-26 remarks,Resolved through the plant grievance committee,
+P5-E6,Number of complaints made by employees and workers,Wages,FY2024-25 filed,4,
+P5-E6,Number of complaints made by employees and workers,Wages,FY2024-25 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Wages,FY2024-25 remarks,Resolved through the plant grievance committee,
+P5-E6,Number of complaints made by employees and workers,Other human rights-related issues,FY2025-26 filed,0,
+P5-E6,Number of complaints made by employees and workers,Other human rights-related issues,FY2025-26 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Other human rights-related issues,FY2025-26 remarks,Nil,
+P5-E6,Number of complaints made by employees and workers,Other human rights-related issues,FY2024-25 filed,0,
+P5-E6,Number of complaints made by employees and workers,Other human rights-related issues,FY2024-25 pending resolution at end of year,0,
+P5-E6,Number of complaints made by employees and workers,Other human rights-related issues,FY2024-25 remarks,Nil,
+P5-E7,"Complaints filed under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH)",Total complaints reported under POSH (A),FY2025-26,3.0,6
+P5-E7,"Complaints filed under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH)",Total complaints reported under POSH (A),FY2024-25,2.0,6
+P5-E7,"Complaints filed under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH)",Complaints on POSH as a % of female employees / workers,FY2025-26,0.34,6
+P5-E7,"Complaints filed under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH)",Complaints on POSH as a % of female employees / workers,FY2024-25,0.25,6
+P5-E7,"Complaints filed under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH)",Complaints on POSH upheld,FY2025-26,2.0,6
+P5-E7,"Complaints filed under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH)",Complaints on POSH upheld,FY2024-25,1.0,6
+P5-E10,Assessments for the year,Child labour,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P5-E10,Assessments for the year,Forced / involuntary labour,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P5-E10,Assessments for the year,Sexual harassment,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P5-E10,Assessments for the year,Discrimination at workplace,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P5-E10,Assessments for the year,Wages,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P5-E10,Assessments for the year,Others: freedom of association,% of plants and offices that were assessed (by entity or statutory authorities or third parties),100,
+P5-L4,Details on assessment of value chain partners,Sexual harassment,% of value chain partners (by value of business done with such partners) that were assessed,69.2,
+P5-L4,Details on assessment of value chain partners,Discrimination at workplace,% of value chain partners (by value of business done with such partners) that were assessed,69.2,
+P5-L4,Details on assessment of value chain partners,Child labour,% of value chain partners (by value of business done with such partners) that were assessed,69.2,
+P5-L4,Details on assessment of value chain partners,Forced labour / involuntary labour,% of value chain partners (by value of business done with such partners) that were assessed,69.2,
+P5-L4,Details on assessment of value chain partners,Wages,% of value chain partners (by value of business done with such partners) that were assessed,69.2,
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,Parameter,Total electricity consumption (A),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2025-26,91260.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2024-25,64620.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,Parameter,Total fuel consumption (B),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2025-26,0.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2024-25,0.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,Parameter,Energy consumption through other sources (C),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2025-26,0.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2024-25,0.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,Parameter,Total energy consumed from renewable sources (A+B+C),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2025-26,91260.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From renewable sources,FY2024-25,64620.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,Parameter,Total electricity consumption (D),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2025-26,359100.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2024-25,379584.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,Parameter,Total fuel consumption (E),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2025-26,925428.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2024-25,847302.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,Parameter,Energy consumption through other sources (F),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2025-26,0.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2024-25,0.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,Parameter,Total energy consumed from non-renewable sources (D+E+F),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2025-26,1284528.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,From non-renewable sources,FY2024-25,1226886.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Total,Parameter,Total energy consumed (A+B+C+D+E+F),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Total,FY2025-26,1375788.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Total,FY2024-25,1291506.0,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,Parameter,Energy intensity per rupee of turnover (GJ per Rs crore of revenue from operations),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,FY2025-26,423.7353,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,FY2024-25,442.5359,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,Parameter,Energy intensity per rupee of turnover adjusted for PPP (GJ per US$ million PPP),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,FY2025-26,863.5726,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,FY2024-25,903.6583,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,Parameter,Energy intensity in terms of physical output (GJ per tonne of components dispatched),3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,FY2025-26,9.6886,3
+P6-E1,Details of total energy consumption (in gigajoules) and energy intensity,Intensity,FY2024-25,9.8588,3
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),Parameter,(i) Surface water,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2025-26,0.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2024-25,0.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),Parameter,(ii) Groundwater,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2025-26,149700.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2024-25,158700.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),Parameter,(iii) Third party water,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2025-26,366000.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2024-25,361600.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),Parameter,(iv) Seawater / desalinated water,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2025-26,0.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2024-25,0.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),Parameter,(v) Others (harvested rainwater),2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2025-26,12800.0,2
+P6-E3,Disclosures related to water,Water withdrawal by source (in kL),FY2024-25,10300.0,2
+P6-E3,Disclosures related to water,Total,Parameter,Total volume of water withdrawal (in kL) (i + ii + iii + iv + v),2
+P6-E3,Disclosures related to water,Total,FY2025-26,528500.0,2
+P6-E3,Disclosures related to water,Total,FY2024-25,530600.0,2
+P6-E3,Disclosures related to water,Total,Parameter,Total volume of water consumption (in kL),2
+P6-E3,Disclosures related to water,Total,FY2025-26,447800.0,2
+P6-E3,Disclosures related to water,Total,FY2024-25,444500.0,2
+P6-E3,Disclosures related to water,Intensity,Parameter,Water intensity per rupee of turnover (kL per Rs crore of revenue from operations),2
+P6-E3,Disclosures related to water,Intensity,FY2025-26,137.92,2
+P6-E3,Disclosures related to water,Intensity,FY2024-25,152.3084,2
+P6-E3,Disclosures related to water,Intensity,Parameter,Water intensity per rupee of turnover adjusted for PPP (kL per US$ million PPP),2
+P6-E3,Disclosures related to water,Intensity,FY2025-26,281.0809,2
+P6-E3,Disclosures related to water,Intensity,FY2024-25,311.0138,2
+P6-E3,Disclosures related to water,Intensity,Parameter,Water intensity in terms of physical output (kL per tonne),2
+P6-E3,Disclosures related to water,Intensity,FY2025-26,3.1535,2
+P6-E3,Disclosures related to water,Intensity,FY2024-25,3.3931,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(i) To surface water,Treatment,No treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(i) To surface water,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(i) To surface water,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(i) To surface water,Treatment,With treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(i) To surface water,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(i) To surface water,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(ii) To groundwater,Treatment,No treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(ii) To groundwater,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(ii) To groundwater,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(ii) To groundwater,Treatment,With treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(ii) To groundwater,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(ii) To groundwater,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iii) To seawater,Treatment,No treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iii) To seawater,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iii) To seawater,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iii) To seawater,Treatment,With treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iii) To seawater,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iii) To seawater,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iv) Sent to third-parties,Treatment,No treatment (domestic sewage to municipal sewer),2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iv) Sent to third-parties,FY2025-26,3400,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iv) Sent to third-parties,FY2024-25,3300,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iv) Sent to third-parties,Treatment,"With treatment: secondary (own ETP and STP), then CETP",2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iv) Sent to third-parties,FY2025-26,77300,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(iv) Sent to third-parties,FY2024-25,82800,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(v) Others,Treatment,No treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(v) Others,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(v) Others,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(v) Others,Treatment,With treatment,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(v) Others,FY2025-26,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),(v) Others,FY2024-25,0,2
+P6-E4,Water discharged by destination and level of treatment (in kL),Total water discharged (in kL),Treatment,,2
+P6-E4,Water discharged by destination and level of treatment (in kL),Total water discharged (in kL),FY2025-26,80700,2
+P6-E4,Water discharged by destination and level of treatment (in kL),Total water discharged (in kL),FY2024-25,86100,2
+P6-E6,Details of air emissions (other than GHG emissions),NOx,Unit,tonnes,
+P6-E6,Details of air emissions (other than GHG emissions),NOx,FY2025-26,81.92,
+P6-E6,Details of air emissions (other than GHG emissions),NOx,FY2024-25,99.41,
+P6-E6,Details of air emissions (other than GHG emissions),SOx,Unit,tonnes,
+P6-E6,Details of air emissions (other than GHG emissions),SOx,FY2025-26,15.67,
+P6-E6,Details of air emissions (other than GHG emissions),SOx,FY2024-25,38.86,
+P6-E6,Details of air emissions (other than GHG emissions),PM,Unit,tonnes,
+P6-E6,Details of air emissions (other than GHG emissions),PM,FY2025-26,20.96,
+P6-E6,Details of air emissions (other than GHG emissions),PM,FY2024-25,25.31,
+P6-E6,Details of air emissions (other than GHG emissions),Persistent organic pollutants (POP),Unit,-,
+P6-E6,Details of air emissions (other than GHG emissions),Persistent organic pollutants (POP),FY2025-26,Not monitored (not a notified parameter for these stacks),
+P6-E6,Details of air emissions (other than GHG emissions),Persistent organic pollutants (POP),FY2024-25,Not monitored,
+P6-E6,Details of air emissions (other than GHG emissions),Volatile organic compounds (VOC),Unit,-,
+P6-E6,Details of air emissions (other than GHG emissions),Volatile organic compounds (VOC),FY2025-26,Not monitored (not a notified parameter for these stacks),
+P6-E6,Details of air emissions (other than GHG emissions),Volatile organic compounds (VOC),FY2024-25,Not monitored,
+P6-E6,Details of air emissions (other than GHG emissions),Hazardous air pollutants (HAP),Unit,-,
+P6-E6,Details of air emissions (other than GHG emissions),Hazardous air pollutants (HAP),FY2025-26,Not monitored (not a notified parameter for these stacks),
+P6-E6,Details of air emissions (other than GHG emissions),Hazardous air pollutants (HAP),FY2024-25,Not monitored,
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,"Total Scope 1 emissions (break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",Unit,tCO2e,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,"Total Scope 1 emissions (break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",FY2025-26,53331.0,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,"Total Scope 1 emissions (break-up of the GHG into CO2, CH4, N2O, HFCs, PFCs, SF6, NF3, if available)",FY2024-25,49416.0,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 2 emissions (grid factor on electricity bought from the distribution company),Unit,tCO2e,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 2 emissions (grid factor on electricity bought from the distribution company),FY2025-26,67331.0,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 2 emissions (grid factor on electricity bought from the distribution company),FY2024-25,74862.0,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emissions,Unit,tCO2e,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emissions,FY2025-26,120663.0,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emissions,FY2024-25,124279.0,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity per rupee of turnover,Unit,tCO2e per Rs crore of revenue from operations,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity per rupee of turnover,FY2025-26,37.1634,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity per rupee of turnover,FY2024-25,42.5842,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for PPP,Unit,tCO2e per US$ million PPP,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for PPP,FY2025-26,75.7391,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity per rupee of turnover adjusted for PPP,FY2024-25,86.957,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity in terms of physical output,Unit,tCO2e per tonne of components dispatched,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity in terms of physical output,FY2025-26,0.8497,1
+P6-E7,Details of greenhouse gas emissions (Scope 1 and Scope 2 emissions) and its intensity,Total Scope 1 and Scope 2 emission intensity in terms of physical output,FY2024-25,0.9487,1
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Plastic waste (A),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,230.2,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,239.4,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,E-waste (B),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,11.0,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,11.5,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Bio-medical waste (C),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,2.7,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,2.7,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Construction and demolition waste (D),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,235.0,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,244.4,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Battery waste (E),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,19.3,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,20.0,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Radioactive waste (F),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,0.0,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,0.0,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Other hazardous waste (G),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,1859.5,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,1933.8,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Other non-hazardous waste generated (H),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,30155.5,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,28044.6,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),Parameter,Total (A + B + C + D + E + F + G + H),4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2025-26,32513.2,4
+P6-E9,Details related to waste management by the entity,Total waste generated (in metric tonnes),FY2024-25,30496.4,4
+P6-E9,Details related to waste management by the entity,Intensity,Parameter,Waste intensity per rupee of turnover (t per Rs crore of revenue from operations),4
+P6-E9,Details related to waste management by the entity,Intensity,FY2025-26,10.0139,4
+P6-E9,Details related to waste management by the entity,Intensity,FY2024-25,10.4496,4
+P6-E9,Details related to waste management by the entity,Intensity,Parameter,Waste intensity per rupee of turnover adjusted for PPP (t per US$ million PPP),4
+P6-E9,Details related to waste management by the entity,Intensity,FY2025-26,20.4083,4
+P6-E9,Details related to waste management by the entity,Intensity,FY2024-25,21.3381,4
+P6-E9,Details related to waste management by the entity,Intensity,Parameter,Waste intensity in terms of physical output (t per tonne dispatched),4
+P6-E9,Details related to waste management by the entity,Intensity,FY2025-26,0.229,4
+P6-E9,Details related to waste management by the entity,Intensity,FY2024-25,0.2328,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",Parameter,(i) Recycled,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2025-26,28264.5,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2024-25,26398.9,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",Parameter,(ii) Re-used,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2025-26,1615.0,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2024-25,1527.8,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",Parameter,(iii) Other recovery operations,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2025-26,1178.5,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2024-25,1185.1,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",Parameter,Total,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2025-26,31058.0,4
+P6-E9,Details related to waste management by the entity,"Waste recovered through recycling, re-using or other recovery operations (in metric tonnes)",FY2024-25,29111.8,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),Parameter,(i) Incineration,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2025-26,24.2,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2024-25,25.1,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),Parameter,(ii) Landfilling,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2025-26,1431.0,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2024-25,1359.5,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),Parameter,(iii) Other disposal operations,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2025-26,0.0,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2024-25,0.0,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),Parameter,Total,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2025-26,1455.2,4
+P6-E9,Details related to waste management by the entity,Waste disposed by nature of disposal method (in metric tonnes),FY2024-25,1384.6,4
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (i) Surface water,FY2025-26,0.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (i) Surface water,FY2024-25,0.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (ii) Groundwater,FY2025-26,7900.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (ii) Groundwater,FY2024-25,9200.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (iii) Third party water,FY2025-26,112700.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (iii) Third party water,FY2024-25,106500.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (iv) Seawater / desalinated water,FY2025-26,0.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (iv) Seawater / desalinated water,FY2024-25,0.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (v) Others,FY2025-26,0.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water withdrawal: (v) Others,FY2024-25,0.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Total volume of water withdrawal (kL),FY2025-26,120600.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Total volume of water withdrawal (kL),FY2024-25,115700.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Total volume of water consumption (kL),FY2025-26,100700.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Total volume of water consumption (kL),FY2024-25,93900.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water intensity per tonne of output at these plants (kL/t),FY2025-26,3.596,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water intensity per tonne of output at these plants (kL/t),FY2024-25,3.817,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water discharge: sent to third-parties with secondary treatment (kL),FY2025-26,19900.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Water discharge: sent to third-parties with secondary treatment (kL),FY2024-25,21800.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Total water discharged (kL),FY2025-26,19900.0,
+P6-L1,"Water withdrawal, consumption and discharge in areas of water stress (in kL): Sanand (Gujarat) and Manesar (Haryana)",Total water discharged (kL),FY2024-25,21800.0,
+P6-L2,"Scope 3 emissions and its intensity (screening estimate, FY2025-26 only)",Total Scope 3 emissions (categories 1 to 7 and 9; screening),Unit,tCO2e,
+P6-L2,"Scope 3 emissions and its intensity (screening estimate, FY2025-26 only)",Total Scope 3 emissions (categories 1 to 7 and 9; screening),FY2025-26,356264.0,
+P6-L2,"Scope 3 emissions and its intensity (screening estimate, FY2025-26 only)",Total Scope 3 emissions per rupee of turnover,Unit,tCO2e per Rs crore of revenue from operations,
+P6-L2,"Scope 3 emissions and its intensity (screening estimate, FY2025-26 only)",Total Scope 3 emissions per rupee of turnover,FY2025-26,109.73,
+P6-L2,"Scope 3 emissions and its intensity (screening estimate, FY2025-26 only)",Total Scope 3 emission intensity in terms of physical output,Unit,tCO2e per tonne dispatched,
+P6-L2,"Scope 3 emissions and its intensity (screening estimate, FY2025-26 only)",Total Scope 3 emission intensity in terms of physical output,FY2025-26,2.509,
+P6-L7,Percentage of value chain partners (by value of business done with such partners) that were assessed for environmental impacts,Value chain partners assessed for environmental impacts,% (by value),71.7,
+P8-E4,Percentage of input material (inputs to total inputs by value) sourced from suppliers,Directly sourced from MSMEs / small producers,FY2025-26,27.5,7
+P8-E4,Percentage of input material (inputs to total inputs by value) sourced from suppliers,Directly sourced from MSMEs / small producers,FY2024-25,27.4,7
+P8-E4,Percentage of input material (inputs to total inputs by value) sourced from suppliers,Directly from within India,FY2025-26,88.2,7
+P8-E4,Percentage of input material (inputs to total inputs by value) sourced from suppliers,Directly from within India,FY2024-25,88.0,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Rural,FY2025-26,0.0,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Rural,FY2024-25,0.0,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Semi-urban,FY2025-26,54.3,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Semi-urban,FY2024-25,53.2,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Urban,FY2025-26,36.8,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Urban,FY2024-25,36.7,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Metropolitan,FY2025-26,9.0,7
+P8-E5,"Job creation in smaller towns: disclose wages paid to persons employed (including employees or workers employed on a permanent or non-permanent / on contract basis) in the following locations, as % of total wage cost",Metropolitan,FY2024-25,10.1,7
+P8-L2,CSR projects undertaken in designated aspirational districts as identified by government bodies,1,State,Haryana,
+P8-L2,CSR projects undertaken in designated aspirational districts as identified by government bodies,1,Aspirational district,Nuh (Haryana),
+P8-L2,CSR projects undertaken in designated aspirational districts as identified by government bodies,1,Amount spent (Rs crore),1.15,
+P8-L2,CSR projects undertaken in designated aspirational districts as identified by government bodies,2,State,Madhya Pradesh,
+P8-L2,CSR projects undertaken in designated aspirational districts as identified by government bodies,2,Aspirational district,Barwani (Madhya Pradesh),
+P8-L2,CSR projects undertaken in designated aspirational districts as identified by government bodies,2,Amount spent (Rs crore),0.94,
+P8-L6,Details of beneficiaries of CSR projects,Science labs and remedial classes in government schools near plants,No. of persons benefited from CSR projects,6800,
+P8-L6,Details of beneficiaries of CSR projects,Science labs and remedial classes in government schools near plants,% from vulnerable and marginalised groups,78.0,
+P8-L6,Details of beneficiaries of CSR projects,ITI-linked skilling for youth in manufacturing trades,No. of persons benefited from CSR projects,920,
+P8-L6,Details of beneficiaries of CSR projects,ITI-linked skilling for youth in manufacturing trades,% from vulnerable and marginalised groups,86.0,
+P8-L6,Details of beneficiaries of CSR projects,Mobile health vans and anaemia screening,No. of persons benefited from CSR projects,14200,
+P8-L6,Details of beneficiaries of CSR projects,Mobile health vans and anaemia screening,% from vulnerable and marginalised groups,91.0,
+P8-L6,Details of beneficiaries of CSR projects,Lake rejuvenation and check dams,No. of persons benefited from CSR projects,5100,
+P8-L6,Details of beneficiaries of CSR projects,Lake rejuvenation and check dams,% from vulnerable and marginalised groups,42.0,
+P8-L6,Details of beneficiaries of CSR projects,Toilets and drinking water in village schools,No. of persons benefited from CSR projects,3300,
+P8-L6,Details of beneficiaries of CSR projects,Toilets and drinking water in village schools,% from vulnerable and marginalised groups,65.0,
+P8-L6,Details of beneficiaries of CSR projects,Flood relief kits,No. of persons benefited from CSR projects,1900,
+P8-L6,Details of beneficiaries of CSR projects,Flood relief kits,% from vulnerable and marginalised groups,95.0,
+P9-E2,Turnover of products and / or services as a percentage of turnover from all products / services that carry information about,Environmental and social parameters relevant to the product,As a percentage to total turnover,47.6,
+P9-E2,Turnover of products and / or services as a percentage of turnover from all products / services that carry information about,Safe and responsible usage,As a percentage to total turnover,100.0,
+P9-E2,Turnover of products and / or services as a percentage of turnover from all products / services that carry information about,Recycling and / or safe disposal,As a percentage to total turnover,100.0,
+P9-E3,Number of consumer complaints,Data privacy,FY2025-26 received,0,
+P9-E3,Number of consumer complaints,Data privacy,FY2025-26 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Data privacy,FY2025-26 remarks,Nil,
+P9-E3,Number of consumer complaints,Data privacy,FY2024-25 received,0,
+P9-E3,Number of consumer complaints,Data privacy,FY2024-25 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Data privacy,FY2024-25 remarks,Nil,
+P9-E3,Number of consumer complaints,Advertising,FY2025-26 received,0,
+P9-E3,Number of consumer complaints,Advertising,FY2025-26 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Advertising,FY2025-26 remarks,Nil,
+P9-E3,Number of consumer complaints,Advertising,FY2024-25 received,0,
+P9-E3,Number of consumer complaints,Advertising,FY2024-25 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Advertising,FY2024-25 remarks,Nil,
+P9-E3,Number of consumer complaints,Cyber-security,FY2025-26 received,0,
+P9-E3,Number of consumer complaints,Cyber-security,FY2025-26 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Cyber-security,FY2025-26 remarks,Nil,
+P9-E3,Number of consumer complaints,Cyber-security,FY2024-25 received,0,
+P9-E3,Number of consumer complaints,Cyber-security,FY2024-25 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Cyber-security,FY2024-25 remarks,Nil,
+P9-E3,Number of consumer complaints,Delivery of essential services,FY2025-26 received,0,
+P9-E3,Number of consumer complaints,Delivery of essential services,FY2025-26 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Delivery of essential services,FY2025-26 remarks,Nil,
+P9-E3,Number of consumer complaints,Delivery of essential services,FY2024-25 received,0,
+P9-E3,Number of consumer complaints,Delivery of essential services,FY2024-25 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Delivery of essential services,FY2024-25 remarks,Nil,
+P9-E3,Number of consumer complaints,Restrictive trade practices,FY2025-26 received,0,
+P9-E3,Number of consumer complaints,Restrictive trade practices,FY2025-26 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Restrictive trade practices,FY2025-26 remarks,Nil,
+P9-E3,Number of consumer complaints,Restrictive trade practices,FY2024-25 received,0,
+P9-E3,Number of consumer complaints,Restrictive trade practices,FY2024-25 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Restrictive trade practices,FY2024-25 remarks,Nil,
+P9-E3,Number of consumer complaints,Unfair trade practices,FY2025-26 received,0,
+P9-E3,Number of consumer complaints,Unfair trade practices,FY2025-26 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Unfair trade practices,FY2025-26 remarks,Nil,
+P9-E3,Number of consumer complaints,Unfair trade practices,FY2024-25 received,0,
+P9-E3,Number of consumer complaints,Unfair trade practices,FY2024-25 pending resolution at end of year,0,
+P9-E3,Number of consumer complaints,Unfair trade practices,FY2024-25 remarks,Nil,
+P9-E3,Number of consumer complaints,Other (product quality),FY2025-26 received,53,
+P9-E3,Number of consumer complaints,Other (product quality),FY2025-26 pending resolution at end of year,4,
+P9-E3,Number of consumer complaints,Other (product quality),FY2025-26 remarks,Closed through 8D corrective action with the OEM,
+P9-E3,Number of consumer complaints,Other (product quality),FY2024-25 received,61,
+P9-E3,Number of consumer complaints,Other (product quality),FY2024-25 pending resolution at end of year,3,
+P9-E3,Number of consumer complaints,Other (product quality),FY2024-25 remarks,Closed through 8D corrective action with the OEM,
+P9-E4,Details of instances of product recalls on account of safety issues,Voluntary recalls,Number,1,
+P9-E4,Details of instances of product recalls on account of safety issues,Voluntary recalls,Reasons for recall,"One batch of steering knuckles (1,840 parts) recalled from an OEM line after a forging lap defect; no vehicles reached customers",
+P9-E4,Details of instances of product recalls on account of safety issues,Forced recalls,Number,0,
+P9-E4,Details of instances of product recalls on account of safety issues,Forced recalls,Reasons for recall,Nil,
+P9-E7,Data breaches,a. Number of instances of data breaches,FY2025-26,0,8
+P9-E7,Data breaches,a. Number of instances of data breaches,FY2024-25,0,8
+P9-E7,Data breaches,b. Percentage of data breaches involving personally identifiable information of customers,FY2025-26,0,8
+P9-E7,Data breaches,b. Percentage of data breaches involving personally identifiable information of customers,FY2024-25,0,8
+P9-E7,Data breaches,"c. Impact, if any, of the data breaches",FY2025-26,Nil,8
+P9-E7,Data breaches,"c. Impact, if any, of the data breaches",FY2024-25,Nil,8
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Attribute,Green-house gas (GHG) footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Parameter,Total Scope 1 emissions (tCO2e),
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2025-26,53331.3,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2024-25,49416.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Attribute,Green-house gas (GHG) footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Parameter,Total Scope 2 emissions (tCO2e),
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2025-26,67331.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2024-25,74862.4,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Attribute,Green-house gas (GHG) footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Parameter,Scope 1 and 2 intensity (tCO2e per Rs crore of revenue),
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2025-26,37.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2024-25,42.6,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Attribute,Green-house gas (GHG) footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Parameter,Scope 1 and 2 intensity (tCO2e per US$ million PPP),
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2025-26,75.7,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2024-25,87.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Attribute,Green-house gas (GHG) footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,Parameter,Scope 1 and 2 intensity (tCO2e per tonne dispatched),
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2025-26,0.8497,
+CORE,BRSR Core: key performance indicators (Annexure 17A),1,FY2024-25,0.9487,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Attribute,Water footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Parameter,Total water consumption (kL),
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2025-26,447800.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2024-25,444500.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Attribute,Water footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Parameter,Water consumption intensity (kL per Rs crore of revenue),
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2025-26,137.9,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2024-25,152.3,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Attribute,Water footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Parameter,Water consumption intensity (kL per US$ million PPP),
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2025-26,281.1,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2024-25,311.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Attribute,Water footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Parameter,Water consumption intensity (kL per tonne dispatched),
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2025-26,3.1535,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2024-25,3.3931,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Attribute,Water footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,Parameter,"Water discharge, all to third parties (kL)",
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2025-26,80700.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),2,FY2024-25,86100.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Attribute,Energy footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Parameter,Total energy consumed (GJ),
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2025-26,1375788.1,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2024-25,1291505.6,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Attribute,Energy footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Parameter,% of energy consumed from renewable sources,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2025-26,6.6,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2024-25,5.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Attribute,Energy footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Parameter,Energy intensity (GJ per Rs crore of revenue),
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2025-26,423.7,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2024-25,442.5,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Attribute,Energy footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Parameter,Energy intensity (GJ per US$ million PPP),
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2025-26,863.6,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2024-25,903.7,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Attribute,Energy footprint,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,Parameter,Energy intensity (GJ per tonne dispatched),
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2025-26,9.6886,
+CORE,BRSR Core: key performance indicators (Annexure 17A),3,FY2024-25,9.8588,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Plastic waste generated (t),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,230.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,239.4,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Total waste generated (t),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,32513.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,30496.4,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Waste intensity (t per Rs crore of revenue),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,10.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,10.4,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Waste intensity (t per US$ million PPP),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,20.4,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,21.3,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Waste intensity (t per tonne dispatched),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,0.229,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,0.2328,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Waste recovered (t),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,31058.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,29111.8,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Attribute,Embracing circularity,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,Parameter,Waste disposed (t),
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2025-26,1455.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),4,FY2024-25,1384.6,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Attribute,Enhancing employee wellbeing and safety,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Parameter,Spending on well-being as % of total revenue,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2025-26,0.54,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2024-25,0.54,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Attribute,Enhancing employee wellbeing and safety,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Parameter,"LTIFR, employees (per million person-hours)",
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2025-26,0.24,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2024-25,0.5,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Attribute,Enhancing employee wellbeing and safety,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Parameter,"LTIFR, workers (per million person-hours)",
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2025-26,0.58,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2024-25,0.81,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Attribute,Enhancing employee wellbeing and safety,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Parameter,Fatalities (employees and workers),
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2025-26,1.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2024-25,0.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Attribute,Enhancing employee wellbeing and safety,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,Parameter,High-consequence injuries excluding fatalities,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2025-26,1.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),5,FY2024-25,2.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Attribute,Enabling gender diversity in business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Parameter,Gross wages paid to females as % of total wages,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2025-26,11.3,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2024-25,10.3,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Attribute,Enabling gender diversity in business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Parameter,POSH complaints reported,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2025-26,3.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2024-25,2.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Attribute,Enabling gender diversity in business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Parameter,POSH complaints as % of female employees and workers,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2025-26,0.34,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2024-25,0.25,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Attribute,Enabling gender diversity in business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,Parameter,POSH complaints upheld,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2025-26,2.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),6,FY2024-25,1.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,Attribute,Enabling inclusive development,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,Parameter,Input material from MSMEs / small producers (%),
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,FY2025-26,27.5,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,FY2024-25,27.4,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,Attribute,Enabling inclusive development,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,Parameter,Input material from within India (%),
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,FY2025-26,88.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,FY2024-25,88.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,Attribute,Enabling inclusive development,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,Parameter,Wages in smaller towns: rural + semi-urban (% of total wages),
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,FY2025-26,54.3,
+CORE,BRSR Core: key performance indicators (Annexure 17A),7,FY2024-25,53.2,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,Attribute,Fairness in engaging with customers and suppliers,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,Parameter,Data breaches involving customer personal data (%),
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,FY2025-26,0.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,FY2024-25,0.0,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,Attribute,Fairness in engaging with customers and suppliers,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,Parameter,Number of days of accounts payable,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,FY2025-26,73.8,
+CORE,BRSR Core: key performance indicators (Annexure 17A),8,FY2024-25,76.1,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Attribute,Open-ness of business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Parameter,Purchases from trading houses (% of total purchases),
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2025-26,9.99,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2024-25,10.1,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Attribute,Open-ness of business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Parameter,Sales to dealers / distributors (% of total sales),
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2025-26,3.62,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2024-25,3.68,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Attribute,Open-ness of business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Parameter,Purchases with related parties (% of total purchases),
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2025-26,0.59,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2024-25,0.59,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Attribute,Open-ness of business,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,Parameter,Sales to related parties (% of total sales),
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2025-26,7.58,
+CORE,BRSR Core: key performance indicators (Annexure 17A),9,FY2024-25,6.93,

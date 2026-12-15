@@ -1,0 +1,313 @@
+fy,site_id,stack,fuel,quarter,pollutant,conc_mg_nm3,flow_nm3_h,hours
+FY2024-25,CHK,Forging furnace stack 1,NG,Q1,NOx,99.4,14313,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q1,SOx,7.9,13710,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q1,PM,26.8,14651,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q2,NOx,123.4,13277,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q2,SOx,8.4,13548,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q2,PM,31.9,14940,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q3,NOx,114.5,14566,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q3,SOx,8.0,14730,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q3,PM,27.6,13639,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q4,NOx,102.7,13387,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q4,SOx,8.1,13845,1800
+FY2024-25,CHK,Forging furnace stack 1,NG,Q4,PM,29.4,12909,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q1,NOx,108.3,13698,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q1,SOx,7.3,14212,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q1,PM,27.5,13552,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q2,NOx,100.4,14839,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q2,SOx,8.7,14239,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q2,PM,26.7,15001,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q3,NOx,112.1,13849,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q3,SOx,9.0,13595,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q3,PM,29.6,13583,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q4,NOx,102.1,14450,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q4,SOx,7.3,13985,1800
+FY2024-25,CHK,Forging furnace stack 2,NG,Q4,PM,28.7,13303,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q1,NOx,117.6,14109,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q1,SOx,8.3,13714,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q1,PM,27.3,13988,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q2,NOx,109.0,14393,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q2,SOx,8.2,13812,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q2,PM,23.8,14659,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q3,NOx,110.6,13611,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q3,SOx,8.0,13089,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q3,PM,31.4,15097,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q4,NOx,95.4,13682,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q4,SOx,8.6,13584,1800
+FY2024-25,CHK,Heat treatment stack,NG,Q4,PM,28.6,13813,1800
+FY2024-25,CHK,DG set stack,Diesel,Q1,NOx,454.6,6977,162
+FY2024-25,CHK,DG set stack,Diesel,Q1,SOx,50.2,6626,162
+FY2024-25,CHK,DG set stack,Diesel,Q1,PM,53.9,6965,162
+FY2024-25,CHK,DG set stack,Diesel,Q2,NOx,360.0,6290,162
+FY2024-25,CHK,DG set stack,Diesel,Q2,SOx,42.1,6679,162
+FY2024-25,CHK,DG set stack,Diesel,Q2,PM,59.8,6077,162
+FY2024-25,CHK,DG set stack,Diesel,Q3,NOx,358.6,6608,162
+FY2024-25,CHK,DG set stack,Diesel,Q3,SOx,44.9,6605,162
+FY2024-25,CHK,DG set stack,Diesel,Q3,PM,61.2,6906,162
+FY2024-25,CHK,DG set stack,Diesel,Q4,NOx,472.7,6176,162
+FY2024-25,CHK,DG set stack,Diesel,Q4,SOx,51.0,6799,162
+FY2024-25,CHK,DG set stack,Diesel,Q4,PM,62.5,6666,162
+FY2024-25,PTH,Forging furnace stack,NG,Q1,NOx,111.5,14935,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q1,SOx,7.4,14222,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q1,PM,30.6,13182,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q2,NOx,113.8,13782,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q2,SOx,8.6,13032,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q2,PM,28.9,14800,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q3,NOx,114.2,13600,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q3,SOx,8.4,13637,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q3,PM,29.4,13167,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q4,NOx,102.7,12953,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q4,SOx,7.0,14123,1800
+FY2024-25,PTH,Forging furnace stack,NG,Q4,PM,25.7,14036,1800
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q1,NOx,324.8,9549,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q1,SOx,516.5,8739,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q1,PM,89.7,8450,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q2,NOx,325.2,9460,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q2,SOx,535.6,9084,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q2,PM,108.1,9286,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q3,NOx,332.8,9561,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q3,SOx,494.0,9216,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q3,PM,101.2,9493,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q4,NOx,295.5,9272,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q4,SOx,556.9,8869,1750
+FY2024-25,PTH,Heat treatment stack (furnace oil),FO,Q4,PM,83.6,8788,1750
+FY2024-25,PTH,DG set stack,Diesel,Q1,NOx,478.4,6205,162
+FY2024-25,PTH,DG set stack,Diesel,Q1,SOx,39.8,6362,162
+FY2024-25,PTH,DG set stack,Diesel,Q1,PM,52.8,6258,162
+FY2024-25,PTH,DG set stack,Diesel,Q2,NOx,472.2,6312,162
+FY2024-25,PTH,DG set stack,Diesel,Q2,SOx,46.2,6228,162
+FY2024-25,PTH,DG set stack,Diesel,Q2,PM,63.0,6113,162
+FY2024-25,PTH,DG set stack,Diesel,Q3,NOx,456.5,6420,162
+FY2024-25,PTH,DG set stack,Diesel,Q3,SOx,40.7,6769,162
+FY2024-25,PTH,DG set stack,Diesel,Q3,PM,61.0,6436,162
+FY2024-25,PTH,DG set stack,Diesel,Q4,NOx,387.3,6793,162
+FY2024-25,PTH,DG set stack,Diesel,Q4,SOx,43.2,6025,162
+FY2024-25,PTH,DG set stack,Diesel,Q4,PM,68.4,6012,162
+FY2024-25,HSR,Washing oven stack,LPG,Q1,NOx,70.9,4475,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q1,SOx,4.6,4381,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q1,PM,18.4,4830,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q2,NOx,90.5,4193,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q2,SOx,5.5,4261,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q2,PM,19.7,4353,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q3,NOx,85.2,4658,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q3,SOx,5.5,4845,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q3,PM,16.8,4592,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q4,NOx,85.7,4197,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q4,SOx,5.2,4371,1600
+FY2024-25,HSR,Washing oven stack,LPG,Q4,PM,16.2,4536,1600
+FY2024-25,HSR,DG set stack,Diesel,Q1,NOx,415.2,6580,162
+FY2024-25,HSR,DG set stack,Diesel,Q1,SOx,46.9,6499,162
+FY2024-25,HSR,DG set stack,Diesel,Q1,PM,67.3,6165,162
+FY2024-25,HSR,DG set stack,Diesel,Q2,NOx,393.4,6350,162
+FY2024-25,HSR,DG set stack,Diesel,Q2,SOx,48.7,6658,162
+FY2024-25,HSR,DG set stack,Diesel,Q2,PM,54.7,6754,162
+FY2024-25,HSR,DG set stack,Diesel,Q3,NOx,454.2,6781,162
+FY2024-25,HSR,DG set stack,Diesel,Q3,SOx,39.3,6201,162
+FY2024-25,HSR,DG set stack,Diesel,Q3,PM,67.1,6895,162
+FY2024-25,HSR,DG set stack,Diesel,Q4,NOx,382.9,6553,162
+FY2024-25,HSR,DG set stack,Diesel,Q4,SOx,41.8,6413,162
+FY2024-25,HSR,DG set stack,Diesel,Q4,PM,51.4,6273,162
+FY2024-25,SND,Melting furnace stack,NG,Q1,NOx,102.4,14939,1800
+FY2024-25,SND,Melting furnace stack,NG,Q1,SOx,8.2,13278,1800
+FY2024-25,SND,Melting furnace stack,NG,Q1,PM,27.4,13984,1800
+FY2024-25,SND,Melting furnace stack,NG,Q2,NOx,114.5,14073,1800
+FY2024-25,SND,Melting furnace stack,NG,Q2,SOx,7.8,13576,1800
+FY2024-25,SND,Melting furnace stack,NG,Q2,PM,28.6,15066,1800
+FY2024-25,SND,Melting furnace stack,NG,Q3,NOx,111.7,14867,1800
+FY2024-25,SND,Melting furnace stack,NG,Q3,SOx,6.8,13335,1800
+FY2024-25,SND,Melting furnace stack,NG,Q3,PM,31.1,14156,1800
+FY2024-25,SND,Melting furnace stack,NG,Q4,NOx,109.6,13706,1800
+FY2024-25,SND,Melting furnace stack,NG,Q4,SOx,7.5,14401,1800
+FY2024-25,SND,Melting furnace stack,NG,Q4,PM,26.9,13855,1800
+FY2024-25,SND,Holding furnace stack,NG,Q1,NOx,119.1,14999,1800
+FY2024-25,SND,Holding furnace stack,NG,Q1,SOx,9.2,13966,1800
+FY2024-25,SND,Holding furnace stack,NG,Q1,PM,25.0,12936,1800
+FY2024-25,SND,Holding furnace stack,NG,Q2,NOx,109.8,13051,1800
+FY2024-25,SND,Holding furnace stack,NG,Q2,SOx,7.1,13406,1800
+FY2024-25,SND,Holding furnace stack,NG,Q2,PM,32.1,13243,1800
+FY2024-25,SND,Holding furnace stack,NG,Q3,NOx,97.1,14932,1800
+FY2024-25,SND,Holding furnace stack,NG,Q3,SOx,8.3,14537,1800
+FY2024-25,SND,Holding furnace stack,NG,Q3,PM,26.8,14972,1800
+FY2024-25,SND,Holding furnace stack,NG,Q4,NOx,125.7,14131,1800
+FY2024-25,SND,Holding furnace stack,NG,Q4,SOx,9.2,14013,1800
+FY2024-25,SND,Holding furnace stack,NG,Q4,PM,27.5,14639,1800
+FY2024-25,MNS,Washing oven stack,LPG,Q1,NOx,83.5,4284,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q1,SOx,5.0,4152,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q1,PM,20.0,4531,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q2,NOx,69.1,4815,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q2,SOx,5.7,4671,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q2,PM,17.6,4566,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q3,NOx,68.2,4218,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q3,SOx,4.7,4436,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q3,PM,19.4,4263,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q4,NOx,70.8,4642,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q4,SOx,5.6,4773,1600
+FY2024-25,MNS,Washing oven stack,LPG,Q4,PM,19.3,4848,1600
+FY2024-25,MNS,DG set stack,Diesel,Q1,NOx,422.8,6785,162
+FY2024-25,MNS,DG set stack,Diesel,Q1,SOx,43.9,6347,162
+FY2024-25,MNS,DG set stack,Diesel,Q1,PM,67.4,6428,162
+FY2024-25,MNS,DG set stack,Diesel,Q2,NOx,451.1,6497,162
+FY2024-25,MNS,DG set stack,Diesel,Q2,SOx,39.8,6112,162
+FY2024-25,MNS,DG set stack,Diesel,Q2,PM,60.2,6716,162
+FY2024-25,MNS,DG set stack,Diesel,Q3,NOx,450.6,6329,162
+FY2024-25,MNS,DG set stack,Diesel,Q3,SOx,38.4,6535,162
+FY2024-25,MNS,DG set stack,Diesel,Q3,PM,54.4,6313,162
+FY2024-25,MNS,DG set stack,Diesel,Q4,NOx,428.4,6388,162
+FY2024-25,MNS,DG set stack,Diesel,Q4,SOx,44.4,6032,162
+FY2024-25,MNS,DG set stack,Diesel,Q4,PM,54.3,6856,162
+FY2025-26,CHK,Forging furnace stack 1,NG,Q1,NOx,110.4,14863,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q1,SOx,8.9,13313,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q1,PM,27.2,14058,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q2,NOx,96.7,13071,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q2,SOx,8.8,14732,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q2,PM,27.0,14463,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q3,NOx,110.6,14555,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q3,SOx,7.6,13942,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q3,PM,31.3,14709,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q4,NOx,103.7,14855,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q4,SOx,7.8,14409,1800
+FY2025-26,CHK,Forging furnace stack 1,NG,Q4,PM,29.8,13780,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q1,NOx,120.8,13922,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q1,SOx,9.1,14978,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q1,PM,31.4,14915,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q2,NOx,98.4,14332,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q2,SOx,8.6,14064,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q2,PM,28.2,13331,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q3,NOx,98.8,14634,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q3,SOx,7.2,14511,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q3,PM,24.4,13803,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q4,NOx,94.3,14359,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q4,SOx,7.5,13928,1800
+FY2025-26,CHK,Forging furnace stack 2,NG,Q4,PM,26.2,14035,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q1,NOx,115.2,13254,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q1,SOx,8.7,14633,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q1,PM,31.7,13733,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q2,NOx,122.3,13090,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q2,SOx,9.2,13355,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q2,PM,26.9,13089,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q3,NOx,121.1,13968,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q3,SOx,9.1,13204,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q3,PM,31.3,13685,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q4,NOx,101.3,14352,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q4,SOx,6.9,14057,1800
+FY2025-26,CHK,Heat treatment stack,NG,Q4,PM,27.8,12989,1800
+FY2025-26,CHK,DG set stack,Diesel,Q1,NOx,411.7,6297,162
+FY2025-26,CHK,DG set stack,Diesel,Q1,SOx,41.6,6948,162
+FY2025-26,CHK,DG set stack,Diesel,Q1,PM,61.8,6140,162
+FY2025-26,CHK,DG set stack,Diesel,Q2,NOx,452.4,6364,162
+FY2025-26,CHK,DG set stack,Diesel,Q2,SOx,46.3,6375,162
+FY2025-26,CHK,DG set stack,Diesel,Q2,PM,62.5,6689,162
+FY2025-26,CHK,DG set stack,Diesel,Q3,NOx,392.7,6844,162
+FY2025-26,CHK,DG set stack,Diesel,Q3,SOx,46.6,6609,162
+FY2025-26,CHK,DG set stack,Diesel,Q3,PM,54.9,6244,162
+FY2025-26,CHK,DG set stack,Diesel,Q4,NOx,406.8,6015,162
+FY2025-26,CHK,DG set stack,Diesel,Q4,SOx,39.0,6669,162
+FY2025-26,CHK,DG set stack,Diesel,Q4,PM,56.7,6729,162
+FY2025-26,PTH,Forging furnace stack,NG,Q1,NOx,96.0,14538,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q1,SOx,7.3,14828,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q1,PM,31.4,14424,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q2,NOx,106.5,12937,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q2,SOx,8.6,14141,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q2,PM,24.5,14158,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q3,NOx,93.7,13891,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q3,SOx,8.3,14678,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q3,PM,26.2,13400,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q4,NOx,104.4,13013,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q4,SOx,9.0,14853,1800
+FY2025-26,PTH,Forging furnace stack,NG,Q4,PM,28.9,13047,1800
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q1,NOx,271.3,9622,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q1,SOx,479.2,8490,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q1,PM,103.1,8714,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q2,NOx,301.8,8870,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q2,SOx,572.4,8960,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q2,PM,103.9,8994,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q3,NOx,290.5,8560,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q3,SOx,581.3,8596,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q3,PM,98.1,9146,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q4,NOx,353.1,8409,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q4,SOx,492.6,9233,507
+FY2025-26,PTH,Heat treatment stack (furnace oil),FO,Q4,PM,90.2,8465,507
+FY2025-26,PTH,DG set stack,Diesel,Q1,NOx,469.8,6741,162
+FY2025-26,PTH,DG set stack,Diesel,Q1,SOx,41.3,6079,162
+FY2025-26,PTH,DG set stack,Diesel,Q1,PM,66.2,6573,162
+FY2025-26,PTH,DG set stack,Diesel,Q2,NOx,474.1,6518,162
+FY2025-26,PTH,DG set stack,Diesel,Q2,SOx,41.4,6119,162
+FY2025-26,PTH,DG set stack,Diesel,Q2,PM,58.5,6691,162
+FY2025-26,PTH,DG set stack,Diesel,Q3,NOx,357.5,6391,162
+FY2025-26,PTH,DG set stack,Diesel,Q3,SOx,43.7,6678,162
+FY2025-26,PTH,DG set stack,Diesel,Q3,PM,54.5,6891,162
+FY2025-26,PTH,DG set stack,Diesel,Q4,NOx,398.0,6840,162
+FY2025-26,PTH,DG set stack,Diesel,Q4,SOx,49.4,6900,162
+FY2025-26,PTH,DG set stack,Diesel,Q4,PM,55.7,6853,162
+FY2025-26,HSR,Washing oven stack,LPG,Q1,NOx,73.5,4428,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q1,SOx,4.5,4489,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q1,PM,15.7,4829,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q2,NOx,68.3,4498,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q2,SOx,5.5,4235,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q2,PM,18.5,4522,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q3,NOx,86.2,4643,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q3,SOx,5.5,4711,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q3,PM,18.4,4392,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q4,NOx,70.6,4258,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q4,SOx,5.6,4332,1600
+FY2025-26,HSR,Washing oven stack,LPG,Q4,PM,20.1,4360,1600
+FY2025-26,HSR,DG set stack,Diesel,Q1,NOx,364.2,6282,162
+FY2025-26,HSR,DG set stack,Diesel,Q1,SOx,43.4,6088,162
+FY2025-26,HSR,DG set stack,Diesel,Q1,PM,58.7,6810,162
+FY2025-26,HSR,DG set stack,Diesel,Q2,NOx,409.1,6493,162
+FY2025-26,HSR,DG set stack,Diesel,Q2,SOx,51.7,6204,162
+FY2025-26,HSR,DG set stack,Diesel,Q2,PM,60.8,7007,162
+FY2025-26,HSR,DG set stack,Diesel,Q3,NOx,419.5,6595,162
+FY2025-26,HSR,DG set stack,Diesel,Q3,SOx,45.6,6100,162
+FY2025-26,HSR,DG set stack,Diesel,Q3,PM,63.9,6929,162
+FY2025-26,HSR,DG set stack,Diesel,Q4,NOx,473.7,6590,162
+FY2025-26,HSR,DG set stack,Diesel,Q4,SOx,43.0,6683,162
+FY2025-26,HSR,DG set stack,Diesel,Q4,PM,68.0,6997,162
+FY2025-26,SND,Melting furnace stack,NG,Q1,NOx,102.8,14976,1800
+FY2025-26,SND,Melting furnace stack,NG,Q1,SOx,8.6,14833,1800
+FY2025-26,SND,Melting furnace stack,NG,Q1,PM,25.2,15067,1800
+FY2025-26,SND,Melting furnace stack,NG,Q2,NOx,118.4,13253,1800
+FY2025-26,SND,Melting furnace stack,NG,Q2,SOx,8.1,13130,1800
+FY2025-26,SND,Melting furnace stack,NG,Q2,PM,29.9,14213,1800
+FY2025-26,SND,Melting furnace stack,NG,Q3,NOx,112.6,14778,1800
+FY2025-26,SND,Melting furnace stack,NG,Q3,SOx,8.6,13085,1800
+FY2025-26,SND,Melting furnace stack,NG,Q3,PM,30.2,14093,1800
+FY2025-26,SND,Melting furnace stack,NG,Q4,NOx,99.7,13658,1800
+FY2025-26,SND,Melting furnace stack,NG,Q4,SOx,8.0,14804,1800
+FY2025-26,SND,Melting furnace stack,NG,Q4,PM,31.2,13109,1800
+FY2025-26,SND,Holding furnace stack,NG,Q1,NOx,108.1,14770,1800
+FY2025-26,SND,Holding furnace stack,NG,Q1,SOx,8.2,14796,1800
+FY2025-26,SND,Holding furnace stack,NG,Q1,PM,28.8,13380,1800
+FY2025-26,SND,Holding furnace stack,NG,Q2,NOx,110.1,14034,1800
+FY2025-26,SND,Holding furnace stack,NG,Q2,SOx,8.9,13677,1800
+FY2025-26,SND,Holding furnace stack,NG,Q2,PM,25.8,14557,1800
+FY2025-26,SND,Holding furnace stack,NG,Q3,NOx,107.3,13965,1800
+FY2025-26,SND,Holding furnace stack,NG,Q3,SOx,9.1,14391,1800
+FY2025-26,SND,Holding furnace stack,NG,Q3,PM,29.4,14972,1800
+FY2025-26,SND,Holding furnace stack,NG,Q4,NOx,117.1,15019,1800
+FY2025-26,SND,Holding furnace stack,NG,Q4,SOx,8.3,14196,1800
+FY2025-26,SND,Holding furnace stack,NG,Q4,PM,26.2,13397,1800
+FY2025-26,MNS,Washing oven stack,LPG,Q1,NOx,80.8,4183,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q1,SOx,4.5,4650,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q1,PM,19.0,4160,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q2,NOx,71.9,4585,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q2,SOx,4.9,4564,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q2,PM,16.0,4761,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q3,NOx,74.2,4410,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q3,SOx,4.9,4567,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q3,PM,20.6,4291,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q4,NOx,71.9,4245,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q4,SOx,5.4,4415,1600
+FY2025-26,MNS,Washing oven stack,LPG,Q4,PM,20.3,4188,1600
+FY2025-26,MNS,DG set stack,Diesel,Q1,NOx,424.0,6768,162
+FY2025-26,MNS,DG set stack,Diesel,Q1,SOx,45.1,6403,162
+FY2025-26,MNS,DG set stack,Diesel,Q1,PM,65.6,6509,162
+FY2025-26,MNS,DG set stack,Diesel,Q2,NOx,471.2,6228,162
+FY2025-26,MNS,DG set stack,Diesel,Q2,SOx,46.3,6640,162
+FY2025-26,MNS,DG set stack,Diesel,Q2,PM,67.3,6077,162
+FY2025-26,MNS,DG set stack,Diesel,Q3,NOx,458.5,6691,162
+FY2025-26,MNS,DG set stack,Diesel,Q3,SOx,49.9,6613,162
+FY2025-26,MNS,DG set stack,Diesel,Q3,PM,59.2,6808,162
+FY2025-26,MNS,DG set stack,Diesel,Q4,NOx,392.8,6038,162
+FY2025-26,MNS,DG set stack,Diesel,Q4,SOx,48.4,6825,162
+FY2025-26,MNS,DG set stack,Diesel,Q4,PM,65.9,6446,162

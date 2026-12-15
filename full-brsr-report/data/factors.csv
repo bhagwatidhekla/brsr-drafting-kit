@@ -1,0 +1,35 @@
+factor_id,parameter,value,unit,source,status
+NCV_NG_GCV,Natural gas: NCV as a share of GCV,0.90,ratio,"IPCC 2006 Guidelines, Vol 2 Ch 1 (net and gross calorific values differ by about 10% for gas)",Standard default
+MMBTU_GJ,Gigajoules per MMBTU,1.055056,GJ/MMBTU,Unit conversion,Exact
+DEN_DIESEL,Density of high-speed diesel,0.832,t/kL,"Assumption, typical for BS-VI diesel (IS 1460)",Assumption
+DEN_FO,Density of furnace oil,0.945,t/kL,"Assumption, typical for furnace oil (IS 1593)",Assumption
+NCV_DIESEL,Net calorific value of diesel (gas oil),43.0,GJ/t,"IPCC 2006 Guidelines, Vol 2 Ch 1, Table 1.2",Standard default
+NCV_LPG,Net calorific value of LPG,47.3,GJ/t,"IPCC 2006 Guidelines, Vol 2 Ch 1, Table 1.2",Standard default
+NCV_FO,Net calorific value of residual fuel oil,40.4,GJ/t,"IPCC 2006 Guidelines, Vol 2 Ch 1, Table 1.2",Standard default
+EF_CO2_NG,CO2 factor natural gas,56100,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_CO2_DIESEL,CO2 factor diesel,74100,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_CO2_LPG,CO2 factor LPG,63100,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_CO2_FO,CO2 factor residual fuel oil,77400,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_CH4_GAS,CH4 factor gaseous fuels (manufacturing),1,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_CH4_OIL,CH4 factor liquid fuels (manufacturing),3,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_N2O_GAS,N2O factor gaseous fuels (manufacturing),0.1,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+EF_N2O_OIL,N2O factor liquid fuels (manufacturing),0.6,kg/TJ,"IPCC 2006 Guidelines, Vol 2 Ch 2, Table 2.3",Standard default
+GWP_CH4,GWP-100 fossil methane,29.8,t CO2e/t,"IPCC AR6 WG1 (2021), Table 7.15",Standard
+GWP_N2O,GWP-100 nitrous oxide,273,t CO2e/t,"IPCC AR6 WG1 (2021), Table 7.15",Standard
+GWP_R410A,GWP-100 R-410A (50% HFC-32 at 771 and 50% HFC-125 at 3740),2255.5,t CO2e/t,"IPCC AR6 WG1 (2021), Table 7.SM.7, blend by mass",Standard
+GWP_R134A,GWP-100 HFC-134a,1530,t CO2e/t,"IPCC AR6 WG1 (2021), Table 7.SM.7",Standard
+GRID_FY2024-25,CEA all-India weighted average grid emission factor FY2024-25,0.710,t CO2/MWh,"CEA CO2 Baseline Database for the Indian Power Sector, Version 21.0 (November 2025)",Official
+GRID_FY2025-26,CEA all-India weighted average grid emission factor FY2025-26,0.675,t CO2/MWh,"CEA CO2 Baseline Database, Version 22.0 (August 2026), value as quoted by secondary sources; confirm against the CEA PDF before filing",Official (secondary read)
+PPP_FY2024-25,PPP conversion factor India 2024,20.42,INR per international $,"World Bank indicator PA.NUS.PPP (2024), as listed by a secondary data site. ISF Industry Standards ask for the latest IMF rate; replace on filing day",Assumption
+PPP_FY2025-26,PPP conversion factor India 2025,20.38,INR per international $,"World Bank indicator PA.NUS.PPP (2025), as listed by a secondary data site. ISF Industry Standards ask for the latest IMF rate; replace on filing day",Assumption
+S3_STEEL,Cradle-to-gate factor for hot-rolled steel bars (Indian mix),2.5,t CO2e/t,"Assumption for screening: Indian blast furnace route steel is commonly placed at 2.5 t CO2e/t; replace with supplier data",Assumption
+S3_STEEL_RECYCLED,Cradle-to-gate factor for scrap-based (EAF/IF) steel bars,1.0,t CO2e/t,"Assumption for screening; replace with supplier data",Assumption
+S3_ALU_SECONDARY,Cradle-to-gate factor for secondary aluminium alloy ingot,0.9,t CO2e/t,"Assumption for screening; replace with supplier data",Assumption
+S3_ALU_PRIMARY,Cradle-to-gate factor for primary aluminium alloy ingot (Indian coal-based),16.0,t CO2e/t,"Assumption for screening; replace with supplier data",Assumption
+S3_EEIO_GOODS,Spend factor for bought-out parts and consumables,0.45,t CO2e per Rs lakh,"Assumption for screening, in the range of EEIO factors for Indian fabricated metal products; replace with supplier data",Assumption
+S3_EEIO_CAPEX,Spend factor for capital goods,0.40,t CO2e per Rs lakh,"Assumption for screening",Assumption
+S3_EEIO_TRAVEL,Spend factor for business travel,0.30,t CO2e per Rs lakh,"Assumption for screening",Assumption
+S3_ROAD,Road freight factor (heavy goods vehicle),0.09,kg CO2e/t-km,"Assumption for screening, in the range of India GHG Program road freight factors",Assumption
+S3_COMMUTE,Commuting factor (bus and two-wheeler mix),0.05,kg CO2e/passenger-km,"Assumption for screening",Assumption
+S3_WTT,Well-to-tank and grid losses uplift on Scope 1 and 2,0.12,share,"Assumption for screening",Assumption
+S3_WASTE_LANDFILL,Landfill and incineration of industrial waste,0.25,t CO2e/t,"Assumption for screening",Assumption

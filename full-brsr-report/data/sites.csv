@@ -1,0 +1,7 @@
+site_id,site_name,town,district,state,site_type,location_class,activity,water_stressed
+CHK,Chakan plant,Chakan,Pune,Maharashtra,Plant,Semi-urban,"Hot forging, machining, R&D centre",No
+PTH,Pithampur plant,Pithampur,Dhar,Madhya Pradesh,Plant,Urban,"Hot forging, heat treatment",No
+HSR,Hosur plant,Hosur,Krishnagiri,Tamil Nadu,Plant,Urban,"Machining, transmission assemblies",No
+SND,Sanand plant,Sanand,Ahmedabad,Gujarat,Plant,Semi-urban,Aluminium high-pressure die casting,Yes
+MNS,Manesar plant,Manesar,Gurugram,Haryana,Plant,Semi-urban,"Machining, steering and axle assemblies",Yes
+PNQ,Corporate office,Pune,Pune,Maharashtra,Office,Metropolitan,Corporate office,No

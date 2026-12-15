@@ -1,0 +1,54 @@
+fy,site_id,source_code,source,kind,renewable,quantity,unit
+FY2024-25,CHK,grid,Grid electricity,Electricity,Non-renewable,38900,MWh
+FY2024-25,CHK,solar,Rooftop solar (captive),Electricity,Renewable,3300,MWh
+FY2024-25,CHK,ppa,Green energy open access (wind and solar),Electricity,Renewable,4000,MWh
+FY2024-25,CHK,ng,Natural gas (piped),Fuel,Non-renewable,356000,MMBTU (GCV)
+FY2024-25,CHK,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,135,kL
+FY2024-25,PTH,grid,Grid electricity,Electricity,Non-renewable,31200,MWh
+FY2024-25,PTH,ng,Natural gas (piped),Fuel,Non-renewable,268000,MMBTU (GCV)
+FY2024-25,PTH,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,455,kL
+FY2024-25,PTH,fo,Furnace oil,Fuel,Non-renewable,620,kL
+FY2024-25,HSR,grid,Grid electricity,Electricity,Non-renewable,11900,MWh
+FY2024-25,HSR,solar,Rooftop solar (captive),Electricity,Renewable,2050,MWh
+FY2024-25,HSR,ppa,Green energy open access (wind and solar),Electricity,Renewable,6000,MWh
+FY2024-25,HSR,ng,Natural gas (piped),Fuel,Non-renewable,21500,MMBTU (GCV)
+FY2024-25,HSR,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,96,kL
+FY2024-25,HSR,lpg,LPG (washing and drying ovens),Fuel,Non-renewable,128,t
+FY2024-25,SND,grid,Grid electricity,Electricity,Non-renewable,12100,MWh
+FY2024-25,SND,solar,Rooftop solar (captive),Electricity,Renewable,1250,MWh
+FY2024-25,SND,ng,Natural gas (piped),Fuel,Non-renewable,158000,MMBTU (GCV)
+FY2024-25,SND,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,64,kL
+FY2024-25,MNS,grid,Grid electricity,Electricity,Non-renewable,10700,MWh
+FY2024-25,MNS,solar,Rooftop solar (captive),Electricity,Renewable,1350,MWh
+FY2024-25,MNS,ng,Natural gas (piped),Fuel,Non-renewable,14200,MMBTU (GCV)
+FY2024-25,MNS,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,196,kL
+FY2024-25,MNS,lpg,LPG (washing and drying ovens),Fuel,Non-renewable,151,t
+FY2024-25,PNQ,grid,Grid electricity,Electricity,Non-renewable,640,MWh
+FY2024-25,PNQ,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,4,kL
+FY2025-26,CHK,grid,Grid electricity,Electricity,Non-renewable,34000,MWh
+FY2025-26,CHK,solar,Rooftop solar (captive),Electricity,Renewable,3400,MWh
+FY2025-26,CHK,ppa,Green energy open access (wind and solar),Electricity,Renewable,9000,MWh
+FY2025-26,CHK,ng,Natural gas (piped),Fuel,Non-renewable,371000,MMBTU (GCV)
+FY2025-26,CHK,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,120,kL
+FY2025-26,PTH,grid,Grid electricity,Electricity,Non-renewable,30500,MWh
+FY2025-26,PTH,solar,Rooftop solar (captive),Electricity,Renewable,1150,MWh
+FY2025-26,PTH,ng,Natural gas (piped),Fuel,Non-renewable,318000,MMBTU (GCV)
+FY2025-26,PTH,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,410,kL
+FY2025-26,PTH,fo,Furnace oil,Fuel,Non-renewable,180,kL
+FY2025-26,HSR,grid,Grid electricity,Electricity,Non-renewable,11200,MWh
+FY2025-26,HSR,solar,Rooftop solar (captive),Electricity,Renewable,2100,MWh
+FY2025-26,HSR,ppa,Green energy open access (wind and solar),Electricity,Renewable,6500,MWh
+FY2025-26,HSR,ng,Natural gas (piped),Fuel,Non-renewable,22800,MMBTU (GCV)
+FY2025-26,HSR,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,90,kL
+FY2025-26,HSR,lpg,LPG (washing and drying ovens),Fuel,Non-renewable,140,t
+FY2025-26,SND,grid,Grid electricity,Electricity,Non-renewable,13800,MWh
+FY2025-26,SND,solar,Rooftop solar (captive),Electricity,Renewable,1800,MWh
+FY2025-26,SND,ng,Natural gas (piped),Fuel,Non-renewable,193000,MMBTU (GCV)
+FY2025-26,SND,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,60,kL
+FY2025-26,MNS,grid,Grid electricity,Electricity,Non-renewable,9600,MWh
+FY2025-26,MNS,solar,Rooftop solar (captive),Electricity,Renewable,1400,MWh
+FY2025-26,MNS,ng,Natural gas (piped),Fuel,Non-renewable,15100,MMBTU (GCV)
+FY2025-26,MNS,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,180,kL
+FY2025-26,MNS,lpg,LPG (washing and drying ovens),Fuel,Non-renewable,160,t
+FY2025-26,PNQ,grid,Grid electricity,Electricity,Non-renewable,650,MWh
+FY2025-26,PNQ,diesel,"High-speed diesel (DG sets, forklifts)",Fuel,Non-renewable,3,kL

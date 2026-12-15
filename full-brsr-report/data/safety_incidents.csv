@@ -1,0 +1,64 @@
+incident_id,fy,site_id,group,permanence,incident_type,lost_days
+INC001,FY2024-25,PTH,Workers,Other than permanent,Lost time injury,42
+INC002,FY2024-25,PTH,Workers,Permanent,Lost time injury,18
+INC003,FY2024-25,CHK,Workers,Other than permanent,Lost time injury,26
+INC004,FY2024-25,CHK,Workers,Permanent,Lost time injury,9
+INC005,FY2024-25,CHK,Workers,Other than permanent,High-consequence injury,120
+INC006,FY2024-25,HSR,Workers,Other than permanent,Lost time injury,11
+INC007,FY2024-25,MNS,Workers,Other than permanent,Lost time injury,7
+INC008,FY2024-25,MNS,Workers,Permanent,Lost time injury,5
+INC009,FY2024-25,SND,Workers,Other than permanent,High-consequence injury,190
+INC010,FY2024-25,SND,Workers,Other than permanent,Lost time injury,14
+INC011,FY2024-25,PTH,Workers,Other than permanent,Lost time injury,6
+INC012,FY2024-25,HSR,Workers,Permanent,Lost time injury,4
+INC013,FY2024-25,CHK,Employees,Permanent,Lost time injury,3
+INC014,FY2024-25,HSR,Employees,Permanent,Lost time injury,5
+INC015,FY2025-26,PTH,Workers,Other than permanent,Fatality,0
+INC016,FY2025-26,PTH,Workers,Other than permanent,Lost time injury,21
+INC017,FY2025-26,CHK,Workers,Other than permanent,Lost time injury,15
+INC018,FY2025-26,CHK,Workers,Permanent,High-consequence injury,140
+INC019,FY2025-26,CHK,Workers,Other than permanent,Lost time injury,8
+INC020,FY2025-26,HSR,Workers,Other than permanent,Lost time injury,6
+INC021,FY2025-26,SND,Workers,Other than permanent,Lost time injury,12
+INC022,FY2025-26,MNS,Workers,Permanent,Lost time injury,4
+INC023,FY2025-26,MNS,Workers,Other than permanent,Lost time injury,9
+INC024,FY2025-26,SND,Employees,Permanent,Lost time injury,6
+INC025,FY2024-25,CHK,Employees,Permanent,Restricted work case,0
+INC026,FY2024-25,SND,Employees,Other than permanent,Restricted work case,0
+INC027,FY2024-25,PTH,Employees,Other than permanent,Medical treatment case,0
+INC028,FY2024-25,CHK,Workers,Other than permanent,Restricted work case,0
+INC029,FY2024-25,SND,Workers,Other than permanent,Medical treatment case,0
+INC030,FY2024-25,CHK,Workers,Permanent,Medical treatment case,0
+INC031,FY2024-25,HSR,Workers,Other than permanent,Medical treatment case,0
+INC032,FY2024-25,CHK,Workers,Other than permanent,Medical treatment case,0
+INC033,FY2024-25,HSR,Workers,Permanent,Medical treatment case,0
+INC034,FY2024-25,CHK,Workers,Permanent,Medical treatment case,0
+INC035,FY2024-25,SND,Workers,Permanent,Medical treatment case,0
+INC036,FY2024-25,PTH,Workers,Permanent,Medical treatment case,0
+INC037,FY2024-25,HSR,Workers,Other than permanent,Medical treatment case,0
+INC038,FY2024-25,MNS,Workers,Other than permanent,Medical treatment case,0
+INC039,FY2024-25,HSR,Workers,Permanent,Medical treatment case,0
+INC040,FY2024-25,CHK,Workers,Permanent,Medical treatment case,0
+INC041,FY2024-25,PTH,Workers,Other than permanent,Medical treatment case,0
+INC042,FY2024-25,SND,Workers,Permanent,Medical treatment case,0
+INC043,FY2024-25,MNS,Workers,Permanent,Medical treatment case,0
+INC044,FY2024-25,MNS,Workers,Permanent,Medical treatment case,0
+INC045,FY2024-25,PTH,Workers,Other than permanent,Medical treatment case,0
+INC046,FY2024-25,PTH,Workers,Permanent,Restricted work case,0
+INC047,FY2025-26,PTH,Employees,Permanent,Medical treatment case,0
+INC048,FY2025-26,MNS,Employees,Permanent,Medical treatment case,0
+INC049,FY2025-26,PTH,Workers,Permanent,Restricted work case,0
+INC050,FY2025-26,SND,Workers,Permanent,Medical treatment case,0
+INC051,FY2025-26,MNS,Workers,Other than permanent,Medical treatment case,0
+INC052,FY2025-26,HSR,Workers,Permanent,Medical treatment case,0
+INC053,FY2025-26,SND,Workers,Permanent,Medical treatment case,0
+INC054,FY2025-26,MNS,Workers,Other than permanent,Restricted work case,0
+INC055,FY2025-26,HSR,Workers,Other than permanent,Medical treatment case,0
+INC056,FY2025-26,SND,Workers,Other than permanent,Restricted work case,0
+INC057,FY2025-26,MNS,Workers,Permanent,Medical treatment case,0
+INC058,FY2025-26,SND,Workers,Other than permanent,Restricted work case,0
+INC059,FY2025-26,SND,Workers,Permanent,Medical treatment case,0
+INC060,FY2025-26,PTH,Workers,Other than permanent,Medical treatment case,0
+INC061,FY2025-26,CHK,Workers,Other than permanent,Medical treatment case,0
+INC062,FY2025-26,MNS,Workers,Other than permanent,Medical treatment case,0
+INC063,FY2025-26,HSR,Workers,Permanent,Medical treatment case,0

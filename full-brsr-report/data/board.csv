@@ -1,0 +1,10 @@
+director_id,role,gender,executive,remuneration_inr,kmp_person_id
+D01,"Chairperson, non-executive non-independent",Male,No,7800000,
+D02,Managing Director,Male,Yes,25976200,T00004
+D03,Whole-time Director (Operations),Male,Yes,14824900,T00018
+D04,Independent Director,Female,No,3600000,
+D05,Independent Director,Male,No,3400000,
+D06,Independent Director,Female,No,3500000,
+D07,Independent Director,Male,No,3300000,
+D08,Independent Director,Male,No,3200000,
+D09,Non-executive non-independent Director,Male,No,2100000,

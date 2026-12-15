@@ -1,0 +1,145 @@
+fy,site_id,stream,brsr_category,route,tonnes
+FY2024-25,CHK,"Plastic packaging (stretch film, liners, crates)",A,Recycled,64.5
+FY2024-25,CHK,E-waste (IT and electronic controls),B,Recycled,3.2
+FY2024-25,CHK,Bio-medical waste (occupational health centres),C,Incineration,0.9
+FY2024-25,CHK,Construction and demolition waste,D,Reused,145.6
+FY2024-25,CHK,Used lead-acid and lithium batteries,E,Recycled,6.4
+FY2024-25,CHK,Used and waste oil,G,Recycled,49.9
+FY2024-25,CHK,Spent cutting emulsion and coolant,G,Other recovery operations,218.4
+FY2024-25,CHK,ETP sludge,G,Landfilling,98.8
+FY2024-25,CHK,Paint and phosphate sludge,G,Other recovery operations,39.5
+FY2024-25,CHK,Oil-soaked cotton waste and filters,G,Incineration,6.8
+FY2024-25,CHK,"Steel turnings, flash and end bits",H,Recycled,8277.0
+FY2024-25,CHK,Forging mill scale,H,Recycled,2464.5
+FY2024-25,CHK,Wooden pallets and cartons,H,Recycled,241.8
+FY2024-25,CHK,Canteen food waste,H,Other recovery operations,109.7
+FY2024-25,CHK,Shot-blast dust and refractory,H,Landfilling,390.6
+FY2024-25,PTH,"Plastic packaging (stretch film, liners, crates)",A,Recycled,42.6
+FY2024-25,PTH,E-waste (IT and electronic controls),B,Recycled,1.5
+FY2024-25,PTH,Bio-medical waste (occupational health centres),C,Incineration,0.6
+FY2024-25,PTH,Used lead-acid and lithium batteries,E,Recycled,5.0
+FY2024-25,PTH,Used and waste oil,G,Recycled,40.6
+FY2024-25,PTH,Spent cutting emulsion and coolant,G,Other recovery operations,99.8
+FY2024-25,PTH,ETP sludge,G,Landfilling,72.8
+FY2024-25,PTH,Oil-soaked cotton waste and filters,G,Incineration,5.3
+FY2024-25,PTH,"Steel turnings, flash and end bits",H,Recycled,6324.0
+FY2024-25,PTH,Forging mill scale,H,Recycled,2129.7
+FY2024-25,PTH,Wooden pallets and cartons,H,Recycled,167.4
+FY2024-25,PTH,Canteen food waste,H,Other recovery operations,78.1
+FY2024-25,PTH,Shot-blast dust and refractory,H,Landfilling,567.3
+FY2024-25,HSR,"Plastic packaging (stretch film, liners, crates)",A,Recycled,57.2
+FY2024-25,HSR,E-waste (IT and electronic controls),B,Recycled,2.3
+FY2024-25,HSR,Bio-medical waste (occupational health centres),C,Incineration,0.5
+FY2024-25,HSR,Construction and demolition waste,D,Reused,62.4
+FY2024-25,HSR,Used lead-acid and lithium batteries,E,Recycled,3.2
+FY2024-25,HSR,Used and waste oil,G,Recycled,32.2
+FY2024-25,HSR,Spent cutting emulsion and coolant,G,Other recovery operations,195.5
+FY2024-25,HSR,ETP sludge,G,Landfilling,42.6
+FY2024-25,HSR,Paint and phosphate sludge,G,Other recovery operations,54.1
+FY2024-25,HSR,Oil-soaked cotton waste and filters,G,Incineration,4.6
+FY2024-25,HSR,"Steel turnings, flash and end bits",H,Recycled,2836.5
+FY2024-25,HSR,Wooden pallets and cartons,H,Recycled,213.9
+FY2024-25,HSR,Canteen food waste,H,Other recovery operations,61.4
+FY2024-25,SND,"Plastic packaging (stretch film, liners, crates)",A,Recycled,25.0
+FY2024-25,SND,E-waste (IT and electronic controls),B,Recycled,0.8
+FY2024-25,SND,Bio-medical waste (occupational health centres),C,Incineration,0.3
+FY2024-25,SND,Used lead-acid and lithium batteries,E,Recycled,2.3
+FY2024-25,SND,Used and waste oil,G,Recycled,12.5
+FY2024-25,SND,Spent cutting emulsion and coolant,G,Other recovery operations,35.4
+FY2024-25,SND,ETP sludge,G,Landfilling,22.9
+FY2024-25,SND,Aluminium dross,G,Recycled,634.4
+FY2024-25,SND,Oil-soaked cotton waste and filters,G,Incineration,2.0
+FY2024-25,SND,Aluminium runners and scrap,H,Reused,1283.4
+FY2024-25,SND,Wooden pallets and cartons,H,Recycled,83.7
+FY2024-25,SND,Canteen food waste,H,Other recovery operations,32.6
+FY2024-25,SND,Shot-blast dust and refractory,H,Landfilling,130.2
+FY2024-25,MNS,"Plastic packaging (stretch film, liners, crates)",A,Recycled,48.9
+FY2024-25,MNS,E-waste (IT and electronic controls),B,Recycled,1.7
+FY2024-25,MNS,Bio-medical waste (occupational health centres),C,Incineration,0.4
+FY2024-25,MNS,Construction and demolition waste,D,Reused,36.4
+FY2024-25,MNS,Used lead-acid and lithium batteries,E,Recycled,2.7
+FY2024-25,MNS,Used and waste oil,G,Recycled,27.0
+FY2024-25,MNS,Spent cutting emulsion and coolant,G,Other recovery operations,158.1
+FY2024-25,MNS,ETP sludge,G,Landfilling,34.3
+FY2024-25,MNS,Paint and phosphate sludge,G,Other recovery operations,42.6
+FY2024-25,MNS,Oil-soaked cotton waste and filters,G,Incineration,3.7
+FY2024-25,MNS,"Steel turnings, flash and end bits",H,Recycled,2399.4
+FY2024-25,MNS,Wooden pallets and cartons,H,Recycled,190.7
+FY2024-25,MNS,Canteen food waste,H,Other recovery operations,53.9
+FY2024-25,PNQ,"Plastic packaging (stretch film, liners, crates)",A,Recycled,1.2
+FY2024-25,PNQ,E-waste (IT and electronic controls),B,Recycled,2.0
+FY2024-25,PNQ,Used lead-acid and lithium batteries,E,Recycled,0.4
+FY2024-25,PNQ,Wooden pallets and cartons,H,Recycled,2.8
+FY2024-25,PNQ,Canteen food waste,H,Other recovery operations,6.0
+FY2025-26,CHK,"Plastic packaging (stretch film, liners, crates)",A,Recycled,62.0
+FY2025-26,CHK,E-waste (IT and electronic controls),B,Recycled,3.1
+FY2025-26,CHK,Bio-medical waste (occupational health centres),C,Incineration,0.9
+FY2025-26,CHK,Construction and demolition waste,D,Reused,140.0
+FY2025-26,CHK,Used lead-acid and lithium batteries,E,Recycled,6.2
+FY2025-26,CHK,Used and waste oil,G,Recycled,48.0
+FY2025-26,CHK,Spent cutting emulsion and coolant,G,Other recovery operations,210.0
+FY2025-26,CHK,ETP sludge,G,Landfilling,95.0
+FY2025-26,CHK,Paint and phosphate sludge,G,Other recovery operations,38.0
+FY2025-26,CHK,Oil-soaked cotton waste and filters,G,Incineration,6.5
+FY2025-26,CHK,"Steel turnings, flash and end bits",H,Recycled,8900.0
+FY2025-26,CHK,Forging mill scale,H,Recycled,2650.0
+FY2025-26,CHK,Wooden pallets and cartons,H,Recycled,260.0
+FY2025-26,CHK,Canteen food waste,H,Other recovery operations,118.0
+FY2025-26,CHK,Shot-blast dust and refractory,H,Landfilling,420.0
+FY2025-26,PTH,"Plastic packaging (stretch film, liners, crates)",A,Recycled,41.0
+FY2025-26,PTH,E-waste (IT and electronic controls),B,Recycled,1.4
+FY2025-26,PTH,Bio-medical waste (occupational health centres),C,Incineration,0.6
+FY2025-26,PTH,Used lead-acid and lithium batteries,E,Recycled,4.8
+FY2025-26,PTH,Used and waste oil,G,Recycled,39.0
+FY2025-26,PTH,Spent cutting emulsion and coolant,G,Other recovery operations,96.0
+FY2025-26,PTH,ETP sludge,G,Landfilling,70.0
+FY2025-26,PTH,Oil-soaked cotton waste and filters,G,Incineration,5.1
+FY2025-26,PTH,"Steel turnings, flash and end bits",H,Recycled,6800.0
+FY2025-26,PTH,Forging mill scale,H,Recycled,2290.0
+FY2025-26,PTH,Wooden pallets and cartons,H,Recycled,180.0
+FY2025-26,PTH,Canteen food waste,H,Other recovery operations,84.0
+FY2025-26,PTH,Shot-blast dust and refractory,H,Landfilling,610.0
+FY2025-26,HSR,"Plastic packaging (stretch film, liners, crates)",A,Recycled,55.0
+FY2025-26,HSR,E-waste (IT and electronic controls),B,Recycled,2.2
+FY2025-26,HSR,Bio-medical waste (occupational health centres),C,Incineration,0.5
+FY2025-26,HSR,Construction and demolition waste,D,Reused,60.0
+FY2025-26,HSR,Used lead-acid and lithium batteries,E,Recycled,3.1
+FY2025-26,HSR,Used and waste oil,G,Recycled,31.0
+FY2025-26,HSR,Spent cutting emulsion and coolant,G,Other recovery operations,188.0
+FY2025-26,HSR,ETP sludge,G,Landfilling,41.0
+FY2025-26,HSR,Paint and phosphate sludge,G,Other recovery operations,52.0
+FY2025-26,HSR,Oil-soaked cotton waste and filters,G,Incineration,4.4
+FY2025-26,HSR,"Steel turnings, flash and end bits",H,Recycled,3050.0
+FY2025-26,HSR,Wooden pallets and cartons,H,Recycled,230.0
+FY2025-26,HSR,Canteen food waste,H,Other recovery operations,66.0
+FY2025-26,SND,"Plastic packaging (stretch film, liners, crates)",A,Recycled,24.0
+FY2025-26,SND,E-waste (IT and electronic controls),B,Recycled,0.8
+FY2025-26,SND,Bio-medical waste (occupational health centres),C,Incineration,0.3
+FY2025-26,SND,Used lead-acid and lithium batteries,E,Recycled,2.2
+FY2025-26,SND,Used and waste oil,G,Recycled,12.0
+FY2025-26,SND,Spent cutting emulsion and coolant,G,Other recovery operations,34.0
+FY2025-26,SND,ETP sludge,G,Landfilling,22.0
+FY2025-26,SND,Aluminium dross,G,Recycled,610.0
+FY2025-26,SND,Oil-soaked cotton waste and filters,G,Incineration,1.9
+FY2025-26,SND,Aluminium runners and scrap,H,Reused,1380.0
+FY2025-26,SND,Wooden pallets and cartons,H,Recycled,90.0
+FY2025-26,SND,Canteen food waste,H,Other recovery operations,35.0
+FY2025-26,SND,Shot-blast dust and refractory,H,Landfilling,140.0
+FY2025-26,MNS,"Plastic packaging (stretch film, liners, crates)",A,Recycled,47.0
+FY2025-26,MNS,E-waste (IT and electronic controls),B,Recycled,1.6
+FY2025-26,MNS,Bio-medical waste (occupational health centres),C,Incineration,0.4
+FY2025-26,MNS,Construction and demolition waste,D,Reused,35.0
+FY2025-26,MNS,Used lead-acid and lithium batteries,E,Recycled,2.6
+FY2025-26,MNS,Used and waste oil,G,Recycled,26.0
+FY2025-26,MNS,Spent cutting emulsion and coolant,G,Other recovery operations,152.0
+FY2025-26,MNS,ETP sludge,G,Landfilling,33.0
+FY2025-26,MNS,Paint and phosphate sludge,G,Other recovery operations,41.0
+FY2025-26,MNS,Oil-soaked cotton waste and filters,G,Incineration,3.6
+FY2025-26,MNS,"Steel turnings, flash and end bits",H,Recycled,2580.0
+FY2025-26,MNS,Wooden pallets and cartons,H,Recycled,205.0
+FY2025-26,MNS,Canteen food waste,H,Other recovery operations,58.0
+FY2025-26,PNQ,"Plastic packaging (stretch film, liners, crates)",A,Recycled,1.2
+FY2025-26,PNQ,E-waste (IT and electronic controls),B,Recycled,1.9
+FY2025-26,PNQ,Used lead-acid and lithium batteries,E,Recycled,0.4
+FY2025-26,PNQ,Wooden pallets and cartons,H,Recycled,3.0
+FY2025-26,PNQ,Canteen food waste,H,Other recovery operations,6.5

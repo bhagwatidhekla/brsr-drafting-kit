@@ -28,6 +28,10 @@ The worked example uses **Atul Ltd's public FY2025-26 BRSR** (standalone). The m
 
 The base data looks sound and has reasonable assurance (DQS, ISAE 3000). The issues are in how the ratios are built. The full list, with the question I would send the company for each one, is in [outputs/findings.md](outputs/findings.md) and the Data_Issues sheet.
 
+## Full BRSR built from raw data
+
+The folder [full-brsr-report/](full-brsr-report/) holds a second worked example: a complete FY2025-26 BRSR for **Trivenika Auto Components Ltd, a fictional company**. Every one of its 1,277 data points is calculated from a built dataset, across Sections A, B and C, all nine principles and BRSR Core. It includes the report in Word and PDF, an Excel model with 88 checks against the Python engine, a notebook, a methodology report and a deck. See its own [README](full-brsr-report/README.md).
+
 ## What's inside
 
 | File | What it is |

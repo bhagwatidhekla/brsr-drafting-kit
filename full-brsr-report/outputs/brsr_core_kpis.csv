@@ -1,0 +1,41 @@
+Attribute no.,Attribute,Parameter,FY2025-26,FY2024-25
+1,Green-house gas (GHG) footprint,Total Scope 1 emissions (tCO2e),53331.3,49416.2
+1,Green-house gas (GHG) footprint,Total Scope 2 emissions (tCO2e),67331.2,74862.4
+1,Green-house gas (GHG) footprint,Scope 1 and 2 intensity (tCO2e per Rs crore of revenue),37.2,42.6
+1,Green-house gas (GHG) footprint,Scope 1 and 2 intensity (tCO2e per US$ million PPP),75.7,87.0
+1,Green-house gas (GHG) footprint,Scope 1 and 2 intensity (tCO2e per tonne dispatched),0.8497,0.9487
+2,Water footprint,Total water consumption (kL),447800.0,444500.0
+2,Water footprint,Water consumption intensity (kL per Rs crore of revenue),137.9,152.3
+2,Water footprint,Water consumption intensity (kL per US$ million PPP),281.1,311.0
+2,Water footprint,Water consumption intensity (kL per tonne dispatched),3.1535,3.3931
+2,Water footprint,"Water discharge, all to third parties (kL)",80700.0,86100.0
+3,Energy footprint,Total energy consumed (GJ),1375788.1,1291505.6
+3,Energy footprint,% of energy consumed from renewable sources,6.6,5.0
+3,Energy footprint,Energy intensity (GJ per Rs crore of revenue),423.7,442.5
+3,Energy footprint,Energy intensity (GJ per US$ million PPP),863.6,903.7
+3,Energy footprint,Energy intensity (GJ per tonne dispatched),9.6886,9.8588
+4,Embracing circularity,Plastic waste generated (t),230.2,239.4
+4,Embracing circularity,Total waste generated (t),32513.2,30496.4
+4,Embracing circularity,Waste intensity (t per Rs crore of revenue),10.0,10.4
+4,Embracing circularity,Waste intensity (t per US$ million PPP),20.4,21.3
+4,Embracing circularity,Waste intensity (t per tonne dispatched),0.229,0.2328
+4,Embracing circularity,Waste recovered (t),31058.0,29111.8
+4,Embracing circularity,Waste disposed (t),1455.2,1384.6
+5,Enhancing employee wellbeing and safety,Spending on well-being as % of total revenue,0.54,0.54
+5,Enhancing employee wellbeing and safety,"LTIFR, employees (per million person-hours)",0.24,0.5
+5,Enhancing employee wellbeing and safety,"LTIFR, workers (per million person-hours)",0.58,0.81
+5,Enhancing employee wellbeing and safety,Fatalities (employees and workers),1.0,0.0
+5,Enhancing employee wellbeing and safety,High-consequence injuries excluding fatalities,1.0,2.0
+6,Enabling gender diversity in business,Gross wages paid to females as % of total wages,11.3,10.3
+6,Enabling gender diversity in business,POSH complaints reported,3.0,2.0
+6,Enabling gender diversity in business,POSH complaints as % of female employees and workers,0.34,0.25
+6,Enabling gender diversity in business,POSH complaints upheld,2.0,1.0
+7,Enabling inclusive development,Input material from MSMEs / small producers (%),27.5,27.4
+7,Enabling inclusive development,Input material from within India (%),88.2,88.0
+7,Enabling inclusive development,Wages in smaller towns: rural + semi-urban (% of total wages),54.3,53.2
+8,Fairness in engaging with customers and suppliers,Data breaches involving customer personal data (%),0.0,0.0
+8,Fairness in engaging with customers and suppliers,Number of days of accounts payable,73.8,76.1
+9,Open-ness of business,Purchases from trading houses (% of total purchases),9.99,10.1
+9,Open-ness of business,Sales to dealers / distributors (% of total sales),3.62,3.68
+9,Open-ness of business,Purchases with related parties (% of total purchases),0.59,0.59
+9,Open-ness of business,Sales to related parties (% of total sales),7.58,6.93

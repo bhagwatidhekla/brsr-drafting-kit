@@ -1,0 +1,961 @@
+supplier_id,spend_category,input_material,msme,in_india,trading_house,related_party,recycled_content_pct,assessed_hs_wc,assessed_human_rights,assessed_environment,trained_on_principles,spend_FY2024-25,spend_FY2025-26
+S0685,Consumables,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,1323757000.0,1494695000.0
+S0256,Steel bars and billets,Yes,No,No,No,No,18,Yes,Yes,Yes,Yes,869597000.0,963588000.0
+S0162,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,710882000.0,770408000.0
+S0915,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,489769000.0,568657000.0
+S0195,Tooling and dies,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,437302000.0,515061000.0
+S0191,Consumables,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,455433000.0,469183000.0
+S0299,Steel bars and billets,Yes,No,Yes,Yes,No,72,Yes,Yes,Yes,Yes,347138000.0,381256000.0
+S0666,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,266237000.0,319333000.0
+S0526,Steel bars and billets,Yes,Yes,Yes,No,No,18,Yes,Yes,Yes,Yes,237864000.0,294263000.0
+S0009,Logistics services,No,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,263900000.0,260465000.0
+S0571,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,227266000.0,237626000.0
+S0835,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,183413000.0,230741000.0
+S0582,Consumables,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,217693000.0,229640000.0
+S0446,Tooling and dies,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,224855000.0,219253000.0
+S0412,Aluminium alloy ingots,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,193138000.0,204391000.0
+S0823,Steel bars and billets,Yes,No,Yes,Yes,No,18,Yes,Yes,Yes,Yes,202744000.0,203259000.0
+S0590,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,157729000.0,201862000.0
+S0945,Bought-out parts,Yes,Yes,No,No,No,0,Yes,Yes,Yes,Yes,143356000.0,167290000.0
+S0764,Steel bars and billets,Yes,No,Yes,Yes,No,18,Yes,Yes,Yes,Yes,162602000.0,159056000.0
+S0759,Consumables,Yes,No,No,No,No,0,Yes,Yes,Yes,Yes,163022000.0,158934000.0
+S0771,Consumables,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,126836000.0,144022000.0
+S0910,Aluminium alloy ingots,Yes,Yes,Yes,No,No,95,Yes,Yes,Yes,Yes,125730000.0,138761000.0
+S0237,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,141341000.0,137907000.0
+S0064,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,109025000.0,127740000.0
+S0546,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,125450000.0,126574000.0
+S0067,Steel bars and billets,Yes,No,Yes,Yes,No,18,Yes,Yes,Yes,Yes,113381000.0,124486000.0
+S0055,Bought-out parts,Yes,No,No,No,No,0,Yes,Yes,Yes,Yes,124299000.0,122211000.0
+S0081,Maintenance services,No,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,101625000.0,119488000.0
+S0521,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,101714000.0,112434000.0
+S0575,Tooling and dies,Yes,No,Yes,No,Yes,0,Yes,Yes,Yes,Yes,101636000.0,111732000.0
+S0639,Consumables,Yes,No,Yes,Yes,No,0,Yes,Yes,Yes,Yes,84219000.0,105884000.0
+S0525,Steel bars and billets,Yes,No,Yes,Yes,No,72,Yes,Yes,Yes,Yes,92144000.0,105689000.0
+S0620,Steel bars and billets,Yes,No,Yes,Yes,No,72,Yes,Yes,Yes,Yes,105218000.0,104151000.0
+S0501,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,85776000.0,103608000.0
+S0853,Steel bars and billets,Yes,No,No,No,No,72,Yes,Yes,Yes,Yes,99886000.0,97288000.0
+S0419,Tooling and dies,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,93413000.0,95249000.0
+S0889,Aluminium alloy ingots,Yes,No,Yes,No,No,95,Yes,Yes,Yes,Yes,74990000.0,89756000.0
+S0725,Maintenance services,No,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,73422000.0,89393000.0
+S0068,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,86880000.0,88547000.0
+S0939,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,77851000.0,83521000.0
+S0607,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,75016000.0,82461000.0
+S0592,Logistics services,No,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,72978000.0,79415000.0
+S0781,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,70904000.0,75922000.0
+S0597,Aluminium alloy ingots,Yes,No,Yes,No,No,95,Yes,Yes,Yes,Yes,63222000.0,75889000.0
+S0151,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,61707000.0,75559000.0
+S0809,Packaging,Yes,No,Yes,No,No,35,Yes,Yes,Yes,Yes,68704000.0,75423000.0
+S0599,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,62626000.0,72971000.0
+S0869,Packaging,Yes,No,Yes,No,No,35,Yes,Yes,Yes,Yes,62162000.0,71957000.0
+S0352,Consumables,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,55924000.0,71927000.0
+S0115,Steel bars and billets,Yes,No,Yes,Yes,No,18,Yes,Yes,Yes,Yes,55453000.0,70215000.0
+S0935,Steel bars and billets,Yes,Yes,Yes,No,No,72,Yes,Yes,Yes,Yes,70275000.0,68996000.0
+S0822,Steel bars and billets,Yes,No,Yes,Yes,No,72,Yes,Yes,Yes,Yes,51672000.0,65836000.0
+S0662,Aluminium alloy ingots,Yes,No,Yes,No,No,95,Yes,Yes,Yes,Yes,61494000.0,64546000.0
+S0756,Maintenance services,No,No,Yes,No,No,0,Yes,Yes,Yes,Yes,56128000.0,64314000.0
+S0490,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,59139000.0,61110000.0
+S0066,Logistics services,No,No,Yes,No,No,0,Yes,Yes,Yes,Yes,54361000.0,60256000.0
+S0541,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,46170000.0,58024000.0
+S0890,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,47364000.0,56732000.0
+S0729,Tooling and dies,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,45626000.0,56523000.0
+S0021,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,55330000.0,55907000.0
+S0426,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,48773000.0,55764000.0
+S0430,Tooling and dies,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,53906000.0,54675000.0
+S0953,Steel bars and billets,Yes,No,Yes,Yes,No,18,Yes,Yes,Yes,Yes,48890000.0,54314000.0
+S0280,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,42053000.0,53955000.0
+S0903,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,46744000.0,53841000.0
+S0478,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,51131000.0,53109000.0
+S0049,Packaging,Yes,No,Yes,No,No,35,Yes,Yes,Yes,Yes,49236000.0,52142000.0
+S0111,Packaging,Yes,No,Yes,No,No,35,Yes,Yes,Yes,Yes,48044000.0,52005000.0
+S0272,Logistics services,No,No,Yes,No,No,0,Yes,Yes,Yes,Yes,43492000.0,51566000.0
+S0344,Consumables,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,38482000.0,49697000.0
+S0312,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,45017000.0,46440000.0
+S0544,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,40238000.0,46263000.0
+S0623,Steel bars and billets,Yes,Yes,No,Yes,No,18,Yes,Yes,Yes,Yes,39752000.0,45944000.0
+S0425,Steel bars and billets,Yes,Yes,Yes,Yes,No,18,Yes,Yes,Yes,Yes,45419000.0,44385000.0
+S0305,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,37335000.0,43477000.0
+S0028,Consumables,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,41164000.0,42689000.0
+S0621,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,39653000.0,42051000.0
+S0669,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,31979000.0,41845000.0
+S0414,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,36150000.0,41414000.0
+S0428,Steel bars and billets,Yes,No,Yes,Yes,No,72,Yes,Yes,Yes,Yes,40743000.0,41318000.0
+S0034,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,32622000.0,41297000.0
+S0825,Maintenance services,No,No,Yes,No,No,0,Yes,Yes,Yes,Yes,41435000.0,40591000.0
+S0655,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,31451000.0,39557000.0
+S0645,Logistics services,No,No,Yes,No,No,0,Yes,Yes,Yes,Yes,33065000.0,39555000.0
+S0628,Aluminium alloy ingots,Yes,No,No,No,No,95,Yes,Yes,Yes,Yes,32041000.0,39480000.0
+S0189,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,37043000.0,38599000.0
+S0612,Maintenance services,No,Yes,Yes,No,No,0,Yes,Yes,Yes,Yes,32275000.0,38564000.0
+S0259,Tooling and dies,Yes,Yes,No,No,No,0,Yes,Yes,Yes,Yes,37484000.0,36814000.0
+S0618,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,Yes,Yes,Yes,29178000.0,36260000.0
+S0566,Consumables,Yes,No,Yes,Yes,No,0,Yes,Yes,Yes,Yes,31249000.0,36044000.0
+S0060,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,32964000.0,35620000.0
+S0957,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,Yes,Yes,Yes,30120000.0,35445000.0
+S0348,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,30431000.0,35068000.0
+S0942,Aluminium alloy ingots,Yes,Yes,Yes,No,No,95,Yes,Yes,Yes,Yes,29945000.0,34891000.0
+S0116,Bought-out parts,Yes,No,Yes,No,No,0,Yes,Yes,Yes,Yes,31822000.0,34771000.0
+S0878,Bought-out parts,Yes,Yes,No,No,No,0,Yes,No,Yes,Yes,29460000.0,34583000.0
+S0789,Consumables,Yes,Yes,Yes,No,No,0,Yes,No,Yes,Yes,28101000.0,34535000.0
+S0039,Tooling and dies,Yes,Yes,No,No,No,0,Yes,No,Yes,Yes,28750000.0,34363000.0
+S0539,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,Yes,Yes,33115000.0,34022000.0
+S0841,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,No,Yes,Yes,32202000.0,33041000.0
+S0442,Logistics services,No,Yes,No,No,No,0,Yes,No,Yes,Yes,30015000.0,32824000.0
+S0226,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,Yes,Yes,29813000.0,32087000.0
+S0933,Steel bars and billets,Yes,No,Yes,Yes,No,72,Yes,No,Yes,Yes,26552000.0,31826000.0
+S0663,Consumables,Yes,No,Yes,No,No,0,Yes,No,Yes,Yes,25639000.0,31409000.0
+S0215,Bought-out parts,Yes,No,No,No,No,0,Yes,No,Yes,Yes,27253000.0,30919000.0
+S0493,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,Yes,Yes,31209000.0,30906000.0
+S0667,Logistics services,No,No,Yes,No,No,0,Yes,No,Yes,Yes,27945000.0,30415000.0
+S0093,Maintenance services,No,No,No,No,No,0,Yes,No,Yes,Yes,27114000.0,30022000.0
+S0397,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,No,Yes,Yes,24041000.0,29908000.0
+S0680,Consumables,Yes,No,Yes,Yes,No,0,Yes,No,Yes,Yes,30379000.0,29834000.0
+S0642,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,No,No,Yes,29348000.0,29830000.0
+S0780,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,Yes,23205000.0,29766000.0
+S0884,Steel bars and billets,Yes,No,Yes,Yes,No,18,Yes,No,No,Yes,23864000.0,29592000.0
+S0896,Consumables,Yes,No,Yes,No,No,0,Yes,No,No,Yes,28424000.0,29493000.0
+S0188,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,Yes,26262000.0,29357000.0
+S0208,Steel bars and billets,Yes,Yes,Yes,Yes,No,72,Yes,No,No,Yes,23686000.0,29312000.0
+S0932,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,Yes,22716000.0,29106000.0
+S0573,Tooling and dies,Yes,No,Yes,No,No,0,Yes,No,No,Yes,29360000.0,28891000.0
+S0233,Packaging,Yes,Yes,Yes,No,No,35,Yes,No,No,Yes,24066000.0,28876000.0
+S0138,Maintenance services,No,Yes,Yes,No,No,0,Yes,No,No,Yes,23704000.0,28733000.0
+S0073,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,22568000.0,28700000.0
+S0834,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,23761000.0,28579000.0
+S0861,Logistics services,No,No,Yes,No,No,0,No,No,No,Yes,28578000.0,28272000.0
+S0548,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,Yes,22412000.0,27969000.0
+S0335,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,23149000.0,27826000.0
+S0927,Aluminium alloy ingots,Yes,Yes,Yes,No,No,95,Yes,No,No,Yes,28254000.0,27527000.0
+S0247,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,24626000.0,27305000.0
+S0486,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,25638000.0,26955000.0
+S0897,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,Yes,25064000.0,26887000.0
+S0862,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,Yes,20749000.0,26868000.0
+S0104,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,26418000.0,26254000.0
+S0640,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,Yes,26398000.0,26214000.0
+S0142,Bought-out parts,Yes,No,No,No,No,0,No,No,No,Yes,22894000.0,25961000.0
+S0421,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,Yes,21983000.0,25294000.0
+S0258,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,Yes,23485000.0,25227000.0
+S0495,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,22501000.0,25207000.0
+S0110,Steel bars and billets,Yes,No,Yes,No,No,18,Yes,No,No,Yes,22098000.0,25173000.0
+S0858,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,19695000.0,25159000.0
+S0538,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,24343000.0,25055000.0
+S0309,Steel bars and billets,Yes,No,Yes,Yes,No,18,No,No,No,Yes,19906000.0,24498000.0
+S0001,Consumables,Yes,No,Yes,No,No,0,No,No,No,Yes,21786000.0,24099000.0
+S0084,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,Yes,21366000.0,23980000.0
+S0656,Steel bars and billets,Yes,No,No,No,No,18,No,No,No,Yes,19541000.0,23747000.0
+S0033,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,21977000.0,23551000.0
+S0106,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,Yes,20151000.0,22856000.0
+S0842,Logistics services,No,Yes,Yes,No,No,0,Yes,No,No,Yes,19519000.0,22819000.0
+S0753,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,Yes,18480000.0,22778000.0
+S0595,Logistics services,No,No,Yes,No,No,0,Yes,No,No,Yes,20310000.0,22561000.0
+S0804,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,Yes,22735000.0,22317000.0
+S0075,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,Yes,17957000.0,21953000.0
+S0578,Aluminium alloy ingots,Yes,Yes,Yes,No,No,95,No,No,No,Yes,21457000.0,21952000.0
+S0173,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,17206000.0,21852000.0
+S0469,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,Yes,18956000.0,21683000.0
+S0413,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,17249000.0,21673000.0
+S0898,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,18808000.0,21601000.0
+S0709,Bought-out parts,Yes,No,No,No,No,0,No,No,No,Yes,19297000.0,21556000.0
+S0391,Consumables,Yes,No,Yes,No,No,0,No,No,No,Yes,17319000.0,21504000.0
+S0083,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,20418000.0,21235000.0
+S0754,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,21223000.0,20799000.0
+S0572,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,21048000.0,20768000.0
+S0389,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,19813000.0,20749000.0
+S0533,Logistics services,No,No,Yes,No,No,0,No,No,No,Yes,16701000.0,20737000.0
+S0418,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,Yes,15707000.0,20470000.0
+S0422,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,18687000.0,20432000.0
+S0185,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,Yes,15654000.0,20277000.0
+S0535,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,17728000.0,20232000.0
+S0600,Packaging,Yes,No,Yes,No,No,35,No,No,No,Yes,17583000.0,20024000.0
+S0498,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,17536000.0,20016000.0
+S0650,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,15880000.0,19999000.0
+S0307,Packaging,Yes,No,Yes,No,No,35,No,No,No,Yes,15380000.0,19926000.0
+S0082,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,Yes,19250000.0,19533000.0
+S0517,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,16884000.0,19236000.0
+S0951,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,Yes,18698000.0,19187000.0
+S0625,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,Yes,18782000.0,19087000.0
+S0808,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,19006000.0,19085000.0
+S0497,Logistics services,No,Yes,Yes,No,No,0,No,No,No,Yes,15286000.0,19029000.0
+S0504,Logistics services,No,No,Yes,No,No,0,No,No,No,Yes,15005000.0,19026000.0
+S0334,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,15261000.0,18536000.0
+S0179,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,Yes,17552000.0,18456000.0
+S0948,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,Yes,14291000.0,18348000.0
+S0440,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,18530000.0,18343000.0
+S0451,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,16828000.0,17951000.0
+S0007,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,16270000.0,17918000.0
+S0196,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,17384000.0,17854000.0
+S0604,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,13556000.0,17801000.0
+S0130,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,15459000.0,17604000.0
+S0746,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,17150000.0,17438000.0
+S0483,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,15401000.0,17432000.0
+S0181,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,14863000.0,17416000.0
+S0647,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,15101000.0,17287000.0
+S0684,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,16514000.0,17279000.0
+S0051,Steel bars and billets,Yes,No,Yes,No,No,72,Yes,No,No,No,13644000.0,17261000.0
+S0229,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,15461000.0,17220000.0
+S0882,Aluminium alloy ingots,Yes,No,No,No,No,95,No,No,No,No,13478000.0,17079000.0
+S0076,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,15476000.0,17046000.0
+S0711,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,15082000.0,17007000.0
+S0894,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,13623000.0,16996000.0
+S0227,Logistics services,No,No,Yes,No,No,0,Yes,No,No,No,16544000.0,16980000.0
+S0534,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,16290000.0,16833000.0
+S0238,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,16603000.0,16669000.0
+S0262,Maintenance services,No,No,Yes,No,No,0,Yes,No,No,No,16536000.0,16583000.0
+S0433,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,12874000.0,16510000.0
+S0080,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,16608000.0,16355000.0
+S0811,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,14663000.0,16264000.0
+S0045,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,12796000.0,16247000.0
+S0392,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,15592000.0,16185000.0
+S0514,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,15128000.0,16157000.0
+S0092,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,14535000.0,15971000.0
+S0891,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,15246000.0,15971000.0
+S0946,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,14196000.0,15908000.0
+S0095,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,15222000.0,15830000.0
+S0343,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,15561000.0,15746000.0
+S0157,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,13595000.0,15625000.0
+S0164,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,15874000.0,15519000.0
+S0707,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,13241000.0,15440000.0
+S0919,Tooling and dies,Yes,Yes,Yes,No,No,0,Yes,No,No,No,14188000.0,15364000.0
+S0367,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,14847000.0,15353000.0
+S0339,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,14615000.0,15346000.0
+S0464,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,13775000.0,15279000.0
+S0574,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,13122000.0,15239000.0
+S0747,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,14179000.0,15038000.0
+S0158,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,13650000.0,14778000.0
+S0922,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,14695000.0,14706000.0
+S0616,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,12271000.0,14428000.0
+S0313,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,No,13308000.0,14385000.0
+S0154,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,11482000.0,14292000.0
+S0555,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,11070000.0,14151000.0
+S0377,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,11370000.0,14006000.0
+S0721,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,13618000.0,13913000.0
+S0488,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,12481000.0,13750000.0
+S0481,Logistics services,No,No,Yes,No,No,0,No,No,No,No,10664000.0,13544000.0
+S0952,Logistics services,No,No,Yes,No,No,0,No,No,No,No,12645000.0,13485000.0
+S0587,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,11294000.0,13452000.0
+S0112,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,No,10486000.0,13435000.0
+S0265,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,12851000.0,13410000.0
+S0475,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,13085000.0,13406000.0
+S0395,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,No,13193000.0,13402000.0
+S0385,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,No,13138000.0,13397000.0
+S0930,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,11368000.0,13347000.0
+S0601,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,11510000.0,13200000.0
+S0660,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,12026000.0,13057000.0
+S0748,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,10519000.0,12868000.0
+S0250,Aluminium alloy ingots,Yes,No,No,No,No,95,No,No,No,No,11780000.0,12867000.0
+S0875,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,10833000.0,12720000.0
+S0691,Logistics services,No,No,Yes,No,No,0,No,No,No,No,12433000.0,12529000.0
+S0905,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,10778000.0,12515000.0
+S0077,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,11216000.0,12418000.0
+S0466,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,10077000.0,12210000.0
+S0037,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,9760000.0,11978000.0
+S0557,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,9657000.0,11873000.0
+S0728,Consumables,Yes,No,No,No,No,0,No,No,No,No,9054000.0,11833000.0
+S0167,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,10012000.0,11811000.0
+S0530,Maintenance services,No,Yes,Yes,No,No,0,Yes,No,No,No,9351000.0,11771000.0
+S0708,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,11620000.0,11737000.0
+S0463,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,11950000.0,11701000.0
+S0323,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,11153000.0,11682000.0
+S0937,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,10068000.0,11667000.0
+S0378,Packaging,Yes,No,No,No,No,35,No,No,No,No,10347000.0,11550000.0
+S0513,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,11153000.0,11519000.0
+S0458,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,9461000.0,11458000.0
+S0750,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,10599000.0,11423000.0
+S0376,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,9084000.0,11287000.0
+S0796,Logistics services,No,No,Yes,No,No,0,Yes,No,No,No,11326000.0,11285000.0
+S0437,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,9257000.0,11245000.0
+S0523,Steel bars and billets,Yes,Yes,Yes,No,No,72,Yes,No,No,No,9869000.0,11190000.0
+S0369,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,10161000.0,11188000.0
+S0465,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,10453000.0,11145000.0
+S0368,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,10833000.0,11142000.0
+S0637,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,8563000.0,11097000.0
+S0459,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,9033000.0,11067000.0
+S0168,Aluminium alloy ingots,Yes,No,Yes,No,No,95,No,No,No,No,8445000.0,11038000.0
+S0524,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,8432000.0,10972000.0
+S0136,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,9062000.0,10844000.0
+S0087,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,9292000.0,10829000.0
+S0682,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,9222000.0,10819000.0
+S0722,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,8962000.0,10794000.0
+S0301,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,9533000.0,10746000.0
+S0269,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,8419000.0,10641000.0
+S0561,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,8097000.0,10544000.0
+S0360,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,10579000.0,10474000.0
+S0133,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,10136000.0,10471000.0
+S0727,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,8904000.0,10412000.0
+S0264,Steel bars and billets,Yes,No,Yes,Yes,No,18,No,No,No,No,8057000.0,10387000.0
+S0531,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,8698000.0,10348000.0
+S0279,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,No,No,9224000.0,10321000.0
+S0401,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,9902000.0,10246000.0
+S0308,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,10109000.0,10174000.0
+S0374,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,9696000.0,10168000.0
+S0328,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,9883000.0,10041000.0
+S0738,Steel bars and billets,Yes,No,No,No,No,72,No,No,No,No,7822000.0,9977000.0
+S0569,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,7827000.0,9941000.0
+S0784,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,8586000.0,9825000.0
+S0202,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,8388000.0,9824000.0
+S0562,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,8196000.0,9785000.0
+S0877,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,No,8168000.0,9704000.0
+S0010,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,7948000.0,9678000.0
+S0856,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,8338000.0,9660000.0
+S0141,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,9660000.0,9640000.0
+S0724,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,9273000.0,9602000.0
+S0944,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,8354000.0,9581000.0
+S0665,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,9590000.0,9558000.0
+S0885,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,8502000.0,9540000.0
+S0044,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,8826000.0,9493000.0
+S0649,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,9196000.0,9455000.0
+S0160,Maintenance services,No,Yes,No,No,No,0,No,No,No,No,8782000.0,9445000.0
+S0757,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,7738000.0,9438000.0
+S0512,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,7663000.0,9147000.0
+S0652,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,8345000.0,9134000.0
+S0803,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,8761000.0,9109000.0
+S0644,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,7126000.0,9082000.0
+S0960,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,7421000.0,9077000.0
+S0934,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,9068000.0,9055000.0
+S0273,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,6882000.0,9043000.0
+S0785,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,8133000.0,9021000.0
+S0651,Logistics services,No,No,Yes,No,No,0,No,No,No,No,6914000.0,9012000.0
+S0479,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,7310000.0,8947000.0
+S0564,Logistics services,No,No,Yes,No,No,0,No,No,No,No,6925000.0,8911000.0
+S0701,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,No,8334000.0,8652000.0
+S0553,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,8085000.0,8645000.0
+S0801,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,6604000.0,8604000.0
+S0860,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,7320000.0,8566000.0
+S0565,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6657000.0,8555000.0
+S0199,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,7957000.0,8454000.0
+S0423,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,7747000.0,8385000.0
+S0820,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,7275000.0,8328000.0
+S0345,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,8524000.0,8305000.0
+S0692,Consumables,Yes,No,No,Yes,No,0,No,No,No,No,7954000.0,8287000.0
+S0041,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,8080000.0,8176000.0
+S0236,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,No,7897000.0,8144000.0
+S0552,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,7874000.0,8110000.0
+S0931,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,No,7449000.0,8052000.0
+S0261,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,8153000.0,8018000.0
+S0131,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,6781000.0,7975000.0
+S0277,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,No,6776000.0,7942000.0
+S0255,Logistics services,No,No,Yes,No,No,0,No,No,No,No,7451000.0,7928000.0
+S0846,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,6657000.0,7911000.0
+S0281,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6318000.0,7897000.0
+S0457,Aluminium alloy ingots,Yes,No,Yes,No,No,95,No,No,No,No,7129000.0,7881000.0
+S0522,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,7056000.0,7871000.0
+S0491,Steel bars and billets,Yes,No,No,No,No,18,No,No,No,No,7569000.0,7845000.0
+S0096,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,7400000.0,7808000.0
+S0408,Packaging,Yes,Yes,No,No,No,35,No,No,No,No,7788000.0,7743000.0
+S0245,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,6550000.0,7699000.0
+S0496,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6682000.0,7571000.0
+S0052,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,No,6829000.0,7561000.0
+S0155,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6499000.0,7554000.0
+S0460,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6996000.0,7548000.0
+S0765,Logistics services,No,No,Yes,No,No,0,No,No,No,No,7512000.0,7541000.0
+S0681,Aluminium alloy ingots,Yes,Yes,Yes,No,No,95,No,No,No,No,6365000.0,7524000.0
+S0568,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,6047000.0,7377000.0
+S0434,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,6594000.0,7241000.0
+S0482,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6862000.0,7154000.0
+S0510,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,7140000.0,7105000.0
+S0500,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,7277000.0,7099000.0
+S0327,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,6035000.0,7093000.0
+S0129,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,7048000.0,7085000.0
+S0357,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,No,No,6831000.0,6974000.0
+S0193,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5508000.0,6904000.0
+S0947,Aluminium alloy ingots,Yes,No,Yes,No,No,95,No,No,No,No,5990000.0,6876000.0
+S0586,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6609000.0,6845000.0
+S0342,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,6255000.0,6845000.0
+S0257,Maintenance services,No,No,No,No,No,0,No,No,No,No,6989000.0,6825000.0
+S0200,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,6660000.0,6817000.0
+S0895,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,No,5985000.0,6812000.0
+S0917,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,6631000.0,6778000.0
+S0061,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,6649000.0,6770000.0
+S0222,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,5249000.0,6761000.0
+S0730,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,6160000.0,6723000.0
+S0035,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,5896000.0,6598000.0
+S0799,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5569000.0,6558000.0
+S0132,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5666000.0,6532000.0
+S0579,Logistics services,No,No,Yes,No,No,0,No,No,No,No,5102000.0,6509000.0
+S0840,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4986000.0,6496000.0
+S0454,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,6667000.0,6491000.0
+S0420,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,6589000.0,6455000.0
+S0332,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,No,5825000.0,6431000.0
+S0888,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,6480000.0,6426000.0
+S0054,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,6054000.0,6414000.0
+S0302,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5875000.0,6411000.0
+S0700,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5066000.0,6397000.0
+S0291,Logistics services,No,No,Yes,No,No,0,No,No,No,No,5199000.0,6372000.0
+S0197,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5219000.0,6336000.0
+S0461,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5275000.0,6309000.0
+S0074,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5300000.0,6282000.0
+S0928,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5556000.0,6248000.0
+S0584,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,6063000.0,6231000.0
+S0893,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4765000.0,6224000.0
+S0192,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5106000.0,6202000.0
+S0815,Steel bars and billets,Yes,No,Yes,Yes,No,18,No,No,No,No,5628000.0,6184000.0
+S0518,Logistics services,No,No,Yes,No,No,0,No,No,No,No,5187000.0,6162000.0
+S0577,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,6013000.0,6141000.0
+S0140,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,5020000.0,6125000.0
+S0198,Aluminium alloy ingots,Yes,No,No,No,No,0,Yes,No,No,No,4981000.0,6113000.0
+S0672,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,4877000.0,6112000.0
+S0125,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5913000.0,6084000.0
+S0213,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,5737000.0,6074000.0
+S0867,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,5475000.0,6066000.0
+S0046,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,5190000.0,6054000.0
+S0901,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,6042000.0,6022000.0
+S0688,Logistics services,No,No,Yes,No,No,0,No,No,No,No,5435000.0,6020000.0
+S0085,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5528000.0,5979000.0
+S0857,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,5875000.0,5952000.0
+S0520,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,5403000.0,5932000.0
+S0319,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5594000.0,5922000.0
+S0874,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,5099000.0,5855000.0
+S0450,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,5769000.0,5840000.0
+S0292,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5179000.0,5840000.0
+S0320,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,5551000.0,5807000.0
+S0122,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,5095000.0,5803000.0
+S0814,Packaging,Yes,No,No,No,No,35,No,No,No,No,5030000.0,5793000.0
+S0774,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,5412000.0,5792000.0
+S0290,Consumables,Yes,Yes,No,No,No,0,No,No,No,No,4476000.0,5775000.0
+S0626,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4495000.0,5751000.0
+S0107,Logistics services,No,No,Yes,No,No,0,No,No,No,No,5189000.0,5740000.0
+S0143,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5531000.0,5735000.0
+S0047,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4766000.0,5725000.0
+S0608,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,5659000.0,5694000.0
+S0359,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4347000.0,5621000.0
+S0297,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4738000.0,5613000.0
+S0445,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4912000.0,5612000.0
+S0606,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,4592000.0,5609000.0
+S0387,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,5103000.0,5586000.0
+S0120,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,4610000.0,5577000.0
+S0824,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4730000.0,5558000.0
+S0411,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,5319000.0,5554000.0
+S0325,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,4631000.0,5537000.0
+S0743,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4557000.0,5518000.0
+S0906,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4659000.0,5514000.0
+S0936,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,5018000.0,5500000.0
+S0436,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5287000.0,5456000.0
+S0494,Aluminium alloy ingots,Yes,No,Yes,No,No,95,Yes,No,No,No,4978000.0,5451000.0
+S0078,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,5113000.0,5448000.0
+S0794,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,4315000.0,5433000.0
+S0758,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,4887000.0,5422000.0
+S0447,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4331000.0,5419000.0
+S0004,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5085000.0,5414000.0
+S0271,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,5457000.0,5360000.0
+S0704,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4559000.0,5355000.0
+S0837,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,5270000.0,5346000.0
+S0071,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5132000.0,5323000.0
+S0641,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4401000.0,5279000.0
+S0726,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4665000.0,5248000.0
+S0314,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,5154000.0,5228000.0
+S0924,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,4861000.0,5224000.0
+S0795,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4960000.0,5171000.0
+S0381,Steel bars and billets,Yes,No,Yes,No,No,72,No,No,No,No,4967000.0,5165000.0
+S0499,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3967000.0,5163000.0
+S0113,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4115000.0,5158000.0
+S0911,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,4278000.0,5157000.0
+S0015,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,5206000.0,5146000.0
+S0231,Tooling and dies,Yes,Yes,No,No,No,0,No,No,No,No,4258000.0,5141000.0
+S0549,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4972000.0,5128000.0
+S0956,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,5015000.0,5118000.0
+S0379,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4638000.0,5104000.0
+S0718,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,4127000.0,5091000.0
+S0056,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4007000.0,5076000.0
+S0702,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4878000.0,5056000.0
+S0827,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,4773000.0,5054000.0
+S0938,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,No,5116000.0,5043000.0
+S0020,Aluminium alloy ingots,Yes,No,Yes,No,No,95,No,No,No,No,5035000.0,5037000.0
+S0817,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4994000.0,5014000.0
+S0283,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3830000.0,4970000.0
+S0658,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,5065000.0,4956000.0
+S0152,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,4227000.0,4955000.0
+S0298,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,3861000.0,4952000.0
+S0027,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4751000.0,4929000.0
+S0705,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4302000.0,4918000.0
+S0289,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,4925000.0,4915000.0
+S0634,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,4039000.0,4911000.0
+S0473,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,4429000.0,4901000.0
+S0826,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4786000.0,4841000.0
+S0286,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,4531000.0,4837000.0
+S0017,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,3830000.0,4832000.0
+S0542,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3813000.0,4801000.0
+S0053,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4344000.0,4796000.0
+S0668,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,No,No,4875000.0,4781000.0
+S0239,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4658000.0,4756000.0
+S0311,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,4795000.0,4754000.0
+S0659,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,4270000.0,4746000.0
+S0558,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,4355000.0,4738000.0
+S0402,Logistics services,No,No,Yes,No,No,0,No,No,No,No,4771000.0,4735000.0
+S0839,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,3981000.0,4712000.0
+S0396,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,3733000.0,4659000.0
+S0679,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,4675000.0,4617000.0
+S0240,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4035000.0,4605000.0
+S0629,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4149000.0,4583000.0
+S0268,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3748000.0,4582000.0
+S0591,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4359000.0,4581000.0
+S0866,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4649000.0,4574000.0
+S0876,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,4548000.0,4571000.0
+S0694,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3772000.0,4536000.0
+S0904,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,4424000.0,4522000.0
+S0745,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3464000.0,4494000.0
+S0121,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,No,4323000.0,4475000.0
+S0303,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,3915000.0,4456000.0
+S0697,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,4302000.0,4451000.0
+S0503,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3975000.0,4430000.0
+S0615,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3556000.0,4414000.0
+S0786,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,3724000.0,4388000.0
+S0340,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4205000.0,4387000.0
+S0182,Logistics services,No,No,Yes,No,No,0,No,No,No,No,4294000.0,4333000.0
+S0603,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,3795000.0,4332000.0
+S0331,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,3487000.0,4331000.0
+S0675,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3498000.0,4269000.0
+S0062,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,4031000.0,4246000.0
+S0274,Steel bars and billets,Yes,No,Yes,Yes,No,18,No,No,No,No,3489000.0,4229000.0
+S0547,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,3954000.0,4221000.0
+S0696,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,No,4326000.0,4211000.0
+S0830,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3767000.0,4200000.0
+S0633,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,3718000.0,4193000.0
+S0673,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3802000.0,4192000.0
+S0086,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3954000.0,4176000.0
+S0109,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3799000.0,4169000.0
+S0610,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,4166000.0,4142000.0
+S0622,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3243000.0,4130000.0
+S0886,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3151000.0,4113000.0
+S0006,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,4021000.0,4108000.0
+S0589,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3678000.0,4107000.0
+S0865,Consumables,Yes,Yes,No,No,No,0,No,No,No,No,3874000.0,4064000.0
+S0849,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3632000.0,4026000.0
+S0424,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,3506000.0,3986000.0
+S0760,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,No,3537000.0,3983000.0
+S0598,Logistics services,No,No,Yes,No,No,0,No,No,No,No,4027000.0,3955000.0
+S0058,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,4029000.0,3940000.0
+S0246,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3261000.0,3932000.0
+S0636,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3086000.0,3915000.0
+S0163,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3062000.0,3914000.0
+S0063,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3720000.0,3907000.0
+S0435,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,3864000.0,3896000.0
+S0324,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2965000.0,3894000.0
+S0832,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3066000.0,3889000.0
+S0638,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3290000.0,3876000.0
+S0175,Steel bars and billets,Yes,No,Yes,Yes,No,72,No,No,No,No,3454000.0,3874000.0
+S0916,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3246000.0,3872000.0
+S0032,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,3230000.0,3840000.0
+S0545,Logistics services,No,No,Yes,No,No,0,No,No,No,No,2913000.0,3828000.0
+S0267,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,3781000.0,3803000.0
+S0657,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,3631000.0,3799000.0
+S0114,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3184000.0,3763000.0
+S0242,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,3441000.0,3735000.0
+S0559,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2989000.0,3731000.0
+S0441,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3745000.0,3693000.0
+S0070,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,3651000.0,3692000.0
+S0150,Tooling and dies,Yes,No,No,No,No,0,No,No,No,No,3538000.0,3691000.0
+S0863,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3333000.0,3688000.0
+S0403,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2960000.0,3631000.0
+S0135,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3476000.0,3628000.0
+S0444,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3439000.0,3608000.0
+S0449,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,3689000.0,3604000.0
+S0761,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3528000.0,3586000.0
+S0209,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2866000.0,3584000.0
+S0217,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2790000.0,3575000.0
+S0341,Packaging,Yes,No,Yes,No,No,35,Yes,No,No,No,2842000.0,3567000.0
+S0386,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3618000.0,3555000.0
+S0159,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3182000.0,3526000.0
+S0900,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,3372000.0,3525000.0
+S0089,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,3123000.0,3503000.0
+S0527,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,2734000.0,3501000.0
+S0253,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,2898000.0,3496000.0
+S0356,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3031000.0,3456000.0
+S0252,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,2968000.0,3451000.0
+S0593,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2946000.0,3434000.0
+S0775,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,3501000.0,3430000.0
+S0689,Aluminium alloy ingots,Yes,No,No,No,No,95,No,No,No,No,3232000.0,3417000.0
+S0316,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,3037000.0,3410000.0
+S0920,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3287000.0,3396000.0
+S0025,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3078000.0,3394000.0
+S0740,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2845000.0,3383000.0
+S0410,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,2957000.0,3356000.0
+S0596,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,3383000.0,3356000.0
+S0218,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,3295000.0,3348000.0
+S0563,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2862000.0,3341000.0
+S0477,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,No,2896000.0,3314000.0
+S0169,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2560000.0,3310000.0
+S0695,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2853000.0,3252000.0
+S0443,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2700000.0,3231000.0
+S0954,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2555000.0,3206000.0
+S0899,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2528000.0,3203000.0
+S0554,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,2891000.0,3201000.0
+S0762,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,3115000.0,3197000.0
+S0118,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,3238000.0,3196000.0
+S0031,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,2441000.0,3190000.0
+S0851,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2882000.0,3163000.0
+S0887,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2672000.0,3154000.0
+S0224,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,3229000.0,3152000.0
+S0630,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2400000.0,3144000.0
+S0149,Consumables,Yes,Yes,No,No,No,0,No,No,No,No,2499000.0,3144000.0
+S0207,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2739000.0,3134000.0
+S0400,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2801000.0,3102000.0
+S0913,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2573000.0,3093000.0
+S0507,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2642000.0,3072000.0
+S0358,Logistics services,No,No,No,No,No,0,No,No,No,No,2978000.0,3064000.0
+S0326,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,3025000.0,3054000.0
+S0654,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2944000.0,3016000.0
+S0687,Packaging,Yes,Yes,No,No,No,35,No,No,No,No,2711000.0,3013000.0
+S0019,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2839000.0,2978000.0
+S0712,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2579000.0,2961000.0
+S0091,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,2678000.0,2934000.0
+S0439,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2353000.0,2934000.0
+S0505,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2829000.0,2927000.0
+S0619,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2720000.0,2922000.0
+S0371,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2283000.0,2903000.0
+S0744,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2860000.0,2901000.0
+S0843,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2722000.0,2890000.0
+S0613,Logistics services,No,No,Yes,No,No,0,No,No,No,No,2567000.0,2862000.0
+S0254,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,2829000.0,2848000.0
+S0148,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,2442000.0,2844000.0
+S0850,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,2788000.0,2839000.0
+S0720,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2590000.0,2833000.0
+S0370,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,2765000.0,2828000.0
+S0453,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2406000.0,2827000.0
+S0806,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,2479000.0,2809000.0
+S0216,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2519000.0,2799000.0
+S0588,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,2525000.0,2791000.0
+S0287,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2171000.0,2790000.0
+S0059,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2608000.0,2783000.0
+S0186,Aluminium alloy ingots,Yes,No,No,No,No,95,No,No,No,No,2166000.0,2781000.0
+S0337,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,2357000.0,2775000.0
+S0101,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,2628000.0,2775000.0
+S0321,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,2731000.0,2759000.0
+S0416,Logistics services,No,No,Yes,No,No,0,No,No,No,No,2170000.0,2755000.0
+S0266,Consumables,Yes,Yes,Yes,No,No,0,Yes,No,No,No,2549000.0,2751000.0
+S0174,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2357000.0,2747000.0
+S0170,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2130000.0,2745000.0
+S0674,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2756000.0,2732000.0
+S0792,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,2596000.0,2715000.0
+S0880,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,2239000.0,2714000.0
+S0560,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,2534000.0,2708000.0
+S0813,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2545000.0,2697000.0
+S0050,Logistics services,No,No,Yes,No,No,0,No,No,No,No,2462000.0,2696000.0
+S0677,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,2281000.0,2666000.0
+S0763,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2511000.0,2662000.0
+S0317,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2487000.0,2660000.0
+S0069,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2082000.0,2654000.0
+S0005,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2338000.0,2647000.0
+S0506,Logistics services,No,No,Yes,No,No,0,No,No,No,No,2040000.0,2641000.0
+S0008,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2290000.0,2626000.0
+S0739,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,2277000.0,2623000.0
+S0594,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,2105000.0,2616000.0
+S0719,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2298000.0,2569000.0
+S0072,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2263000.0,2563000.0
+S0094,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2626000.0,2560000.0
+S0221,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,2168000.0,2559000.0
+S0828,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2092000.0,2530000.0
+S0791,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2345000.0,2529000.0
+S0583,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,2049000.0,2525000.0
+S0844,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,2465000.0,2503000.0
+S0178,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,2395000.0,2496000.0
+S0797,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,2260000.0,2464000.0
+S0353,Logistics services,No,No,Yes,No,No,0,No,No,No,No,2088000.0,2445000.0
+S0812,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2284000.0,2441000.0
+S0772,Steel bars and billets,Yes,No,Yes,No,No,18,No,No,No,No,2333000.0,2441000.0
+S0715,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,2394000.0,2440000.0
+S0285,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,1897000.0,2403000.0
+S0171,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,1932000.0,2394000.0
+S0102,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1985000.0,2362000.0
+S0632,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1831000.0,2343000.0
+S0427,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2118000.0,2326000.0
+S0023,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2219000.0,2319000.0
+S0022,Logistics services,No,No,Yes,No,No,0,Yes,No,No,No,2345000.0,2298000.0
+S0921,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1876000.0,2297000.0
+S0406,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,2242000.0,2289000.0
+S0194,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,2025000.0,2275000.0
+S0065,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1756000.0,2251000.0
+S0536,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,1898000.0,2246000.0
+S0855,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,2202000.0,2237000.0
+S0225,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,2251000.0,2199000.0
+S0205,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2105000.0,2197000.0
+S0384,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,2084000.0,2194000.0
+S0293,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,2008000.0,2183000.0
+S0394,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,2041000.0,2163000.0
+S0366,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,1934000.0,2155000.0
+S0847,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,2125000.0,2150000.0
+S0779,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1789000.0,2147000.0
+S0232,Tooling and dies,Yes,No,No,No,No,0,No,No,No,No,1624000.0,2136000.0
+S0769,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1708000.0,2130000.0
+S0117,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1637000.0,2125000.0
+S0448,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,1934000.0,2121000.0
+S0244,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1732000.0,2110000.0
+S0243,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1908000.0,2095000.0
+S0735,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1968000.0,2087000.0
+S0165,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1876000.0,2068000.0
+S0723,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,1891000.0,2064000.0
+S0509,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,1741000.0,2052000.0
+S0024,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1877000.0,2048000.0
+S0349,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1810000.0,2032000.0
+S0223,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,2066000.0,2018000.0
+S0375,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1551000.0,2009000.0
+S0635,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1535000.0,1994000.0
+S0749,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1668000.0,1988000.0
+S0098,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1693000.0,1983000.0
+S0576,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1511000.0,1965000.0
+S0714,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1935000.0,1957000.0
+S0836,Packaging,Yes,Yes,Yes,No,No,35,Yes,No,No,No,1871000.0,1941000.0
+S0315,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1824000.0,1915000.0
+S0417,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1924000.0,1909000.0
+S0030,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1604000.0,1868000.0
+S0943,Tooling and dies,Yes,No,No,No,No,0,No,No,No,No,1648000.0,1854000.0
+S0330,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,No,No,1673000.0,1846000.0
+S0480,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1745000.0,1841000.0
+S0099,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1446000.0,1836000.0
+S0038,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1621000.0,1836000.0
+S0429,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1474000.0,1824000.0
+S0698,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1714000.0,1818000.0
+S0627,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1856000.0,1813000.0
+S0859,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1749000.0,1807000.0
+S0399,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1482000.0,1803000.0
+S0489,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1483000.0,1798000.0
+S0363,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1519000.0,1792000.0
+S0502,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1631000.0,1774000.0
+S0057,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,1542000.0,1772000.0
+S0912,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1723000.0,1759000.0
+S0556,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1590000.0,1755000.0
+S0393,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,1376000.0,1750000.0
+S0177,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1556000.0,1748000.0
+S0787,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1379000.0,1744000.0
+S0139,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1502000.0,1741000.0
+S0892,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1625000.0,1740000.0
+S0415,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1402000.0,1726000.0
+S0204,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1432000.0,1723000.0
+S0540,Packaging,Yes,Yes,No,No,No,35,No,No,No,No,1341000.0,1716000.0
+S0304,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1453000.0,1703000.0
+S0456,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1585000.0,1703000.0
+S0949,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1678000.0,1698000.0
+S0137,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1320000.0,1688000.0
+S0126,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,1384000.0,1680000.0
+S0306,Logistics services,No,Yes,No,No,No,0,No,No,No,No,1376000.0,1676000.0
+S0294,Tooling and dies,Yes,Yes,Yes,No,No,0,Yes,No,No,No,1399000.0,1675000.0
+S0664,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1397000.0,1675000.0
+S0752,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1325000.0,1673000.0
+S0088,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1391000.0,1673000.0
+S0737,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1397000.0,1668000.0
+S0918,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,1596000.0,1663000.0
+S0398,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,1416000.0,1636000.0
+S0923,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1550000.0,1629000.0
+S0767,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1258000.0,1628000.0
+S0127,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1639000.0,1620000.0
+S0003,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1317000.0,1594000.0
+S0581,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1388000.0,1581000.0
+S0819,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,1489000.0,1577000.0
+S0731,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1574000.0,1572000.0
+S0336,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1209000.0,1568000.0
+S0516,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1378000.0,1553000.0
+S0119,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1301000.0,1553000.0
+S0736,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1376000.0,1545000.0
+S0624,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1353000.0,1541000.0
+S0768,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1408000.0,1540000.0
+S0609,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1571000.0,1534000.0
+S0278,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1450000.0,1533000.0
+S0176,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1306000.0,1526000.0
+S0029,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1249000.0,1523000.0
+S0404,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1451000.0,1487000.0
+S0100,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1337000.0,1478000.0
+S0683,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,1393000.0,1478000.0
+S0036,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1283000.0,1477000.0
+S0908,Packaging,Yes,Yes,No,No,No,35,No,No,No,No,1140000.0,1476000.0
+S0108,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1288000.0,1475000.0
+S0643,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1485000.0,1474000.0
+S0362,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1449000.0,1472000.0
+S0864,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1172000.0,1461000.0
+S0845,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1214000.0,1455000.0
+S0909,Packaging,Yes,Yes,Yes,No,No,35,Yes,No,No,No,1113000.0,1439000.0
+S0717,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1428000.0,1438000.0
+S0508,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1229000.0,1432000.0
+S0854,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1320000.0,1427000.0
+S0190,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1294000.0,1417000.0
+S0467,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1441000.0,1417000.0
+S0617,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1364000.0,1400000.0
+S0153,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1130000.0,1390000.0
+S0818,Consumables,Yes,Yes,Yes,No,No,0,Yes,No,No,No,1221000.0,1377000.0
+S0388,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1343000.0,1368000.0
+S0790,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,1066000.0,1365000.0
+S0693,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1141000.0,1361000.0
+S0166,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1212000.0,1360000.0
+S0816,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1094000.0,1359000.0
+S0873,Tooling and dies,Yes,Yes,Yes,No,No,0,Yes,No,No,No,1187000.0,1351000.0
+S0002,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1107000.0,1351000.0
+S0144,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1284000.0,1346000.0
+S0161,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1212000.0,1344000.0
+S0228,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,1298000.0,1340000.0
+S0783,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1121000.0,1319000.0
+S0831,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1333000.0,1310000.0
+S0734,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1101000.0,1302000.0
+S0585,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,1103000.0,1299000.0
+S0776,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1070000.0,1295000.0
+S0241,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1166000.0,1295000.0
+S0128,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1207000.0,1289000.0
+S0172,Consumables,Yes,No,No,No,No,0,No,No,No,No,1126000.0,1286000.0
+S0405,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1000000.0,1272000.0
+S0146,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1156000.0,1259000.0
+S0364,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,1005000.0,1255000.0
+S0180,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1280000.0,1247000.0
+S0955,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,1094000.0,1235000.0
+S0288,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,1244000.0,1227000.0
+S0206,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1001000.0,1220000.0
+S0570,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,1172000.0,1220000.0
+S0350,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1111000.0,1218000.0
+S0699,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,1024000.0,1217000.0
+S0147,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1109000.0,1211000.0
+S0484,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,1214000.0,1211000.0
+S0124,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,1081000.0,1209000.0
+S0529,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,1115000.0,1177000.0
+S0470,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,1077000.0,1176000.0
+S0476,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,928000.0,1167000.0
+S0710,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1158000.0,1161000.0
+S0134,Logistics services,No,No,Yes,No,No,0,No,No,No,No,1080000.0,1145000.0
+S0881,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,923000.0,1140000.0
+S0958,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1011000.0,1124000.0
+S0187,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1004000.0,1121000.0
+S0788,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1117000.0,1112000.0
+S0383,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1009000.0,1108000.0
+S0013,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,1119000.0,1103000.0
+S0646,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,1115000.0,1096000.0
+S0950,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,878000.0,1077000.0
+S0925,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,1046000.0,1068000.0
+S0354,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,904000.0,1066000.0
+S0105,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,893000.0,1053000.0
+S0361,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,904000.0,1046000.0
+S0355,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,912000.0,1043000.0
+S0848,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,912000.0,1043000.0
+S0270,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,864000.0,1040000.0
+S0550,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,934000.0,1038000.0
+S0026,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,807000.0,1037000.0
+S0183,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,919000.0,1028000.0
+S0390,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,931000.0,1025000.0
+S0929,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,1008000.0,1025000.0
+S0706,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,847000.0,1015000.0
+S0296,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,975000.0,1002000.0
+S0611,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,930000.0,983000.0
+S0372,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,893000.0,976000.0
+S0016,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,766000.0,975000.0
+S0793,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,850000.0,960000.0
+S0275,Bought-out parts,Yes,No,Yes,No,No,0,Yes,No,No,No,735000.0,958000.0
+S0485,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,906000.0,946000.0
+S0234,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,795000.0,940000.0
+S0883,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,907000.0,936000.0
+S0145,Consumables,Yes,No,No,No,No,0,No,No,No,No,823000.0,923000.0
+S0014,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,739000.0,902000.0
+S0263,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,723000.0,898000.0
+S0472,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,874000.0,898000.0
+S0468,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,814000.0,896000.0
+S0184,Bought-out parts,Yes,Yes,No,No,No,0,No,No,No,No,773000.0,886000.0
+S0040,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,706000.0,872000.0
+S0914,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,751000.0,860000.0
+S0251,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,670000.0,857000.0
+S0011,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,715000.0,856000.0
+S0678,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,861000.0,854000.0
+S0329,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,753000.0,854000.0
+S0284,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,679000.0,851000.0
+S0782,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,848000.0,843000.0
+S0766,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,812000.0,842000.0
+S0902,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,851000.0,832000.0
+S0532,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,844000.0,821000.0
+S0798,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,648000.0,815000.0
+S0201,Consumables,Yes,Yes,Yes,No,No,0,Yes,No,No,No,687000.0,813000.0
+S0821,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,773000.0,811000.0
+S0959,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,692000.0,810000.0
+S0487,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,802000.0,806000.0
+S0409,Logistics services,No,No,Yes,No,No,0,No,No,No,No,688000.0,801000.0
+S0249,Tooling and dies,Yes,No,No,No,No,0,No,No,No,No,727000.0,793000.0
+S0382,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,668000.0,791000.0
+S0778,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,602000.0,779000.0
+S0212,Logistics services,No,No,Yes,No,No,0,No,No,No,No,748000.0,772000.0
+S0351,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,744000.0,770000.0
+S0605,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,668000.0,766000.0
+S0346,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,658000.0,764000.0
+S0879,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,665000.0,763000.0
+S0732,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,719000.0,759000.0
+S0829,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,705000.0,757000.0
+S0741,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,726000.0,757000.0
+S0235,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,768000.0,756000.0
+S0123,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,601000.0,747000.0
+S0365,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,610000.0,739000.0
+S0295,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,677000.0,737000.0
+S0614,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,739000.0,735000.0
+S0438,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,750000.0,730000.0
+S0300,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,615000.0,724000.0
+S0211,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,691000.0,723000.0
+S0203,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,558000.0,720000.0
+S0551,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,727000.0,715000.0
+S0751,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,712000.0,713000.0
+S0474,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,559000.0,703000.0
+S0661,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,699000.0,703000.0
+S0220,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,601000.0,690000.0
+S0462,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,629000.0,667000.0
+S0230,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,524000.0,666000.0
+S0248,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,657000.0,665000.0
+S0703,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,578000.0,664000.0
+S0670,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,674000.0,661000.0
+S0833,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,610000.0,660000.0
+S0631,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,635000.0,655000.0
+S0838,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,509000.0,653000.0
+S0941,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,667000.0,651000.0
+S0090,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,567000.0,650000.0
+S0602,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,625000.0,647000.0
+S0871,Logistics services,No,No,Yes,No,No,0,No,No,No,No,491000.0,615000.0
+S0097,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,579000.0,615000.0
+S0048,Bought-out parts,Yes,Yes,Yes,No,No,0,Yes,No,No,No,463000.0,603000.0
+S0940,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,461000.0,600000.0
+S0492,Consumables,Yes,Yes,No,No,No,0,No,No,No,No,501000.0,595000.0
+S0515,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,510000.0,586000.0
+S0648,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,584000.0,571000.0
+S0338,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,569000.0,554000.0
+S0872,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,490000.0,553000.0
+S0868,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,516000.0,552000.0
+S0653,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,506000.0,551000.0
+S0807,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,418000.0,547000.0
+S0543,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,466000.0,546000.0
+S0690,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,536000.0,546000.0
+S0567,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,485000.0,538000.0
+S0380,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,419000.0,528000.0
+S0686,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,536000.0,522000.0
+S0519,Bought-out parts,Yes,No,No,No,No,0,No,No,No,No,397000.0,521000.0
+S0926,Packaging,Yes,No,Yes,No,No,35,No,No,No,No,416000.0,515000.0
+S0676,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,462000.0,509000.0
+S0452,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,400000.0,484000.0
+S0322,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,408000.0,481000.0
+S0671,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,383000.0,481000.0
+S0870,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,450000.0,481000.0
+S0347,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,423000.0,477000.0
+S0805,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,380000.0,475000.0
+S0210,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,481000.0,472000.0
+S0852,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,439000.0,469000.0
+S0528,Consumables,Yes,No,Yes,Yes,No,0,No,No,No,No,375000.0,455000.0
+S0043,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,460000.0,447000.0
+S0276,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,443000.0,447000.0
+S0373,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,428000.0,434000.0
+S0716,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,399000.0,433000.0
+S0580,Logistics services,No,No,Yes,No,No,0,No,No,No,No,375000.0,426000.0
+S0802,Tooling and dies,Yes,Yes,Yes,No,No,0,No,No,No,No,333000.0,424000.0
+S0810,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,366000.0,423000.0
+S0318,Consumables,Yes,Yes,Yes,Yes,No,0,Yes,No,No,No,403000.0,413000.0
+S0156,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,376000.0,397000.0
+S0079,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,364000.0,385000.0
+S0907,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,388000.0,383000.0
+S0219,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,361000.0,382000.0
+S0432,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,293000.0,375000.0
+S0018,Maintenance services,No,No,Yes,No,No,0,Yes,No,No,No,311000.0,363000.0
+S0260,Logistics services,No,No,Yes,No,No,0,No,No,No,No,337000.0,361000.0
+S0214,Logistics services,No,No,Yes,No,No,0,No,No,No,No,304000.0,360000.0
+S0511,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,331000.0,347000.0
+S0742,Consumables,Yes,Yes,Yes,Yes,No,0,No,No,No,No,338000.0,341000.0
+S0471,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,301000.0,331000.0
+S0407,Maintenance services,No,Yes,Yes,No,No,0,No,No,No,No,311000.0,326000.0
+S0800,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,245000.0,322000.0
+S0012,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,285000.0,316000.0
+S0333,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,287000.0,311000.0
+S0733,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,263000.0,310000.0
+S0537,Consumables,Yes,No,Yes,No,No,0,No,No,No,No,311000.0,308000.0
+S0042,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,274000.0,302000.0
+S0770,Bought-out parts,Yes,No,Yes,No,No,0,No,No,No,No,303000.0,301000.0
+S0310,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,278000.0,298000.0
+S0282,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,260000.0,297000.0
+S0713,Maintenance services,No,No,Yes,No,No,0,No,No,No,No,262000.0,297000.0
+S0773,Bought-out parts,Yes,Yes,Yes,No,No,0,No,No,No,No,300000.0,296000.0
+S0755,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,274000.0,295000.0
+S0777,Consumables,Yes,Yes,Yes,No,No,0,No,No,No,No,279000.0,293000.0
+S0455,Packaging,Yes,Yes,Yes,No,No,35,No,No,No,No,274000.0,278000.0
+S0431,Logistics services,No,Yes,Yes,No,No,0,No,No,No,No,273000.0,271000.0
+S0103,Tooling and dies,Yes,No,Yes,No,No,0,No,No,No,No,266000.0,271000.0

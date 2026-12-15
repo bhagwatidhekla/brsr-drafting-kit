@@ -1,0 +1,11 @@
+category,item,method,quantity,unit
+1 Purchased goods,Steel bars and billets,Activity,118400.0,t
+1 Purchased goods,Aluminium alloy ingots (mostly secondary),Activity,10900.0,t
+1 Purchased goods,"Bought-out parts, consumables, packaging",Spend,1124.6,Rs crore
+2 Capital goods,"Plant, machinery and buildings",Spend,186.05,Rs crore
+3 Fuel- and energy-related,Upstream fuel and grid losses,Activity,,derived
+4 Upstream transport,Inbound steel and parts by road,Activity,41800000.0,t-km
+5 Waste,Waste sent to landfill and incineration,Activity,,derived
+6 Business travel,Air and rail travel,Spend,6.8,Rs crore
+7 Employee commuting,Company buses and own vehicles,Activity,36500000.0,passenger-km
+9 Downstream transport,Outbound finished parts by road (paid by customers),Activity,23600000.0,t-km
