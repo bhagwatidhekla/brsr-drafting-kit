@@ -24,7 +24,7 @@ A-I,Details of the listed entity,11,Response,"Rs 62.40 crore (6,24,00,000 equity
 A-I,Details of the listed entity,12,Item,Contact person,
 A-I,Details of the listed entity,12,Response,"Company Secretary and Compliance Officer, investors@example.com, +91 20 0000 0000",
 A-I,Details of the listed entity,13,Item,Reporting boundary,
-A-I,Details of the listed entity,13,Response,Standalone. Covers all five plants and the corporate office. The German subsidiary (a sales office) is not included.,
+A-I,Details of the listed entity,13,Response,"Standalone. Covers all five plants and the corporate office. The German subsidiary (a sales and engineering support office, a separate legal entity) is not included; its sales are mostly resale of the company's own products, already counted here.",
 A-I,Details of the listed entity,14,Item,Name of assessment or assurance provider,
 A-I,Details of the listed entity,14,Response,Illustrative only: no assessment or assurance has been performed on this fictional report. A real filer in the top 1000 would name its provider here.,
 A-I,Details of the listed entity,15,Item,Type of assessment or assurance obtained,

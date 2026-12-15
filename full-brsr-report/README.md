@@ -67,8 +67,11 @@ Or open the Excel model and change a blue input cell. The Calculations, BRSR_Cor
 - GHG Protocol Corporate Standard, revised edition, 2004; Scope 2 Guidance, 2015; Scope 3 Standard, 2011
 - IPCC 2006 Guidelines for National GHG Inventories, Vol 2, net calorific values and default emission factors
 - IPCC Sixth Assessment Report (AR6), WG1, 2021: global warming potentials (CH4 27.9, N2O 273)
-- CEA CO2 Baseline Database for the Indian Power Sector, v21.0 (FY2024-25 factor 0.710) and v22.0 (FY2025-26 factor 0.675, flagged as read from secondary sources)
+- CEA CO2 Baseline Database for the Indian Power Sector, v22.0, August 2026, Annexure-I weighted average including RE (FY2025-26 0.675; FY2024-25 0.710, restated from 0.727 used at first filing)
 - Green Energy Open Access Rules, Ministry of Power, 6 June 2022
+- ISAE 3000 (Revised) and ISAE 3410, IAASB assurance standards for the planned reasonable assurance on BRSR Core
+- KPMG India, Emerging trends in BRSR reporting by listed companies, February 2026: NIFTY 100 benchmark on assurance, restatements and boundary
+- Sansera Engineering Limited, BRSR FY2025-26, peer benchmark for safety and gender data
 
 ## Note
 

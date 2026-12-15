@@ -184,7 +184,7 @@ def build():
               'SEBI circulars SEBI/HO/CFD/CMD-2/P/CIR/2021/562 (10 May 2021); SEBI/HO/CFD/CFD-SEC-2/P/CIR/2023/122 (12 July 2023); SEBI/HO/CFD/CFD-PoD-1/P/CIR/2024/177 (20 December 2024); SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/42 (28 March 2025)',
               'Industry Standards Forum (ISF), Industry Standards on Reporting of BRSR Core, applicable from FY2024-25',
               'National Guidelines on Responsible Business Conduct (NGRBC), Ministry of Corporate Affairs, 2019',
-              'GHG Protocol Corporate Standard (revised edition, 2004) and Scope 3 Standard (2011); IPCC 2006 Guidelines; IPCC AR6 (2021) GWPs; CEA CO2 Baseline Database v21.0 (November 2025) and v22.0 (August 2026)']:
+              'GHG Protocol Corporate Standard (revised edition, 2004) and Scope 3 Standard (2011); IPCC 2006 Guidelines; IPCC AR6 (2021) GWPs; CEA CO2 Baseline Database v22.0 (August 2026)']:
         D_.p('- ' + s, size=9)
     d.add_page_break()
 
@@ -468,10 +468,10 @@ def build():
 
     # ------------------------------------------------------------ BRSR Core summary and annexure
     D_.h1('BRSR Core summary (Annexure 17A)')
-    D_.p('The nine BRSR Core attributes in one table. As a top-500 company in FY2025-26, a real filer would obtain reasonable assurance or assessment on these values (SEBI LODR Master Circular, 30 January 2026, para 2.4.2). This fictional report has not been assured.', size=9)
+    D_.p('The nine BRSR Core attributes in one table. As a top-500 company in FY2025-26, a real filer would obtain reasonable assurance or assessment on these values (SEBI LODR Master Circular, 30 January 2026, para 2.4.2). Planned basis: reasonable assurance under ISAE 3000 (Revised) and ISAE 3410 on all nine attributes. This fictional report has not been assured.', size=9)
     D_.table(R['CORE'].df, widths=[1.8, 6.5, 10.3, 3.75, 3.75], font=8)
     D_.h1('Annexure: basis of preparation and calculation notes')
-    D_.p('Reporting boundary: standalone, all five plants and the corporate office. Reporting period: 1 April 2025 to 31 March 2026, with FY2024-25 comparatives. Headcounts are as at 31 March. Intensities follow the ISF Industry Standards: revenue = revenue from operations; PPP revenue = revenue in rupees divided by the PPP conversion factor; physical output = tonnes of finished components dispatched; water intensity uses consumption. The format asks for intensity "per rupee of turnover"; this report states it per Rs crore for readability (divide by 10 million for per rupee).')
+    D_.p('Reporting boundary: standalone, all five plants and the corporate office. The German subsidiary is excluded: it is a separate legal entity, consolidated only in the financial statements, and a sales and engineering support office whose sales are mostly resale of the company\'s own products, already counted here. Restatement: FY2024-25 Scope 2 is restated with that year\'s own CEA factor (0.710, CEA v22.0) in place of 0.727 (FY2023-24, the latest value when the FY2024-25 BRSR was filed); this lowers the FY2024-25 Scope 2 comparative by 1,792 tCO2e (grid MWh in FY2024-25 x 0.017). Reporting period: 1 April 2025 to 31 March 2026, with FY2024-25 comparatives. Headcounts are as at 31 March. Intensities follow the ISF Industry Standards: revenue = revenue from operations; PPP revenue = revenue in rupees divided by the PPP conversion factor; physical output = tonnes of finished components dispatched; water intensity uses consumption. The format asks for intensity "per rupee of turnover"; this report states it per Rs crore for readability (divide by 10 million for per rupee).')
     notes = [[q, r.title[:90] + ('...' if len(r.title) > 90 else ''), r.note] for q, r in R.items() if q != '_meta' and r.note]
     D_.table(pd.DataFrame(notes, columns=['Ref', 'Indicator', 'Calculation note']), widths=[1.8, 8, 16.3], font=7.5)
     fac = X['fac'].reset_index()[['factor_id', 'parameter', 'value', 'unit', 'source', 'status']]

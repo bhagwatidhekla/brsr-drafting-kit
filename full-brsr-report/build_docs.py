@@ -16,6 +16,8 @@ grid = {fy: B.energy_table(X).query('fy == @fy and source_code == "grid"').quant
 gf = {fy: float(X['fac'].at[f'GRID_{fy}', 'value']) for fy in [CY, PY_]}
 s2_factor_effect = grid[CY] * (gf[CY] - gf[PY_])
 s2_volume_effect = (grid[CY] - grid[PY_]) * gf[PY_]
+GF_FIRST = 0.727  # CEA FY2023-24 factor, the latest published when the FY2024-25 BRSR was filed in mid-2025
+restate = grid[PY_] * (GF_FIRST - gf[PY_])
 tot_chg = (gh[CY]['total'] / gh[PY_]['total'] - 1) * 100
 out_chg = (den[CY]['output_t'] / den[PY_]['output_t'] - 1) * 100
 int_chg = (gh[CY]['int_per_t'] / gh[PY_]['int_per_t'] - 1) * 100
@@ -48,8 +50,11 @@ STANDARDS = [
     ('GHG Protocol Corporate Standard', 'revised edition, 2004; Scope 2 Guidance, 2015; Scope 3 Standard, 2011'),
     ('IPCC 2006 Guidelines for National GHG Inventories, Vol 2', 'net calorific values and default emission factors'),
     ('IPCC Sixth Assessment Report (AR6), WG1', '2021: global warming potentials (CH4 27.9, N2O 273)'),
-    ('CEA CO2 Baseline Database for the Indian Power Sector', 'v21.0 (FY2024-25 factor 0.710) and v22.0 (FY2025-26 factor 0.675, flagged as read from secondary sources)'),
+    ('CEA CO2 Baseline Database for the Indian Power Sector', 'v22.0, August 2026, Annexure-I weighted average including RE (FY2025-26 0.675; FY2024-25 0.710, restated from 0.727 used at first filing)'),
     ('Green Energy Open Access Rules', 'Ministry of Power, 6 June 2022'),
+    ('ISAE 3000 (Revised) and ISAE 3410', 'IAASB assurance standards for the planned reasonable assurance on BRSR Core'),
+    ('KPMG India, Emerging trends in BRSR reporting by listed companies', 'February 2026: NIFTY 100 benchmark on assurance, restatements and boundary'),
+    ('Sansera Engineering Limited, BRSR FY2025-26', 'peer benchmark for safety and gender data'),
 ]
 
 HEAD = [
@@ -76,6 +81,7 @@ FINDINGS = [
 
 CHANGE = [
     f'The CEA grid factor. Each 0.01 change moves Scope 2 by {f0(grid[CY] * 0.01)} t.',
+    f'The FY2024-25 comparative. Using the 0.727 factor from first filing instead of the restated 0.710 adds {f0(restate)} t to last year and turns the Scope 1 and 2 fall from {abs(tot_chg):.1f}% into {abs((gh[CY]["total"] / (gh[PY_]["total"] + restate) - 1) * 100):.1f}%.',
     'The PPP factor, an assumption until the IMF publishes it. Each 0.1 change moves PPP intensities by about 0.5%.',
     f'Treating green open access on a location basis adds {f0(gh[CY]["oa_loc"])} t.',
     'Reclassifying the Chakan, Sanand and Manesar towns would change the smaller towns wage share (BRSR Core attribute 7).',
@@ -192,7 +198,7 @@ meth = f"""# Methodology: full BRSR for Trivenika Auto Components Limited (ficti
 | Energy from electricity (GJ) | MWh x 3.6 | Unit conversion |
 | Scope 1, fuels | TJ x (EF CO2 + EF CH4 x 27.9 + EF N2O x 273) / 1000 | IPCC 2006 Vol 2 Ch 2; AR6 GWPs |
 | Scope 1, refrigerants | Top-up kg / 1000 x GWP (R-410A 2,256; HFC-134a 1,530) | AR6 |
-| Scope 2 | Grid MWh x CEA factor; green open access and captive solar at zero | GHG Protocol Scope 2 Guidance; CEA v21 and v22 |
+| Scope 2 | Grid MWh x CEA factor; green open access and captive solar at zero | GHG Protocol Scope 2 Guidance; CEA v22.0 |
 | Water consumption | Withdrawal minus discharge | ISF Industry Standards |
 | Intensity per revenue | Value / revenue from operations (shown per Rs crore) | ISF Industry Standards |
 | Intensity per PPP revenue | Value / (revenue in Rs / PPP factor) | ISF Industry Standards |
@@ -218,11 +224,21 @@ All {n_points:,} data points are in `outputs/data_points.csv`. The BRSR Core val
 ## 6. Assumptions and gaps
 
 - PPP factors are World Bank PA.NUS.PPP values (20.42 for 2024, 20.38 for 2025), labelled assumptions. The ISF standard asks for the latest IMF value; replace on filing.
-- The FY2025-26 CEA factor (0.675) was read from secondary sources; confirm against the CEA v22.0 document.
+- Both grid factors come from CEA v22.0 (August 2026), Annexure-I, weighted average including renewables: 0.675 for FY2025-26 and 0.710 for FY2024-25.
 - Scope 3 is a screening estimate with spend and activity factors ({f0(m['s3tot'])} tCO2e). It is a leadership indicator, not BRSR Core.
 - The company, people and data are fictional.
 
-## 7. Standards
+## 7. Comparatives, boundary and assurance
+
+- **Restated comparative.** The FY2024-25 BRSR was filed in mid-2025, when the latest CEA factor was the FY2023-24 value (0.727). This report restates FY2024-25 Scope 2 with that year's own factor (0.710, CEA v22.0), which lowers the comparative by {f0(restate)} tCO2e. Real filers do this often: in KPMG's review of 94 NIFTY 100 BRSRs for FY2024-25, 45 revised their prior-year comparatives, and 5 gave no reason. This report gives the reason in the calculation annexure.
+- **Boundary exclusion.** The German subsidiary is outside the standalone boundary. The reason is stated (a separate legal entity, consolidated only in the financial statements, and a sales and engineering support office whose sales are mostly resale of the company's own products, already counted here), because 8 of the 22 NIFTY 100 companies that excluded part of their boundary gave no reason.
+- **Assurance plan.** As a top-500 company in FY2025-26 a real filer needs reasonable assurance or an assessment on BRSR Core (SEBI Master Circular, 30 January 2026, para 2.4.2). In FY2024-25 all 94 NIFTY 100 companies in KPMG's review chose reasonable assurance and none chose assessment. The plan here is reasonable assurance under ISAE 3000 (Revised) and ISAE 3410 on the nine Core attributes, with the evidence index in the Excel model's Calculations sheet as the starting file for the assurer.
+
+## 8. Peer check
+
+A real forging peer, Sansera Engineering, reports on a standalone basis in its FY2025-26 BRSR: worker LTIFR 0.145 (FY2024-25: 0.04), zero fatalities, women at 6.2% of employees and 9.3% of workers. Trivenika's worker LTIFR of {saf[(CY, "Workers")]["ltifr"]:.2f} and its fatality sit well above that peer, which is why the report gives the fatality its own root-cause note. Its share of women ({women / people * 100:.1f}%) is in the same range.
+
+## 9. Standards
 
 """ + '\n'.join(f'- {a}, {b}' for a, b in STANDARDS) + '\n'
 open(os.path.join(HERE, 'METHODOLOGY.md'), 'w').write(meth)

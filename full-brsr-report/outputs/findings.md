@@ -29,6 +29,7 @@ Fictional company. Every number is calculated from the dataset in `data/` by `br
 ## What would change the answer
 
 - The CEA grid factor. Each 0.01 change moves Scope 2 by 998 t.
+- The FY2024-25 comparative. Using the 0.727 factor from first filing instead of the restated 0.710 adds 1,792 t to last year and turns the Scope 1 and 2 fall from 2.9% into 4.3%.
 - The PPP factor, an assumption until the IMF publishes it. Each 0.1 change moves PPP intensities by about 0.5%.
 - Treating green open access on a location basis adds 10,462 t.
 - Reclassifying the Chakan, Sanand and Manesar towns would change the smaller towns wage share (BRSR Core attribute 7).

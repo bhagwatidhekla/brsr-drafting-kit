@@ -104,7 +104,20 @@ Value chain (illustrative): suppliers 13 in scope covering 60.8%, cap does not b
 
 Readiness: Red for GHG, water, energy and waste; Amber for wellbeing and safety, fairness, and openness; Green for gender diversity and inclusive development.
 
-## 7. Limits
+## 7. How it compares with other BRSR reviews
+
+Three published reviews of BRSR filings, and the World Bank PPP series, show whether the issues found at Atul are unusual.
+
+| Source | What it found | What it means here |
+|---|---|---|
+| KPMG India, Emerging trends in BRSR reporting (February 2026): 94 NIFTY100 companies, FY2024-25 | All had reasonable assurance on BRSR Core. 45 (47.9%) revised FY2023-24 comparatives; 22 (23.4%) left parts of the boundary out, 8 without a reason; one qualified opinion | Atul fits the pattern: base data assured, ratios that will need restating next year |
+| IIM Bangalore (2026): 982 companies, FY2024-25 | Units and boundaries vary enough to create outliers. 49.08% cannot report water per unit of output, 47.15% energy, 51.02% waste | Atul reports per-tonne ratios but not the output behind them; the kit implies it (A2, A3) and flags it |
+| Prayas Energy Group (November 2024): 190 companies, FY2023-24 | Units often unclear; some use rupees crore and others rupees as the denominator | The kit states every unit and rebuilds every denominator |
+| World Bank, PPP conversion factor, GDP (PA.NUS.PPP, updated 13 July 2026) | India 20.09 for 2025 and 20.45 for 2024 | Atul implies 20.34 and 20.67, within 1.3%. The factor looks sourced; the direction is the error. At 20.09 the Scope 1+2 PPP ratio is 219.7, not 222.5, so the finding holds |
+
+What this shows: the issues at Atul are the common ones, not one-offs. The reviews count problems across many filings. This kit goes a step further for one company: it rebuilds each ratio, names the likely cause and writes the question to send. The ISF note asks for the IMF factor; the World Bank series is a cross-check only.
+
+## 8. Limits
 
 - Findings are my reading of the published figures. The company may have reasons not shown in the report.
 - The safety table on p133 extracts without clear row labels. I took row 1 as employees and row 2 as workers.

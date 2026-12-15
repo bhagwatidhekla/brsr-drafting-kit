@@ -24,7 +24,7 @@
 | Energy from electricity (GJ) | MWh x 3.6 | Unit conversion |
 | Scope 1, fuels | TJ x (EF CO2 + EF CH4 x 27.9 + EF N2O x 273) / 1000 | IPCC 2006 Vol 2 Ch 2; AR6 GWPs |
 | Scope 1, refrigerants | Top-up kg / 1000 x GWP (R-410A 2,256; HFC-134a 1,530) | AR6 |
-| Scope 2 | Grid MWh x CEA factor; green open access and captive solar at zero | GHG Protocol Scope 2 Guidance; CEA v21 and v22 |
+| Scope 2 | Grid MWh x CEA factor; green open access and captive solar at zero | GHG Protocol Scope 2 Guidance; CEA v22.0 |
 | Water consumption | Withdrawal minus discharge | ISF Industry Standards |
 | Intensity per revenue | Value / revenue from operations (shown per Rs crore) | ISF Industry Standards |
 | Intensity per PPP revenue | Value / (revenue in Rs / PPP factor) | ISF Industry Standards |
@@ -59,11 +59,21 @@ All 1,277 data points are in `outputs/data_points.csv`. The BRSR Core values are
 ## 6. Assumptions and gaps
 
 - PPP factors are World Bank PA.NUS.PPP values (20.42 for 2024, 20.38 for 2025), labelled assumptions. The ISF standard asks for the latest IMF value; replace on filing.
-- The FY2025-26 CEA factor (0.675) was read from secondary sources; confirm against the CEA v22.0 document.
+- Both grid factors come from CEA v22.0 (August 2026), Annexure-I, weighted average including renewables: 0.675 for FY2025-26 and 0.710 for FY2024-25.
 - Scope 3 is a screening estimate with spend and activity factors (356,264 tCO2e). It is a leadership indicator, not BRSR Core.
 - The company, people and data are fictional.
 
-## 7. Standards
+## 7. Comparatives, boundary and assurance
+
+- **Restated comparative.** The FY2024-25 BRSR was filed in mid-2025, when the latest CEA factor was the FY2023-24 value (0.727). This report restates FY2024-25 Scope 2 with that year's own factor (0.710, CEA v22.0), which lowers the comparative by 1,792 tCO2e. Real filers do this often: in KPMG's review of 94 NIFTY 100 BRSRs for FY2024-25, 45 revised their prior-year comparatives, and 5 gave no reason. This report gives the reason in the calculation annexure.
+- **Boundary exclusion.** The German subsidiary is outside the standalone boundary. The reason is stated (a separate legal entity, consolidated only in the financial statements, and a sales and engineering support office whose sales are mostly resale of the company's own products, already counted here), because 8 of the 22 NIFTY 100 companies that excluded part of their boundary gave no reason.
+- **Assurance plan.** As a top-500 company in FY2025-26 a real filer needs reasonable assurance or an assessment on BRSR Core (SEBI Master Circular, 30 January 2026, para 2.4.2). In FY2024-25 all 94 NIFTY 100 companies in KPMG's review chose reasonable assurance and none chose assessment. The plan here is reasonable assurance under ISAE 3000 (Revised) and ISAE 3410 on the nine Core attributes, with the evidence index in the Excel model's Calculations sheet as the starting file for the assurer.
+
+## 8. Peer check
+
+A real forging peer, Sansera Engineering, reports on a standalone basis in its FY2025-26 BRSR: worker LTIFR 0.145 (FY2024-25: 0.04), zero fatalities, women at 6.2% of employees and 9.3% of workers. Trivenika's worker LTIFR of 0.58 and its fatality sit well above that peer, which is why the report gives the fatality its own root-cause note. Its share of women (10.8%) is in the same range.
+
+## 9. Standards
 
 - SEBI Master Circular for compliance with the LODR Regulations, 30 January 2026, Section IV-B: Annexure 16 (BRSR format), Annexure 17 (guidance), Annexure 17A (BRSR Core), para 2.4.2 (assurance glide path)
 - SEBI circular SEBI/HO/CFD/CMD-2/P/CIR/2021/562, 10 May 2021: introduced the BRSR
@@ -75,5 +85,8 @@ All 1,277 data points are in `outputs/data_points.csv`. The BRSR Core values are
 - GHG Protocol Corporate Standard, revised edition, 2004; Scope 2 Guidance, 2015; Scope 3 Standard, 2011
 - IPCC 2006 Guidelines for National GHG Inventories, Vol 2, net calorific values and default emission factors
 - IPCC Sixth Assessment Report (AR6), WG1, 2021: global warming potentials (CH4 27.9, N2O 273)
-- CEA CO2 Baseline Database for the Indian Power Sector, v21.0 (FY2024-25 factor 0.710) and v22.0 (FY2025-26 factor 0.675, flagged as read from secondary sources)
+- CEA CO2 Baseline Database for the Indian Power Sector, v22.0, August 2026, Annexure-I weighted average including RE (FY2025-26 0.675; FY2024-25 0.710, restated from 0.727 used at first filing)
 - Green Energy Open Access Rules, Ministry of Power, 6 June 2022
+- ISAE 3000 (Revised) and ISAE 3410, IAASB assurance standards for the planned reasonable assurance on BRSR Core
+- KPMG India, Emerging trends in BRSR reporting by listed companies, February 2026: NIFTY 100 benchmark on assurance, restatements and boundary
+- Sansera Engineering Limited, BRSR FY2025-26, peer benchmark for safety and gender data

@@ -630,7 +630,7 @@ def run(write=True):
         [[a, u, round(gh[CY][k], 4 if k.startswith('int') else 0), round(gh[PY_][k], 4 if k.startswith('int') else 0)] for a, u, k in rows],
         columns=['Parameter', 'Unit', CY, PY_]), core='1', detail=gh,
         note=(f"Scope 1 = fuels (CO2, CH4, N2O, IPCC 2006 factors, AR6 GWPs) {gh[CY]['s1_fuel']:,.0f} t plus refrigerant top-ups (HFCs) {gh[CY]['s1_ref']:,.0f} t in FY2025-26. "
-              f"Scope 2 = electricity bought from the distribution company x CEA grid factor (0.710 t/MWh FY2024-25; 0.675 t/MWh FY2025-26). "
+              f"Scope 2 = electricity bought from the distribution company x CEA grid factor, CEA v22.0 (0.710 t/MWh FY2024-25; 0.675 t/MWh FY2025-26). FY2024-25 is restated from 0.727 (FY2023-24, the latest value at first filing). "
               f"Rooftop solar is self-generated (no Scope 2). Green open access electricity is counted at zero because the company holds the green attributes under the Green Energy Open Access Rules, 2022; "
               f"on a pure location-based method it would add {gh[CY]['oa_loc']:,.0f} t in FY2025-26."))
 

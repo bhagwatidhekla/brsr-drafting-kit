@@ -78,6 +78,7 @@ To use it for another company, replace the values in `data/brsr_core_reported.cs
 - SEBI circular SEBI/HO/CFD/CFD-PoD-1/P/CIR/2024/177, 20 December 2024 (ISF Industry Standards apply from FY2024-25)
 - SEBI circular SEBI/HO/CFD/CFD-PoD-1/P/CIR/2025/42, 28 March 2025 (value chain and assurance timing)
 - Industry Standards Forum (ASSOCHAM, CII, FICCI), Industry Standards Note on BRSR Core
+- For comparison: KPMG India, Emerging trends in BRSR reporting (February 2026); IIM Bangalore BRSR review of the top 1,000 companies, FY2024-25 (2026); Prayas Energy Group (November 2024); World Bank PPP conversion factor (updated July 2026). See METHODOLOGY section 7.
 
 ## Note
 
